@@ -28,12 +28,12 @@ const slide = (bg = C.white) => { const s = pres.addSlide(); s.background = { co
   txt(s, "Athen im 5. Jahrhundert", { x: 0.7, y: 1.45, w: 8.6, h: 0.9, fontSize: 40, bold: true, fontFace: H, color: C.white });
   txt(s, "Wie funktionierte die Demokratie?", { x: 0.7, y: 2.4, w: 8.6, h: 0.8, fontSize: 32, fontFace: H, color: C.gold });
   txt(s, "Volksversammlung · Rat · Gerichte · Seebund", { x: 0.7, y: 3.5, w: 8.6, h: 0.6, color: "E8DFD0" });
-  s.addNotes("Material: Text_und_Fragen_Athen (A4 doppelseitig: vorne Text, hinten Fragentabelle), Schaubild_Athen_stumm (A4 quer), Hilfen_Lehrkraft_Athen (nur für dich), Antworten_Athen.\nZeit: Input 5 Min. (Folien 2–6) – Einzelarbeit 25 Min. (Folie 7) – Auswertung 15 Min. (Folien 8–14).\nGrundlage: LB S. 22 f. (M1 Verfassungsschaubild)."); }
+  s.addNotes("Material: Text_und_Fragen_Athen (A4 doppelseitig: vorne Text, hinten Fragentabelle), Hilfen_Lehrkraft_Athen (nur für dich), Antworten_Athen.\nZeit: Input 5 Min. (Folien 2–6) – Einzelarbeit 27 Min. (Folie 7) – Auswertung 13 Min. (Folien 8–11). Das Schaubild (nach M1) wird erst in der Doppelstunde am Mittwoch ausgefüllt.\nGrundlage: LB S. 22 f. (M1 Verfassungsschaubild)."); }
 
 // 2 Ziel und Ablauf
 { const s = slide(); title(s, "Ziel und Ablauf", 0); tag(s, "Ankommen");
   txt(s, D.ziel, { x: 0.45, y: 1.3, w: 9.1, h: 1.1, bold: true, color: C.terra, valign: "middle" });
-  steps(s, ["Wiederholung: Perikles", "Text lesen, Fragen beantworten", "Lösungen und Schaubild", "Demokratie – für wen?"], 2.65, 0.62);
+  steps(s, ["Wiederholung: Perikles", "Text lesen, Fragen beantworten", "Lösungen vergleichen", "Demokratie – für wen?"], 2.65, 0.62);
   num(s); s.addNotes("0–1 Min. Ziel vorlesen. Mindestziel: Fragen 1–6. „Demokratie – für wen?“ (Abschlussaufgabe) wird nie gestrichen.\nAnsage: „Die Reformen bis Perikles kennt ihr. Heute schauen wir, wie diese Demokratie im Alltag funktionierte – und für wen.“"); }
 
 // 3–4 Wiederholung
@@ -59,10 +59,10 @@ const slide = (bg = C.white) => { const s = pres.addSlide(); s.background = { co
   num(s); s.addNotes("3–5 Min. Orientierung vor dem Lesen. Begriffe stehen unten auf dem Textblatt (Metöken, Pnyx, Diäten, Strategen, Tribute). Warnung vor dem Fehler: „Los“ heißt nicht Zufall ohne Regeln – ausgelost wurde aus Bürgern, die sich gemeldet hatten bzw. auf der Liste standen."); }
 
 // 7 Auftrag Einzelarbeit
-{ const s = slide(); title(s, "Text und Fragen", 3); tag(s, "allein · 25 Min.");
-  steps(s, ["Lies den Text (Textblatt).", "Beantworte Fragen 1–8 in Stichworten.", "Notiere die Zeilen.", "Fertig? Fülle das Schaubild (Extrablatt) aus."], 1.4, 0.8);
+{ const s = slide(); title(s, "Text und Fragen", 3); tag(s, "allein · 27 Min.");
+  steps(s, ["Lies den Text (Vorderseite).", "Beantworte Fragen 1–8 (Rückseite).", "Notiere die Zeilen.", "Fertig? Prüfe deine Zeilenangaben."], 1.4, 0.8);
   panel(s, "Vorne der Text, hinten die Fragen.", 0.45, 4.6, 9.1, 0.7, { line: C.soft });
-  num(s); s.addNotes("5–30 Min. Umhergehen mit dem Hilfeblatt (Fundstelle → Impuls → Satzanfang). Zuerst zu den Schwächeren. Stichproben: Stehen Zeilen dabei? Frage 5 und 8 sind die anspruchsvollsten.\nNach 20 Min.: „Noch 5 Minuten.“"); }
+  num(s); s.addNotes("5–32 Min. Umhergehen mit dem Hilfeblatt (Fundstelle → Impuls → Satzanfang). Zuerst zu den Schwächeren. Stichproben: Stehen Zeilen dabei? Frage 5 und 8 sind die anspruchsvollsten.\nNach 22 Min.: „Noch 5 Minuten.“"); }
 
 // 8–9 Lösungen
 const F = D.fragen;
@@ -73,27 +73,19 @@ const F = D.fragen;
     s.addText(String(a + i + 1), { isTextBox: true, shape: pres.shapes.OVAL, x: 0.45, y: y + 0.18, w: 0.5, h: 0.5, fill: { color: C.terra }, color: C.white, fontFace: H, fontSize: MIN, bold: true, align: "center", valign: "middle", margin: 0 });
     txt(s, kurz, { x: 1.1, y, w: 8.45, h: 0.9, valign: "middle", bold: true, color: C.terra });
   });
-  num(s); s.addNotes("30–35 Min. Vor jeder Lösung kurz Stichprobe, dann vergleichen.\n" + (a === 4 ? "Bei 5: Auflösung der Daumenabfrage – fast alle Ämter gelost!\n" : "") + F.slice(a, b).map(([q, z, e], i) => (a + i + 1) + ". " + q + " (" + z + ") – " + e).join("\n")); });
-
-// 10–11 Schaubild
-{ const s = slide(); title(s, "Das Schaubild", 4); tag(s, "gemeinsam");
-  s.addImage({ path: __dirname + "/schaubild_stumm.png", x: 0.45, y: 1.25, w: 8.2, h: 4.3 });
-  num(s); s.addNotes("35–40 Min. An die Tafel zeichnen (Tafelskizze in der Handreichung) und gemeinsam füllen: Schüler sagen vom Platz, du trägst ein, alle füllen ihr Schaubild-Blatt. Vergleich mit LB S. 22, M1 möglich."); }
-{ const s = slide(); title(s, "Das Schaubild", 4); loesung(s);
-  s.addImage({ path: __dirname + "/../Schaubild_Athen_Loesung.png", x: 0.45, y: 1.25, w: 8.2, h: 4.3 });
-  num(s); s.addNotes("Blick auf die Daumenabfrage: Los – Los – Los – Wahl. Warum das Los? Jeder Bürger sollte die gleiche Chance haben (Gleichheit), Reiche und gute Redner sollten keinen Vorteil haben."); }
+  num(s); s.addNotes("32–40 Min. Vor jeder Lösung kurz Stichprobe, dann vergleichen.\n" + (a === 4 ? "Bei 5: Auflösung der Daumenabfrage – fast alle Ämter gelost! Warum das Los? Jeder Bürger sollte die gleiche Chance haben; Reiche und gute Redner keinen Vorteil.\n" : "") + F.slice(a, b).map(([q, z, e], i) => (a + i + 1) + ". " + q + " (" + z + ") – " + e).join("\n")); });
 
 // 12 Abschlussaufgabe
 { const s = slide(); title(s, "Demokratie – für wen?", 4); tag(s, "allein · 2 Min.");
   panel(s, D.abschluss, 0.45, 1.35, 9.1, 1.3, { line: C.terra, italic: true });
   txt(s, "Antworte ihm in 2–3 Sätzen.", { x: 0.45, y: 2.9, w: 9.1, h: 0.6 });
   panel(s, "„Die Demokratie galt …, aber …, weil …“", 0.45, 3.7, 9.1, 0.95, { fill: C.dark, line: C.dark, color: C.gold, bold: true, align: "center" });
-  num(s); s.addNotes("40–43 Min. Nie streichen. 2 Min. schriftlich, dann 2–3 gezielt aufrufen.\nMögliche Argumente:\n– " + D.argumente.join("\n– ")); }
+  num(s); s.addNotes("40–44 Min. Nie streichen. 2 Min. schriftlich, dann 2–3 gezielt aufrufen.\nMögliche Argumente:\n– " + D.argumente.join("\n– ")); }
 
 // 13 Lösung + Ausblick
 { const s = slide(); title(s, "So kann es lauten", 4); loesung(s);
   txt(s, "Nur für die männlichen Bürger – sie bestimmten sehr direkt mit. Frauen, Metöken, Sklaven und die Bundesgenossen waren ausgeschlossen.", { x: 0.45, y: 1.35, w: 9.1, h: 2.2 });
-  panel(s, "Mittwoch: Ist Athen ein Vorbild für unsere Demokratie?", 0.45, 3.85, 9.1, 1.2, { fill: C.dark, line: C.dark, color: C.gold, bold: true });
-  num(s); s.addNotes("43–45 Min. Zurück zum Ziel. Ausblick auf die Doppelstunde (M4 Einwohnerzahlen, M5 Perikles-Rede, M6 Gschnitzer).\nVollständiges Beispiel: " + D.beispiel); }
+  panel(s, "Mittwoch: Schaubild – Vergleich mit Solon – Vergleich mit heute", 0.45, 3.85, 9.1, 1.2, { fill: C.dark, line: C.dark, color: C.gold, bold: true });
+  num(s); s.addNotes("44–45 Min. Zurück zum Ziel. Ausblick auf die Doppelstunde: Schaubild ausfüllen, Vergleich mit Solons Verfassung, Vergleich mit heute (LB S. 24 f.).\nVollständiges Beispiel: " + D.beispiel); }
 
 pres.writeFile({ fileName: OUT }).then(() => console.log("done"));
