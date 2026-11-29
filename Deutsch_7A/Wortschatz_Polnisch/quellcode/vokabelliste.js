@@ -276,7 +276,6 @@ const rows = [
   r("der Überblick", "die Überblicke", "**przegląd**, ogólny obraz", "einen Überblick geben"),
   r("der Hauptteil", "die Hauptteile", "**część główna** (tekstu)", "Der Hauptteil folgt auf die Einleitung."),
   r("die Leitfrage · das Stichwort", "die Leitfragen · die Stichwörter", "**pytanie pomocnicze** · **słowo-klucz**", "Beantworte die Leitfragen in Stichwörtern."),
-  r("der Wortspeicher", "die Wortspeicher", "**zbiór słów** (słowniczek)", "Nutze den Wortspeicher."),
 ];
 
 const doc = [

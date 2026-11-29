@@ -92,7 +92,7 @@ const COLS = [NAVY, RED, GREEN];
 }
 // 4 Merksatz Hauptteil
 {
-  const s = base("Informieren · Merksatz", "Merksatz: Der Hauptteil eines Sachtexts", "Kurz halten (2–3 Min.). Wie bei der Einleitung: drei Merkmale als Vorgabe. Steht oben auf dem Schreibblatt, nicht abschreiben. Brücke: „Im Überblick eurer Einleitung habt ihr angekündigt, was kommt – das schreibt ihr jetzt.“");
+  const s = base("Informieren · Merksatz", "Merksatz: Der Hauptteil eines Sachtexts", "Kurz halten (2–3 Min.). Wie bei der Einleitung: drei Merkmale als Vorgabe. Merksatz-Schnipsel austeilen und einkleben lassen, nicht abschreiben. Brücke: „Im Überblick eurer Einleitung habt ihr angekündigt, was kommt – das schreibt ihr jetzt.“");
   box(s, 0.6, 1.5, 12.1, 0.95, WHITE, { line: RED, lw: 3 });
   txt(s, D.KERN, { x: 0.9, y: 1.58, w: 11.6, h: 0.8, fontSize: 18, bold: true, valign: "middle" });
   D.MERK.forEach(([a, sub, , xs], i) => {
@@ -122,17 +122,17 @@ const muster = (s, y, fs, h) => {
 }
 // 6 Schreibauftrag (bleibt beim Schreiben stehen, mit Muster klein)
 uebung("Verarbeiten · Schreiben", "Schreibe den Hauptteil: Sachtext über deine Sportart", [
-  "Lies deinen Überblick-Satz aus der Einleitung. Kreuze einen Baustein an.",
-  "Beantworte die Leitfragen in Stichwörtern. Nutze den Wortspeicher.",
-  "Schreibe den Absatz: Teilüberschrift + 4–6 Sätze mit den drei Merkmalen.",
-  "* Schreibe einen zweiten Absatz zu einem anderen Baustein.",
-], "22 Minuten · allein · Schreibblatt, Seite 2", "Schreibblatt in der Fassung der eigenen Sportart austeilen (Judo, Handball, Gewichtheben). Herumgehen. Wer nicht anfängt: „Lies die erste Leitfrage und schreib die Antwort in Stichwörtern auf.“ Wer keinen Baustein im Überblick angekündigt hat, wählt frei. Diese Folie bleibt stehen.", (s, y) => {
+  "Lies deinen Überblick-Satz aus der Einleitung. Wähle ein Unterthema daraus.",
+  "Notiere im Heft Stichwörter: Was weißt du darüber?",
+  "Schreibe den Absatz ins Heft: Teilüberschrift + 4–6 Sätze mit den drei Merkmalen.",
+  "* Schreibe einen zweiten Absatz zu einem anderen Unterthema.",
+], "22 Minuten · allein · Heft", "Herumgehen. Wer nicht weiß, worüber er schreiben soll, bekommt den Hilfe-Schnipsel „Worüber kann ich schreiben?“ (Leitfragen zu Training, Wettkampf, Regeln und Ablauf, Ausrüstung). Wer im Überblick nichts angekündigt hat, wählt frei. Diese Folie bleibt stehen.", (s, y) => {
   txt(s, "Beispiel:", { x: 0.6, y, w: 2, h: 0.3, fontSize: 13, bold: true, color: MUTED });
   txt(s, D.MUSTER.slice(1).map(([x, k]) => ({ text: x, options: { color: COLS[k - 1] } })), { x: 0.6, y: y + 0.3, w: 12.1, h: 0.95, fontSize: 13 });
 });
 // 7 Zielcheck
 {
-  const s = base("Auswerten · Zielcheck", "Zielcheck: Ziel erreicht?", "Jeder prüft den eigenen Absatz mit der Checkliste (✓/✗). Ein bis zwei Schüler lesen vor (verschiedene Sportarten), die Klasse prüft mit den drei Fragen und begründet. Notieren, wem noch ein Merkmal fehlt. Ausblick: Schluss des Sachtexts.");
+  const s = base("Auswerten · Zielcheck", "Zielcheck: Ziel erreicht?", "Jeder prüft den eigenen Absatz mit den drei Fragen (✓/✗ am Rand). Ein bis zwei Schüler lesen vor (verschiedene Sportarten), die Klasse prüft mit den drei Fragen und begründet. Notieren, wem noch ein Merkmal fehlt. Ausblick: Schluss des Sachtexts.");
   txt(s, [{ text: "Ziel: ", options: { bold: true, color: RED } }, { text: D.ZIEL, options: { italic: true } }], { x: 0.6, y: 1.5, w: 12.1, h: 0.8, fontSize: 18 });
   [["Teilüberschrift?", "Passt sie zum Inhalt – nur ein Unterthema?"], ["Fachbegriff erklärt?", "Versteht ihn jemand, der den Sport nicht kennt?"], ["Beispiel oder Zahl?", "Wird es konkret?"]].forEach(([a, b], i) => {
     const y = 2.6 + i * 1.0;

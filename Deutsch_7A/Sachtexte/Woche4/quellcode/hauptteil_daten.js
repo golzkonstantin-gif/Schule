@@ -1,4 +1,4 @@
-// Gemeinsame Daten für die Stunde „Hauptteil eines Sachtexts“: Merkmale, Bausteine mit Leitfragen, Wortspeicher je Sportart.
+// Gemeinsame Daten für die Stunde „Hauptteil eines Sachtexts“: Merkmale, Bausteine mit Leitfragen (allgemein, für alle Sportarten).
 module.exports = {
   ZIEL: "Ich kann den Hauptteil eines Sachtexts zu meiner Sportart schreiben: Jeder Absatz hat eine Teilüberschrift, erklärt Fakten und Fachbegriffe und bringt ein Beispiel.",
   ZIEL_PL: "Potrafię napisać część główną tekstu informacyjnego o moim sporcie: każdy akapit ma podtytuł, wyjaśnia fakty i terminy fachowe i podaje przykład.",
@@ -15,26 +15,6 @@ module.exports = {
     ["Regeln und Ablauf", [["Was ist das Ziel?", "Jaki jest cel?"], ["Wie lange dauert ein Kampf, ein Spiel oder ein Versuch?", "Ile trwa walka, mecz lub podejście?"], ["Welche Regeln sind am wichtigsten?", "Które zasady są najważniejsze?"], ["Was ist verboten? Welche Strafen gibt es?", "Co jest zabronione? Jakie są kary?"]]],
     ["Ausrüstung", [["Was braucht man für deinen Sport?", "Czego potrzeba do twojego sportu?"], ["Wozu dient jedes Teil?", "Do czego służy każda rzecz?"], ["Welche Vorschriften gibt es (Farbe, Größe, Gewicht)?", "Jakie są przepisy (kolor, rozmiar, waga)?"], ["Was ist für Anfänger wichtig?", "Co jest ważne dla początkujących?"]]],
   ],
-  WORT: {
-    Judo: [
-      ["das Randori (Übungskampf)", "die Fallschule", "das Uchikomi (Wurf üben, ohne zu werfen)", "das Aufwärmen", "das Dojo (Trainingshalle)", "die Kraftausdauer"],
-      ["die Gewichtsklasse", "das Wiegen", "die Kampfzeit (4 Minuten)", "der Golden Score (Verlängerung)", "der Kampfrichter", "die Hoffnungsrunde"],
-      ["der Ippon (sofortiger Sieg)", "das Waza-ari (Wertung)", "der Haltegriff (Osaekomi)", "das Shido (Strafe)", "„Hajime!“ (Beginnt!)", "„Matte!“ (Stopp!)"],
-      ["der Judogi (Judoanzug)", "der Gürtel (Obi)", "die Gürtelfarbe (Kyu-Grad)", "weißer und blauer Judogi", "die Tatami (Matte)", "barfuß"],
-    ],
-    Handball: [
-      ["das Wurftraining", "das Passspiel", "das Abwehrtraining", "der Spielzug", "das Torwarttraining", "die Athletik"],
-      ["die Liga", "der Spieltag", "die Tabelle", "das Heimspiel / Auswärtsspiel", "der Pokal", "die Aufstellung"],
-      ["die Spielzeit (2 × 30 Minuten bei Erwachsenen)", "der Torraum (6-Meter-Raum)", "der Siebenmeter", "der Freiwurf (9-Meter-Linie)", "die Schrittregel (höchstens drei Schritte)", "die Zeitstrafe (2 Minuten)"],
-      ["das Trikot", "die Hallenschuhe", "das Harz (Haftmittel)", "der Ball (Größe 1–3)", "die Knieschoner", "die Torwartausrüstung"],
-    ],
-    Gewichtheben: [
-      ["die Technikübung", "die Kniebeuge", "der Zug (Reißzug, Stoßzug)", "der Satz und die Wiederholung", "die Beweglichkeit", "der Trainingsplan"],
-      ["die Gewichtsklasse", "das Wiegen", "drei Versuche pro Disziplin", "der Zweikampf (Reißen + Stoßen)", "die Anfangslast", "die Wettkampfbühne"],
-      ["das Reißen (in einem Zug über den Kopf)", "das Stoßen (Umsetzen und Ausstoßen)", "gültig / ungültig", "drei Kampfrichter", "das Signal zum Absetzen", "eine Minute pro Versuch"],
-      ["die Langhantel (20 kg / 15 kg)", "die Hantelscheiben", "der Verschluss", "die Gewichtheberschuhe (mit Absatz)", "der Gürtel", "die Magnesia"],
-    ],
-  },
   CHECK: [
     ["Die Teilüberschrift passt zum Inhalt des Absatzes.", "Podtytuł pasuje do treści akapitu."],
     ["Mindestens ein Fachbegriff ist erklärt.", "Co najmniej jeden termin fachowy jest wyjaśniony."],
