@@ -1,5 +1,5 @@
 // Rollenkarten Internetrallye „Frankfurt (Oder) um 1790“ – Deutsch 11, Einstieg Kleist (Mo 30.11.)
-// Aufbau je Karte: Rolle + Situation · Frankfurt-Anker (offene Frage) · Spur · Leitfragen Alltag · Suchwörter · Auftrag · KI-Regel
+// Aufbau je Rollenkarte: Rolle + Situation · Frankfurt-Anker (offene Frage) · Spur · Leitfragen Alltag · Suchwörter · Auftrag · KI-Regel
 // Fakten der Anker/Spuren geprüft an: Kleist-Route der Stadt Frankfurt (Oder), Wikipedia „Frankfurt (Oder)“ (Geschichte, Einwohner),
 // Viadrina-Broschüre „Prominente ehemalige Studenten“, Uni Potsdam (jüdische Gemeinde). Stand 29.11.
 const fs = require("fs");
@@ -36,7 +36,7 @@ const ROLLEN = [
     nr: 3, rolle: "Kaufleute und Händler",
     situation: "Ihr seid Händler auf der Messe in Frankfurt (Oder) um 1790.",
     anker: "Um 1800 schrieb ein Gelehrter über die Frankfurter Messe, dort fänden sich „vorzüglich pohlnische Juden ein, die unter andern mit ukrainischen Schaf-Fellen handeln“. Wer kam zur Messe, mit welchen Waren – und warum gerade nach Frankfurt (Oder)?",
-    spur: "Auf Befehl des Königs wurden an der Oder über 1.500 Maulbeerbäume gepflanzt.",
+    spur: "Jüdischen Händlern war der Aufenthalt in Frankfurt (Oder) nur zu Markt und Messe erlaubt.",
     fragen: ["Wie oft im Jahr war Messe, und wie lief sie ab?", "Wie kamen die Waren in die Stadt (Fluss, Fuhrwerk) – und wie lange dauerte das?", "Welche Abgaben musste man zahlen? Womit bezahlte man?", "Wo schliefen und aßen die Händler?", "Wer war die Konkurrenz?"],
     such: ["Messe Frankfurt (Oder) Geschichte", "Pelzhandel", "Seidenbau", "Akzise"],
   },
@@ -58,16 +58,16 @@ const ROLLEN = [
   },
   {
     nr: 6, rolle: "Reiche Familie",
-    situation: "Ihr gehört zu einer wohlhabenden adligen Familie in Frankfurt (Oder) um 1790. Der Vater ist Offizier.",
-    anker: "In der Großen Oderstraße wohnten adlige Offiziersfamilien – darunter die Familie von Kleist. Wie lebte eine solche Familie: Haus, Personal, Besitz?",
-    spur: "Frankfurter Familien besaßen Wiesen und Gärten am anderen Ufer der Oder.",
-    fragen: ["Woher kam das Geld (Landbesitz, Sold, Erbe)?", "Wie viele Bedienstete gab es, und was taten sie?", "Wie wurden die Kinder erzogen? Was wurde aus Söhnen, was aus Töchtern?", "Wen durfte man heiraten?", "Was unterschied Adlige von Bürgern?"],
-    such: ["Gesinde", "Ständegesellschaft", "Adel Preußen 18. Jahrhundert", "Heinrich von Kleist (Familie)"],
+    situation: "Ihr gehört zu einer reichen Kaufmanns- und Unternehmerfamilie in Frankfurt (Oder) um 1790.",
+    anker: "Auf Befehl des Königs entstand in Frankfurt (Oder) eine Seidenfabrik; an der Oder wurden über 1.500 Maulbeerbäume gepflanzt. Wer verdiente an solchen Fabriken – und wie lebte eine reiche Unternehmer- oder Kaufmannsfamilie?",
+    spur: "1775 weihte die Frankfurter Schützengilde ein eigenes Vereinshaus am anderen Oderufer ein.",
+    fragen: ["Woher kam das Geld (Handel, Fabrik, Häuser, Erbe)?", "Wie viele Bedienstete gab es, und was taten sie?", "Wie wurden die Kinder erzogen? Was wurde aus Söhnen, was aus Töchtern?", "Wen durfte man heiraten?", "Was unterschied reiche Bürger vom Adel?"],
+    such: ["Seidenbau", "Manufaktur", "Gesinde", "Ständegesellschaft"],
   },
   {
     nr: 7, rolle: "Soldat",
     situation: "Ihr seid einfacher Soldat im Regiment, das in Frankfurt (Oder) stationiert ist, um 1790.",
-    anker: "Um 1800 lebten in Frankfurt (Oder) rund 10.500 Zivilpersonen – und über 2.000 Militärpersonen. Wo wohnten die Soldaten, und wie sah ihr Alltag in der Stadt aus?",
+    anker: "Um 1800 zählte man in Frankfurt (Oder) rund 10.500 Zivilpersonen und über 2.000 „Militärpersonen“. Wer gehörte dazu – und wo wohnten sie?",
     spur: "1759 fand ganz in der Nähe von Frankfurt (Oder) eine große Schlacht statt.",
     fragen: ["Wie wurde man Soldat – freiwillig, geworben, gezwungen?", "Wie sahen Ausbildung und Strafen aus?", "Reichte der Sold zum Leben? Was taten Soldaten, wenn sie keinen Dienst hatten?", "Hatten Soldaten Familie?", "Warum flohen manche – und was passierte dann?"],
     such: ["Kantonsystem", "Freiwächter", "Spießrutenlaufen", "Fahnenflucht"],
@@ -122,10 +122,10 @@ function karte(r, i) {
       p(t("Euer Auftrag  ·  Partnerarbeit  ·  40 Minuten", { font: "Cambria", bold: true, size: 26, color: NAVY }), { after: 60 }),
       num("1", "Lest die Rollenkarte und verteilt die Leitfragen."),
       num("2", "Recherchiert den Alltag eurer Figur und geht dem Frankfurt-Anker und der Spur nach."),
-      num("3", [t("Ergänzt selbst: "), t("mindestens 4 eigene Funde", { bold: true }), t(", die nicht auf der Karte stehen, davon "), t("mindestens 2 zu Frankfurt (Oder)", { bold: true }), t(".")]),
+      num("3", [t("Recherchiert "), t("mindestens 4 Funde", { bold: true }), t(", davon "), t("mindestens 2 zu Frankfurt (Oder)", { bold: true }), t(". Ein Fund ist eine Information, die ihr selbst gefunden habt – was schon auf der Rollenkarte steht, zählt nicht. "), t("Mindestens 1 Fund", { bold: true }), t(" geht über die Rollenkarte hinaus: eine eigene Frage oder ein eigenes Suchwort.")]),
       num("4", [t("Notiert zu jedem Fund die "), t("Quelle", { bold: true }), t(" und "), t("F", { bold: true }), t(" (gilt für Frankfurt) oder "), t("P", { bold: true }), t(" (allgemein Preußen).")]),
       num("5", [t("Bereitet eine Präsentation vor – die Form wählt ihr, "), t("höchstens 3 Minuten", { bold: true }), t(". Sie enthält: den Alltag eurer Figur · eure Frankfurt-Funde · „Das hat uns überrascht“ · eure Quellen.")]),
-      p(t("Fertig? Prüft: 4 eigene Funde, 2 davon zu Frankfurt, alle mit Quelle?", { size: 21, italics: true, color: MUTED }), { before: 30, after: 0 }),
+      p(t("Fertig? Prüft: 4 Funde, 2 davon zu Frankfurt, 1 über die Rollenkarte hinaus, alle mit Quelle?", { size: 21, italics: true, color: MUTED }), { before: 30, after: 0 }),
     ], LIGHT, NAVY),
     gap(80),
     box([
