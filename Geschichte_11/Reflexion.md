@@ -13,6 +13,7 @@
 - **Mi:** erst Test, dann Doppelstunde Methode: Quellenanalyse, gemeinsam einen Schreibplan aufstellen.
 - **25.11.:** Klausur, 90 Min. (Peisistratos – Kleisthenes – Perikles); Aufgaben: Einleitung mit Themenfrage und TATTEA, Position des Verfassers, Urteil.
 - **25.11.: Klausur geschrieben** (Thema Solon, Stand 17.11.). Weiteres Vorgehen offen (Ideen 25.11. im Chat).
+- **Reihenplan bis Ende Januar (Lehrkraft, 29.11.):** erst Athener Demokratie beenden (Mo 30.11. ES Athen im 5. Jh., LB S. 22 f.; Mi 2.12. DS Vorbild für moderne Demokratie? M4–M6), dann Sparta (ES, fertig), dann Vergleich Athen–Sparta (DS, Gruppenpuzzle, komplexer), dann Präsentationen zum Peloponnesischen Krieg in Kleingruppen bis Ende Januar.
 - Lehrbuch: Zu Kleisthenes steht im Buch wenig (Doppelseite „Die antike Welt“ S. 16/17, M6a/b nicht gescannt) – Sachinformationen werden ergänzt.
 
 ## Lernstand (aktueller Stand)
@@ -105,6 +106,12 @@
 - Vorgabe der Lehrkraft (25.11.): kein „Bürgeramt Sparta“, allgemeine Fakten (Gesellschaft, Wirtschaft, Verfassung …); Input 5 Min. – Einzelarbeit 25 Min. – Auswertung 15 Min. Grundlage: Infoblätter Kl. 6 (Upload), für die 11 eigener Text.
 - Material: `Stunde_Sparta/` – Text_Sparta (40 Zeilen, Blocksatz, Zeilennummern), Fragen_Sparta (vorne 8 Fragen als Tabelle Frage | Zeilen | Antwort, hinten stummes Schaubild Gesellschaft + Verfassung quer), Hilfen_Lehrkraft_Sparta, Antworten_Sparta, Schaubild_Sparta_Loesung, 12 Folien ≥ 27 pt, Handreichung mit Tafelskizze.
 - Planungsentscheidungen: Einstieg „Das ist aber spartanisch!“; Begriffe Spartiaten/Periöken/Heloten vor dem Lesen (Warnung: Spartaner ≠ Spartiaten); Schaubild gemeinsam an der Tafel; Abschluss „Warum sind die Spartaner nur Soldaten?“ (Kern: Heloten in der Überzahl); Ausblick: Quellen fast nur von Nicht-Spartanern → Doppelstunde Athen–Sparta (Gruppenpuzzle, komplexer, quellengestützt – noch zu planen).
+- Rückmeldung der Lehrkraft: *(steht noch aus)*
+
+### Athen im 5. Jahrhundert – wie funktionierte die Demokratie? (Mo 30.11., Einzelstunde)
+- Grundlage: LB „Die antike Welt“ S. 22 f. (1.2 Die Herrschaft des demos, M1 Verfassungsschaubild); Scan 29.11.
+- Material: `Stunde_Athen_5Jh/` – Text_Athen (34 Zeilen, nach LB), Fragen_Athen (8 Fragen als Tabelle, hinten stummes Schaubild nach M1), Hilfen_Lehrkraft_Athen, Antworten_Athen, Schaubild_Athen_Loesung, 13 Folien ≥ 27 pt, Handreichung. Rahmen wie Sparta: Input 5 – Einzelarbeit 25 – Auswertung 15.
+- Planungsentscheidungen: Wiederholung Ephialtes/Perikles (Wissens-Check); Daumenabfrage „wichtigste Ämter gewählt?“ → Aha: fast alles gelost; Abschluss „Demokratie – für wen?“ (Bürger einer Seebund-Stadt fragt). Volksversammlung „ab 18“ wie im LB (M1); ältere Materialien sagen „über 20“.
 - Rückmeldung der Lehrkraft: *(steht noch aus)*
 
 ## Hospitationsfeedback (gesammelt)

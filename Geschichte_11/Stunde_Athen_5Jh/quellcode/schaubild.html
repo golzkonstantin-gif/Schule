@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<!-- Stummes Verfassungsschaubild Athen Mitte 5. Jh. (vereinfacht nach LB S. 22, M1); mit #loesung ausgefüllt (Terrakotta = Eintrag). Tafeltauglich, tintensparend. -->
+<style>
+  :root { --dark:#2B2318; --terra:#AD4426; --muted:#5A5044; --line:#BFB5A5; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1600px; height: 840px; background: #fff; color: var(--dark); font-family: Carlito, Calibri, sans-serif; padding: 22px 34px; position: relative; }
+  h1 { font-family: Caladea, Cambria, serif; font-size: 38px; }
+  .box { position: absolute; border: 3px solid var(--dark); border-radius: 10px; padding: 8px 12px; text-align: center; background: #fff; }
+  .name { font-size: 27px; font-weight: 700; min-height: 34px; border-bottom: 2px solid var(--line); }
+  .info { font-size: 21px; color: var(--muted); margin-top: 5px; line-height: 1.25; }
+  .blank { display: inline-block; min-width: 76px; border-bottom: 2px solid var(--dark); text-align: center; }
+  .ein { color: var(--terra); font-weight: 700; }
+  body:not(.loesung) .ein { visibility: hidden; }
+  .pf { position: absolute; font-size: 24px; font-weight: 700; text-align: center; }
+  svg { position: absolute; left: 0; top: 0; }
+  .aus { position: absolute; font-size: 23px; font-weight: 700; }
+</style></head><body>
+<script>if (location.hash === "#loesung") document.body.classList.add("loesung");</script>
+<h1>Athen im 5. Jahrhundert: Wer entscheidet?</h1>
+<svg width="1600" height="840" viewBox="0 0 1600 840">
+  <defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="22" refY="12" orient="auto"><path d="M0,0 L24,12 L0,24 z" fill="#2B2318"/></marker></defs>
+  <line x1="560" y1="520" x2="215" y2="206" stroke="#2B2318" stroke-width="4" marker-end="url(#a)"/>
+  <line x1="690" y1="520" x2="600" y2="206" stroke="#2B2318" stroke-width="4" marker-end="url(#a)"/>
+  <line x1="900" y1="520" x2="990" y2="206" stroke="#2B2318" stroke-width="4" marker-end="url(#a)"/>
+  <line x1="1040" y1="520" x2="1380" y2="206" stroke="#2B2318" stroke-width="4" marker-end="url(#a)"/>
+</svg>
+<div class="box" style="left:40px;top:110px;width:350px"><div class="name"><span class="ein">Volksgericht</span></div><div class="info">Richter: <span class="blank"><span class="ein">6000</span></span> Bürger über 30</div></div>
+<div class="box" style="left:430px;top:110px;width:340px"><div class="name"><span class="ein">9 Archonten</span></div><div class="info">Beamte, 1 Jahr im Amt</div></div>
+<div class="box" style="left:810px;top:110px;width:360px"><div class="name"><span class="ein">Rat der 500</span></div><div class="info"><span class="blank"><span class="ein">50</span></span> je Phyle · bereitet vor</div></div>
+<div class="box" style="left:1210px;top:110px;width:350px"><div class="name"><span class="ein">10 Strategen</span></div><div class="info">führen das <span class="blank"><span class="ein">Heer</span></span></div></div>
+<div class="pf" style="left:250px;top:380px;width:110px"><span class="blank"><span class="ein">Los</span></span></div>
+<div class="pf" style="left:500px;top:380px;width:110px"><span class="blank"><span class="ein">Los</span></span></div>
+<div class="pf" style="left:960px;top:380px;width:110px"><span class="blank"><span class="ein">Los</span></span></div>
+<div class="pf" style="left:1250px;top:380px;width:120px"><span class="blank"><span class="ein">Wahl</span></span></div>
+<div class="box" style="left:420px;top:520px;width:760px"><div class="name"><span class="ein">Volksversammlung</span></div><div class="info">alle männlichen Bürger ab <span class="blank"><span class="ein">18</span></span> Jahren · beschließt Gesetze, Krieg und Frieden · kontrolliert alle Ämter · letztes Wort</div></div>
+<div class="aus" style="left:40px;top:715px">Ausgeschlossen:</div>
+<div class="box" style="left:240px;top:700px;width:200px;padding:6px"><div class="name" style="border:none;min-height:30px"><span class="ein">Frauen</span></div></div>
+<div class="box" style="left:460px;top:700px;width:200px;padding:6px"><div class="name" style="border:none;min-height:30px"><span class="ein">Metöken</span></div></div>
+<div class="box" style="left:680px;top:700px;width:200px;padding:6px"><div class="name" style="border:none;min-height:30px"><span class="ein">Sklaven</span></div></div>
+<div class="box" style="left:930px;top:700px;width:630px;padding:6px;border-style:dashed"><div class="info" style="margin:0;font-size:22px;color:#2B2318"><b>Bundesgenossen (Seebund):</b> zahlen <span class="blank" style="min-width:120px"><span class="ein">Tribute</span></span> – kein Bürgerrecht</div></div>
+</body></html>
