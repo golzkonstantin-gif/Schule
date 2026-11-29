@@ -110,7 +110,7 @@
 
 ### Athen im 5. Jahrhundert – wie funktionierte die Demokratie? (Mo 30.11., Einzelstunde)
 - Grundlage: LB „Die antike Welt“ S. 22 f. (1.2 Die Herrschaft des demos, M1 Verfassungsschaubild); Scan 29.11.
-- Material: `Stunde_Athen_5Jh/` – Text_Athen (34 Zeilen, nach LB), Fragen_Athen (8 Fragen als Tabelle, hinten stummes Schaubild nach M1), Hilfen_Lehrkraft_Athen, Antworten_Athen, Schaubild_Athen_Loesung, 13 Folien ≥ 27 pt, Handreichung. Rahmen wie Sparta: Input 5 – Einzelarbeit 25 – Auswertung 15.
+- Material: `Stunde_Athen_5Jh/` – Text_und_Fragen_Athen (ein Blatt doppelseitig: vorne Text, 34 Zeilen nach LB; hinten 8 Fragen als Tabelle – Wunsch der Lehrkraft 29.11.), Schaubild_Athen_stumm (eigenes Blatt nach M1); Einzelfassungen Text_Athen/Fragen_Athen bleiben, Hilfen_Lehrkraft_Athen, Antworten_Athen, Schaubild_Athen_Loesung, 13 Folien ≥ 27 pt, Handreichung. Rahmen wie Sparta: Input 5 – Einzelarbeit 25 – Auswertung 15.
 - Planungsentscheidungen: Wiederholung Ephialtes/Perikles (Wissens-Check); Daumenabfrage „wichtigste Ämter gewählt?“ → Aha: fast alles gelost; Abschluss „Demokratie – für wen?“ (Bürger einer Seebund-Stadt fragt). Volksversammlung „ab 18“ wie im LB (M1); ältere Materialien sagen „über 20“.
 - Rückmeldung der Lehrkraft: *(steht noch aus)*
 

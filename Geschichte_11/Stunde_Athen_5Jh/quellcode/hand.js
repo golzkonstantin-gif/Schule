@@ -15,8 +15,8 @@ const children = [
     ["Beitrag zur Reihe", "Abschluss der Athener Demokratie (BM 2): wie die Demokratie nach den Reformen bis Perikles funktionierte. Die Doppelstunde am Mittwoch fragt mit M4–M6 (LB S. 24 f.), ob Athen ein Vorbild für moderne Demokratien ist. Danach Sparta."],
   ], { firstFill: true, size: 19 }),
   h("Drucken"),
-  p("–  **Text_Athen** (A4, einseitig) – 1 pro Schüler.", { size: 19 }),
-  p("–  **Fragen_Athen** (A4 doppelseitig: vorne Fragentabelle, hinten stummes Schaubild quer) – 1 pro Schüler. Text und Fragen liegen nebeneinander.", { size: 19 }),
+  p("–  **Text_und_Fragen_Athen** (A4 doppelseitig: vorne Text mit Zeilennummern, hinten Fragentabelle) – 1 pro Schüler.", { size: 19 }),
+  p("–  **Schaubild_Athen_stumm** (A4 quer) – 1 pro Schüler, für die Auswertung (wer früher fertig ist, beginnt schon).", { size: 19 }),
   p("–  **Hilfen_Lehrkraft_Athen** und **Antworten_Athen** – nur für dich.", { size: 19 }),
   h("Verlauf"),
   table(W, [800, 1500, 4338, 2200, 800], ["Min.", "Phase", "Ablauf und Ansage", "Warum?", "Folie"], [
