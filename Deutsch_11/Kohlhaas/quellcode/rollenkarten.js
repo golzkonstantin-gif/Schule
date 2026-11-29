@@ -97,6 +97,14 @@ const ROLLEN = [
     fragen: ["Wer durfte studieren – und wer nicht?", "Wie sah der Tag eines Lehrlings aus?", "Wann galt man als erwachsen?", "Was machte man in der Freizeit, womit bekam man Ärger?", "Wie sehr bestimmte die Herkunft den Lebensweg?"],
     such: ["Brandenburgische Universität Frankfurt", "Karzer", "Zunft", "Walz"],
   },
+  {
+    nr: 11, icon: "schiffer", rolle: "Oderschiffer",
+    situation: "Ihr seid Schiffer auf der Oder und bringt Waren nach Frankfurt (Oder), um 1790.",
+    anker: "Schon 1668 wurde ganz in der Nähe von Frankfurt (Oder) ein Kanal fertig, der die Oder mit der Spree verband. Wohin konnte man von Frankfurt aus mit dem Schiff fahren – und was wurde transportiert?",
+    spur: "Nach einer großen Schlacht 1759 wurden Teile dieses Kanals zerstört.",
+    fragen: ["Wie bewegte man ein Schiff flussaufwärts, wenn der Wind nicht half?", "Was wurde geladen – und für wen?", "Wie lange dauerte eine Fahrt?", "Welche Gefahren gab es (Hochwasser, Eis, niedriges Wasser)?", "Wo schlief man unterwegs, und wovon lebte die Familie?"],
+    such: ["Friedrich-Wilhelm-Kanal", "Binnenschifffahrt", "Treideln", "Oder"],
+  },
 ];
 
 function cellOf(children, w, o = {}) {

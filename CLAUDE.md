@@ -114,7 +114,7 @@ Die folgenden Vorlieben und Reflexionen gelten für die gesamte weitere Planung,
 
 Ausführlich in `Deutsch_11/Reflexion.md` (Grundsätze, Lernstand, Literaturabgleich, Stundenlog, nächste Stunde). Kurzfassung der Abweichungen und Ergänzungen zu den Vorlieben oben:
 
-- **Einheit Kommunikation** (Schulz von Thun, Watzlawick, Störungen lösen), seit Oktober angewendet auf Kafkas „Brief an den Vater“ (Stunden von der Mentorin übernommen). 21 Schülerinnen und Schüler, Gruppen nach Sitzreihen.
+- **Einheit Kommunikation** (Schulz von Thun, Watzlawick, Störungen lösen), seit Oktober angewendet auf Kafkas „Brief an den Vater“ (Stunden von der Mentorin übernommen). 22 Schülerinnen und Schüler (Stand 29.11.), Gruppen nach Sitzreihen.
 - **Vorwissen in jeder Stunde abprüfen** (Folie, Antworten an die Tafel) – hat sich bewährt (Kafka-Appell, Okt.).
 - **Erarbeitung allein**, dann Unterrichtsgespräch; Partnerarbeit nur, wenn wirklich zielführend (zu zweit wird gequatscht). Lösungen im Unterrichtsgespräch, danach als Folie. Kein Gruppenpuzzle bei schweren Texten.
 - **Literarische Texte nach dem Muster der Mentorin:** Kontext zuerst, kurzer Auszug, ein Schwerpunkt, erst Kernbotschaft, dann Analyse; Leitfragen zu einzelnen Wörtern; immer ein Transfer. Vor dem Schreiben einen Beispielsatz gemeinsam formulieren (Modell). Aufgaben ohne Dopplungen.
