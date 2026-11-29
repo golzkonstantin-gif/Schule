@@ -165,7 +165,7 @@ doc.push(h3("Ablauf"));
 doc.push(grid([800, 900, 1200, 3300, 4006], ["Zeit", "AVIVA", "Folie", "Phase", "Alle Schüler …"], [
   ["2′", "A", "1–2", "Ziel und Ablauf", "hören zu"],
   ["10′", "V", "3", "Leseband", "lesen mit der angesagten Methode"],
-  ["4′", "I", "4–5", "Drei Merkmale + Beispiel Schwimmen", "lesen mit, ordnen die Farben den Merkmalen zu"],
+  ["4′", "I", "4–5", "Drei Merkmale + Beispiel Tischtennis", "lesen mit, ordnen die Farben den Merkmalen zu"],
   ["24′", "V", "6–7", "Hauptteil schreiben (Baustein, Stichwörter, Absatz)", "schreiben allein ins Heft (Stichwörter, Absatz); * zweiter Absatz"],
   ["5′", "A", "8", "Zielcheck: prüfen und vorlesen", "prüfen den eigenen Absatz mit drei Fragen, prüfen beim Vorlesen mit"],
 ], { bold: [true, true, false, true, false], colors: [C.hv, C.hv, MUTED, NAVY, null], h: 320 }));
@@ -187,7 +187,7 @@ doc.push(...steps([["partner", { say: "Nehmt euren Leseband-Text. Heute lest ihr
 doc.push(avivaPhase("I", "Informieren: drei Merkmale des Hauptteils", 4));
 doc.push(...steps([
   ["zuhoeren", { say: "Stifte liegen. Ihr hört nur zu. In der Einleitung habt ihr im Überblick angekündigt, was kommt. Das schreibt ihr jetzt im Hauptteil. Dafür gibt es wieder drei Merkmale: Erstens ein Absatz mit Teilüberschrift – ein Unterthema pro Absatz. Zweitens Fakten und Fachbegriffe – und die erklärt ihr. Drittens ein Beispiel oder eine Zahl. Die Satzanfänge stehen auf dem Schnipsel. Klebt ihn unter eure Einleitung.", do: ["Folie 4. Merksatz-Schnipsel austeilen, einkleben lassen (nicht abschreiben)."] }],
-  ["gemeinsam", { say: "Hier ein Beispiel zum Schwimmen. Welche Farbe gehört zu welchem Merkmal?", sol: "blau: Teilüberschrift „Das Training“ + Unterthema (Dauer, Ablauf) · rot: Fachbegriff „Intervall“ wird erklärt · grün: Beispiel und Zahlen (zehnmal 100 Meter, neunmal pro Woche)", do: ["Folie 5. Nur zwei, drei Antworten, dann sofort weiter."] }],
+  ["gemeinsam", { say: "Hier ein Beispiel aus meinem Sport, Tischtennis. Welche Farbe gehört zu welchem Merkmal?", sol: "blau: Teilüberschrift „Das Training“ + Unterthema (Dauer, Ablauf) · rot: Fachbegriff „Balleimertraining“ wird erklärt · grün: Beispiel und Zahlen (100 Vorhandschläge, acht- bis zehnmal pro Woche)", do: ["Folie 5. Nur zwei, drei Antworten, dann sofort weiter."] }],
 ]));
 
 doc.push(avivaPhase("V", "Verarbeiten: Hauptteil zur eigenen Sportart schreiben", 24));

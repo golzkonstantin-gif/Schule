@@ -113,7 +113,7 @@ const muster = (s, y, fs, h) => {
   txt(s, rest.map(([x, k]) => ({ text: x, options: { color: COLS[k - 1], bold: k === 1 } })), { x: 0.6, y: y + fs * 0.035, w: 12.1, h, fontSize: fs });
 };
 {
-  const s = base("Informieren · Beispiel", "So kann ein Absatz aussehen (Beispiel: Schwimmen)", "Schwimmen macht in der Klasse niemand – so wird nicht abgeschrieben. Nur kurz zeigen: Welche Farbe gehört zu welchem Merkmal? Dann sofort Schreibauftrag.");
+  const s = base("Informieren · Beispiel", "So kann ein Absatz aussehen (Beispiel: Tischtennis)", "Tischtennis (Sportart der Lehrkraft) macht in der Klasse niemand – so wird nicht abgeschrieben. Nur kurz zeigen: Welche Farbe gehört zu welchem Merkmal? Dann sofort Schreibauftrag.");
   muster(s, 1.6, 22, 2.6);
   D.MERK.forEach(([a], i) => {
     box(s, 0.6 + i * 4.1, 5.0, 3.85, 0.6, WHITE, { line: COLS[i], lw: 2 });

@@ -23,8 +23,8 @@ module.exports = {
   ],
   MUSTER: [
     ["Das Training", "h"],
-    ["Ein Schwimmtraining dauert meist zwei Stunden. Zuerst schwimmen sich die Sportler ein, danach folgen Technik- und Intervallübungen. ", 1],
-    ["Bei einem Intervall schwimmt man eine Strecke mehrmals schnell und macht dazwischen kurze Pausen. ", 2],
-    ["Zum Beispiel schwimmt man zehnmal 100 Meter mit je 20 Sekunden Pause. Viele Leistungsschwimmer trainieren neunmal pro Woche.", 3],
+    ["Ein Tischtennistraining dauert meist zwei Stunden. Zuerst wärmen sich die Spieler auf, danach folgen Technikübungen und Balleimertraining. ", 1],
+    ["Beim Balleimertraining spielt der Trainer viele Bälle schnell hintereinander zu, sodass man einen Schlag sehr oft wiederholt. ", 2],
+    ["Zum Beispiel spielt man 100 Vorhandschläge hintereinander. Viele Leistungsspieler trainieren acht- bis zehnmal pro Woche.", 3],
   ],
 };
