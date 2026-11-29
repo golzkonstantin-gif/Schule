@@ -81,10 +81,10 @@ function aufgabe(titel, schritte, zeit, form, notes, muster, o = {}) {
 
 // ===== 4 Einstieg: richtig oder falsch? =====
 const AUSSAGEN = [
-  ["Um 1800 hatte Frankfurt (Oder) mehr Einwohner als heute.", "falsch", "Um 1800 lebten hier rund 12.500 Menschen (mit Militär) – heute sind es rund 56.600."],
+  ["Um 1800 hatte Frankfurt (Oder) mehr Einwohner als heute.", "falsch", "Um 1800 hatte Frankfurt (Oder) weniger Einwohner als heute: rund 12.500 (mit Militär), heute rund 56.600."],
   ["Um 1790 gehörte Frankfurt (Oder) zu Preußen und wurde von einem König regiert.", "richtig", "König war Friedrich Wilhelm II. (1786–1797)."],
-  ["Das heutige Słubice gehörte damals zu Frankfurt (Oder).", "richtig", "Es war die Dammvorstadt am Ostufer der Oder – bis 1945."],
-  ["Man konnte mit der Eisenbahn von Berlin nach Frankfurt (Oder) fahren.", "falsch", "Die Bahnstrecke wurde erst 1842 eröffnet."],
+  ["Das heutige Słubice gehörte damals zu Frankfurt (Oder).", "richtig", "Es war bis 1945 die Dammvorstadt am Ostufer der Oder."],
+  ["Man konnte mit der Eisenbahn von Berlin nach Frankfurt (Oder) fahren.", "falsch", "Man konnte noch nicht mit der Eisenbahn fahren – die Strecke wurde erst 1842 eröffnet."],
 ];
 {
   const s = base("Frankfurt (Oder) damals – richtig oder falsch?", { time: "3 Min." });
@@ -98,17 +98,21 @@ const AUSSAGEN = [
   txt(s, [{ text: "Muster: ", options: { bold: true, color: GOLD } }, { text: "1 – r  (oder f)" }], { x: 0.5, y: 6.65, w: 6, h: 0.6 });
   s.addNotes("Vorwissen aktivieren. Ansage: „Jetzt arbeitet ihr allein. Schreibt die Nummer und r oder f ins Heft.“ 3 Minuten. Danach Lösungsfolie: Aussagen nacheinander aufdecken, Kurzbegründung vorlesen, alle verbessern mit Grün.");
 }
-{
-  const s = base("Lösung");
-  AUSSAGEN.forEach(([a, l, b], i) => {
-    const y = 1.2 + i * 1.42;
-    rect(s, 0.5, y, 12.3, 1.3, l === "richtig" ? GREENL : "FCEDEC", { line: "D5DCEC", lw: 0.75 });
-    txt(s, String(i + 1), { x: 0.75, y, w: 0.5, h: 1.3, bold: true, color: RED, valign: "middle" });
-    txt(s, l, { x: 1.25, y, w: 1.6, h: 1.3, bold: true, color: l === "richtig" ? GREEN : RED, valign: "middle" });
-    txt(s, b, { x: 2.9, y, w: 9.7, h: 1.3, valign: "middle" });
-  });
-  s.addNotes("Lösungen nacheinander besprechen (Animation optional), alle verbessern mit Grün. Überleitung: „Wie sah der Alltag damals aus? Das findet ihr jetzt selbst heraus.“ Quellen: Wikipedia „Frankfurt (Oder)“ (Einwohnertabelle, Bahn 1842, Dammvorstadt).");
-}
+// Lösungen: je Aussage eine Folie – erst die Aussage, dann richtig/falsch mit Korrektur
+AUSSAGEN.forEach(([a, l, b], i) => {
+  const s = base("Lösung " + (i + 1) + " von " + AUSSAGEN.length);
+  txt(s, "Aussage", { x: 0.5, y: 1.25, w: 12.3, h: 0.5, bold: true, color: MUTED });
+  rect(s, 0.5, 1.8, 12.3, 1.5, LIGHT, { line: "D5DCEC", lw: 0.75 });
+  txt(s, String(i + 1), { x: 0.75, y: 1.8, w: 0.6, h: 1.5, bold: true, color: RED, valign: "middle" });
+  txt(s, a, { x: 1.4, y: 1.8, w: 11.2, h: 1.5, valign: "middle", italic: true });
+  const ok = l === "richtig";
+  rect(s, 0.5, 3.65, 3.2, 0.85, ok ? GREEN : RED, { r: 0.12 });
+  txt(s, ok ? "✓ richtig" : "✗ falsch", { x: 0.5, y: 3.65, w: 3.2, h: 0.85, bold: true, color: WHITE, align: "center", valign: "middle" });
+  txt(s, ok ? "Beleg" : "Korrektur", { x: 0.5, y: 4.75, w: 12.3, h: 0.5, bold: true, color: MUTED });
+  rect(s, 0.5, 5.3, 12.3, 1.5, ok ? GREENL : "FCEDEC", { line: ok ? GREEN : RED, lw: 1.5 });
+  txt(s, b, { x: 0.8, y: 5.3, w: 11.8, h: 1.5, valign: "middle" });
+  s.addNotes((i === 0 ? "Lösungen nacheinander aufdecken. Ansage: „Vergleicht und verbessert mit Grün.“ " : "") + (ok ? "Richtig – Beleg vorlesen." : "Falsch – erst fragen: „Wie lautet die Aussage richtig?“, dann Korrektur zeigen.") + (i === AUSSAGEN.length - 1 ? " Überleitung: „Wie sah der Alltag damals aus? Das findet ihr jetzt selbst heraus.“ Quellen: Wikipedia „Frankfurt (Oder)“ (Einwohnertabelle, Bahn 1842, Dammvorstadt)." : ""));
+});
 
 // ===== 5 Die 11 Rollen =====
 {
