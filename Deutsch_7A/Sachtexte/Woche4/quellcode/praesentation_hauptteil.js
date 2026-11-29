@@ -130,7 +130,19 @@ uebung("Verarbeiten · Schreiben", "Schreibe den Hauptteil: Sachtext über deine
   txt(s, "Beispiel:", { x: 0.6, y, w: 2, h: 0.3, fontSize: 13, bold: true, color: MUTED });
   txt(s, D.MUSTER.slice(1).map(([x, k]) => ({ text: x, options: { color: COLS[k - 1] } })), { x: 0.6, y: y + 0.3, w: 12.1, h: 0.95, fontSize: 13 });
 });
-// 7 Zielcheck
+// 7 Leitfragen – bleibt während des Schreibens stehen
+{
+  const s = base("Verarbeiten · Schreiben", "Worüber kann ich schreiben?", "Während des Schreibens stehen lassen (im Wechsel mit Folie 6). Wer nicht weiß, worüber er schreiben soll: einen Baustein wählen und die Leitfragen in Stichwörtern beantworten. Den Hilfe-Schnipsel gibt es zusätzlich bei Bedarf.");
+  txt(s, [{ text: "1 ", options: { bold: true, color: RED } }, { text: "Wähle einen Baustein.   " }, { text: "2 ", options: { bold: true, color: RED } }, { text: "Beantworte die Leitfragen in Stichwörtern im Heft.   " }, { text: "3 ", options: { bold: true, color: RED } }, { text: "Mach daraus Sätze." }], { x: 0.6, y: 1.45, w: 12.1, h: 0.4, fontSize: 17, bold: true });
+  D.BAUST.forEach(([name, qs], k) => {
+    const x = 0.6 + (k % 2) * 6.15, y = 2.0 + Math.floor(k / 2) * 2.2;
+    box(s, x, y, 5.95, 2.1, LIGHT, { line: "C9D3EA" });
+    txt(s, name, { x: x + 0.25, y: y + 0.1, w: 5.5, h: 0.4, fontFace: HEAD, fontSize: 21, bold: true });
+    txt(s, qs.map(([q]) => ({ text: q, options: { bullet: { code: "25B8" }, breakLine: true } })), { x: x + 0.25, y: y + 0.55, w: 5.55, h: 1.5, fontSize: 17, paraSpaceAfter: 2 });
+  });
+  txt(s, "Denk an die drei Merkmale: Teilüberschrift · Fachbegriff erklären · Beispiel oder Zahl", { x: 0.6, y: 6.45, w: 12.1, h: 0.35, fontSize: 15, italic: true, color: MUTED, align: "center" });
+}
+// 8 Zielcheck
 {
   const s = base("Auswerten · Zielcheck", "Zielcheck: Ziel erreicht?", "Jeder prüft den eigenen Absatz mit den drei Fragen (✓/✗ am Rand). Ein bis zwei Schüler lesen vor (verschiedene Sportarten), die Klasse prüft mit den drei Fragen und begründet. Notieren, wem noch ein Merkmal fehlt. Ausblick: Schluss des Sachtexts.");
   txt(s, [{ text: "Ziel: ", options: { bold: true, color: RED } }, { text: D.ZIEL, options: { italic: true } }], { x: 0.6, y: 1.5, w: 12.1, h: 0.8, fontSize: 18 });
