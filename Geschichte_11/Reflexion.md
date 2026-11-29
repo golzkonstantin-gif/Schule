@@ -14,6 +14,7 @@
 - **25.11.:** Klausur, 90 Min. (Peisistratos – Kleisthenes – Perikles); Aufgaben: Einleitung mit Themenfrage und TATTEA, Position des Verfassers, Urteil.
 - **25.11.: Klausur geschrieben** (Thema Solon, Stand 17.11.). Weiteres Vorgehen offen (Ideen 25.11. im Chat).
 - **Reihenplan bis Ende Januar (Lehrkraft, 29.11.):** erst Athener Demokratie beenden (Mo 30.11. ES Athen im 5. Jh., LB S. 22 f.; Mi 2.12. DS Vorbild für moderne Demokratie? M4–M6), dann Sparta (ES, fertig), dann Vergleich Athen–Sparta (DS, Gruppenpuzzle, komplexer), dann Präsentationen zum Peloponnesischen Krieg in Kleingruppen bis Ende Januar.
+- **Vorhaben letzte Woche vor Weihnachten: Film „300“ (Antike im Film, BM 2).** Gruppen mit je einem Beobachtungsschwerpunkt nach einer Vorlage der Lehrkraft (Scan 29.11., ursprünglich für eine Doku über Charles I./Cromwell): 1 Inhalt, 2 Sachliche Richtigkeit, 3 Musik & Geräusche, 4 Visuelle Gestaltung, 5 Sprache. Jede Gruppe vergibt in ihrem Schwerpunkt **höchstens 2 Sterne** und begründet die Bewertung. Ausarbeitung erst, wenn es so weit ist (Lehrkraft).
 - Lehrbuch: Zu Kleisthenes steht im Buch wenig (Doppelseite „Die antike Welt“ S. 16/17, M6a/b nicht gescannt) – Sachinformationen werden ergänzt.
 
 ## Lernstand (aktueller Stand)
