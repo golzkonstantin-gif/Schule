@@ -38,7 +38,7 @@ function schnipsel() {
   const SW = 9800, SH = N === 5 ? 1500 : 930, FS = N === 5 ? 28 : 23, LS = N === 5 ? 46 : 34;
   const rows = [];
   for (let r = 0; r < N; r++) {
-    const mk = (i) => { const e = E[MIX[i] - 1]; return cell(p([t(LET[MIX[i]] + "   ", { font: "Cambria", bold: true, size: LS, color: "D9534F" }), t(e[0] + ": ", { bold: true, size: FS, color: NAVY }), t(e[1], { size: FS })]), { w: SW, b: { top: bd("5B6B8C", 6, BorderStyle.DASHED), bottom: bd("5B6B8C", 6, BorderStyle.DASHED), left: bd("5B6B8C", 6, BorderStyle.DASHED), right: bd("5B6B8C", 6, BorderStyle.DASHED) }, fill: "FFFFFF" }); };
+    const mk = (i) => { const e = E[MIX[i] - 1]; return cell(p([t(LET[MIX[i]] + "   ", { font: "Cambria", bold: true, size: LS, color: "D9534F" }), ...(N === 5 ? [] : [t(e[0] + ": ", { bold: true, size: FS, color: NAVY })]), t(e[1], { size: FS })]), { w: SW, b: { top: bd("5B6B8C", 6, BorderStyle.DASHED), bottom: bd("5B6B8C", 6, BorderStyle.DASHED), left: bd("5B6B8C", 6, BorderStyle.DASHED), right: bd("5B6B8C", 6, BorderStyle.DASHED) }, fill: "FFFFFF" }); };
     rows.push(new TableRow({ height: { value: SH, rule: "exact" }, children: [mk(r)] }));
   }
   const tb = new Table({ width: { size: SW, type: WidthType.DXA }, columnWidths: [SW], rows, alignment: AlignmentType.CENTER });
