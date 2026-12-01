@@ -35,13 +35,20 @@ function blatt(loesung) {
 }
 // Schnipselblatt (gemischt), Schnittlinien gestrichelt
 function schnipsel() {
-  const SW = 9800, SH = N === 5 ? 1500 : 930, FS = N === 5 ? 28 : 23, LS = N === 5 ? 46 : 34;
+  const SW = 9800, SH = N === 5 ? 1260 : 930, FS = N === 5 ? 24 : 23, LS = N === 5 ? 38 : 34;
   const rows = [];
   for (let r = 0; r < N; r++) {
     const mk = (i) => { const e = E[MIX[i] - 1]; return cell([p([t(LET[MIX[i]] + "   ", { font: "Cambria", bold: true, size: LS, color: "D9534F" }), ...(N === 5 ? [] : [t(e[0] + ": ", { bold: true, size: FS, color: NAVY })]), t(e[1], { size: FS })]), ...(N === 5 ? [p([t("Datum: ", { size: 26, bold: true, color: "000000" }), t("\t", { size: 26, bold: true, color: "000000" })], { tabs: [{ type: TabStopType.LEFT, position: 5200, leader: LeaderType.UNDERSCORE }], before: 100 })] : [])], { w: SW, b: { top: bd("5B6B8C", 6, BorderStyle.DASHED), bottom: bd("5B6B8C", 6, BorderStyle.DASHED), left: bd("5B6B8C", 6, BorderStyle.DASHED), right: bd("5B6B8C", 6, BorderStyle.DASHED) }, fill: "FFFFFF" }); };
     rows.push(new TableRow({ height: { value: SH, rule: "exact" }, children: [mk(r)] }));
   }
   const tb = new Table({ width: { size: SW, type: WidthType.DXA }, columnWidths: [SW], rows, alignment: AlignmentType.CENTER });
+  if (N === 5) {
+    // zwei Sätze pro A4-Blatt (zwei Personen), in der Mitte teilen
+    const nameLine = () => p([t("Schnipsel   ", { font: "Cambria", size: 26, bold: true, color: NAVY }), t("Name: ______________________________", { size: 20, color: "000000" })], { before: 60, after: 60 });
+    const cutLine = p([t("✂ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -", { size: 18, color: MUTED })], { before: 120, after: 80, align: AlignmentType.CENTER });
+    const tb2 = new Table({ width: { size: SW, type: WidthType.DXA }, columnWidths: [SW], rows: rows.map((r) => r), alignment: AlignmentType.CENTER });
+    return [...kopf("", "").slice(0, 1), nameLine(), tb, cutLine, nameLine(), tb2];
+  }
   return [...kopf("Schnipsel", ""), tb];
 }
 async function save(name, children) {
