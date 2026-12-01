@@ -276,6 +276,13 @@ const rows = [
   r("der Überblick", "die Überblicke", "**przegląd**, ogólny obraz", "einen Überblick geben"),
   r("der Hauptteil", "die Hauptteile", "**część główna** (tekstu)", "Der Hauptteil folgt auf die Einleitung."),
   r("die Leitfrage · das Stichwort", "die Leitfragen · die Stichwörter", "**pytanie pomocnicze** · **słowo-klucz**", "Beantworte die Leitfragen in Stichwörtern."),
+  r("der Schluss", "die Schlüsse", "**zakończenie** (tekstu)", "Der Schluss fasst zusammen."),
+  r("die Rechtschreibung · die Zeichensetzung", "–", "**ortografia** · **interpunkcja**", "R = Rechtschreibung, Z = Zeichensetzung"),
+  r("die Partnerkorrektur", "die Partnerkorrekturen", "**korekta w parach**", "Tauscht die Hefte."),
+  r("die Nominalisierung", "die Nominalisierungen", "**czasownik użyty jako rzeczownik** (biegać → bieganie)", "das Laufen, beim Werfen"),
+  r("das Signalwort", "die Signalwörter", "**słowo-sygnał** (np. rodzajnik, beim, zum)", "Signalwort davor → groß"),
+  r("der Artikel · die Präposition", "die Artikel · die Präpositionen", "**rodzajnik** · **przyimek**", "das, ein · bei, zu, nach"),
+  r("das Possessivpronomen · das Adjektiv", "die Possessivpronomen · die Adjektive", "**zaimek dzierżawczy** · **przymiotnik**", "mein, dein · schnell, laut"),
 ];
 
 const doc = [
