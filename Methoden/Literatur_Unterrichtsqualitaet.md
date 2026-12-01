@@ -119,6 +119,29 @@ Dazu gelten:
 - **Direkt oder indirekt wird pro Phase entschieden, nicht für die ganze Stunde.** Im Skript steht bei „Warum“, ob eine Phase von der Lehrkraft geführt (direkt) oder von den Schülern gesteuert wird (indirekt), z. B. direkte Erklärung in „Informieren“, selbstständige Anwendung am Ende von „Verarbeiten“.
 - Laufzettel, Portfolio und Daumenprobe werden nicht eingeführt (wenige Arbeitsblätter, keine Selbsteinschätzung). Die Lern-Landkarte kann als Heftseite am Ende der Balladen sinnvoll sein.
 
+## Bilder und Karikaturen deuten (Stand 01.12., Bezug nehmen, sobald Bildarbeit vorkommt)
+
+Anlass: Die Lehrkraft fragte, wie Schüler ein Bild (z. B. eine Karikatur) deuten können und wie ikonographisches Vorwissen (damals/heute) reaktiviert wird. Das gilt für alle Klassen und Fächer; Claude greift darauf zurück, wenn eine solche Situation in der Planung auftritt.
+
+**Grundsatz, der den Schülern ausdrücklich erklärt wird:** Offizielle Bilder (Herrscherporträts, heute z. B. offizielle Fotos aus dem Oval Office) haben immer eine Intention. Motiv, Ausschnitt, Haltung, Kleidung, Insignien, Raum und Veröffentlichung sind bewusst gewählt und nicht willkürlich. Leitfragen für die Klasse:
+- Wer hat das Bild in Auftrag gegeben oder veröffentlicht?
+- Was soll es zeigen (Macht, Würde, Nähe, Stärke)? Woran erkennt man das?
+- Was ist zu sehen, was fehlt oder bleibt außerhalb des Bildausschnitts?
+- Für wen ist das Bild gemacht?
+
+Beispiele aus unterschiedlichen Zeiten und Lagern wählen (Kontroversitätsgebot, kein Überwältigen), damit die Fragen als Werkzeug dienen und nicht als Meinung.
+
+**Vorwissen kritisch prüfen:** Heutiges Symbolwissen (Rote Karte, Pokal, Herz, Logos, Emojis, Memes) ist meist vorhanden und wird reaktiviert. Historisches Symbolwissen (Waage, Michel, Adler, Ketten, Krone) ist oft nicht vorhanden. Es wird nicht reaktiviert, sondern von der Lehrkraft als Symbolspeicher geliefert (Bild plus Bedeutung, Fachbegriffe mit Artikel und Plural für S-PL).
+
+**Mögliche Abfolge (AVIVA, direktes Vorgehen):**
+1. **Vorwissen aktivieren (heute):** Einzelarbeit, 2–3 Minuten: drei Symbole aus Sport oder Alltag mit Bedeutung notieren, dann Stichproben und kurz Plenum. Beispiele aus dem Leistungssport, wo es passt.
+2. **Brücke damals/heute:** dasselbe Symbol in anderer Zeit; Symbolspeicher für Fehlendes.
+3. **Modellieren:** Die Lehrkraft deutet laut: Beschreiben (nur was man sieht), Analysieren (Symbole, Übertreibung, Beschriftung, Personifikation), Deuten (Aussage, Absicht, Kontext). Warnung vor dem Fehler: nicht sofort deuten, nicht wörtlich nehmen.
+4. **Angeleitet üben mit Teillösung,** dann selbstständig an einem zweiten Bild (erst allein, dann Austausch). Hilfen: Wortspeicher und Satzanfänge, keine fertigen Sätze.
+5. **Heute-Variante:** dieselbe Aussage in einer heutigen Karikatur oder einem Meme; welche Symbole würden wir heute wählen? Optional Werturteil mit offengelegtem Maßstab.
+
+**Zeit:** In einer 45-Minuten-Stunde reichen Reaktivierung, Brücke und Modellieren; Üben folgt in der nächsten Stunde. „Auswerten“ wird dabei nicht gestrichen.
+
 ## Hinweis für schriftliche Entwürfe
 
 Falls bei einer Hospitation ein schriftlicher Entwurf verlangt wird, lässt sich das Tafelskript in dieses Muster überführen: Lehr- und Lernbedingungen, Sequenzplanung, didaktisch-methodisches Konzept, Verlaufsplanung (Phase, Zeit, Inhalt, Impulse, erwartetes Schülerverhalten, Organisationsform, Medien), didaktische Reserve (bei uns: Phasen mit *).
