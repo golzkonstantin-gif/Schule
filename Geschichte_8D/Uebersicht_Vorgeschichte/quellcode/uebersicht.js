@@ -47,7 +47,7 @@ function schnipsel() {
     const nameLine = () => p([t("Schnipsel   ", { font: "Cambria", size: 26, bold: true, color: NAVY }), t("Name: ______________________________", { size: 20, color: "000000" })], { before: 60, after: 60 });
     const cutLine = p([t("✂ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -", { size: 18, color: MUTED })], { before: 120, after: 80, align: AlignmentType.CENTER });
     const tb2 = new Table({ width: { size: SW, type: WidthType.DXA }, columnWidths: [SW], rows: rows.map((r) => r), alignment: AlignmentType.CENTER });
-    return [...kopf("", "").slice(0, 1), nameLine(), tb, cutLine, nameLine(), tb2];
+    return [...kopf("", "").slice(0, 1), tb, cutLine, tb2];
   }
   return [...kopf("Schnipsel", ""), tb];
 }
