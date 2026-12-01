@@ -51,7 +51,10 @@ const d = [band,
   tbA,
   new Paragraph({ children: [new PageBreak()], spacing: { after: 0 } }),
   tbB,
-  p([t("Gesamt: ______ / 30  (+ 1 Zusatzpunkt)", { bold: true, size: 22 }), t("      Note nach dem Schlüssel des Tests (Prozent): ______", { size: 20 })], { before: 120, after: 40 }),
+  p([t("Gesamt: ______ / 30  (+ 1 Zusatzpunkt)", { bold: true, size: 22 }), t("      Note: ______", { bold: true, size: 22 })], { before: 80, after: 20 }),
+  new Paragraph({ children: [new TextRun({ text: "Punkte und Notenschlüssel (30 Punkte, Prozentschlüssel wie im Test; der Zusatzpunkt wird addiert)", font: "Cambria", size: 22, bold: true, color: NAVY })], spacing: { before: 140, after: 60 } }),
+  new Table({ width: { size: 11200, type: WidthType.DXA }, columnWidths: [1600, 1600, 1600, 1600, 1600, 1600, 1600], rows: [["Note", "1", "2", "3", "4", "5", "6"], ["Punkte", "30 – 28", "27 – 25", "24 – 21", "20 – 15", "14 – 9", "8 – 0"], ["Prozent", "ab 92 %", "ab 81 %", "ab 67 %", "ab 50 %", "ab 30 %", "unter 30 %"]].map((r, i) => new TableRow({ cantSplit: true, children: r.map((c, j) => cell(p(t(c, { bold: i === 0 || j === 0, size: 18, color: i === 0 ? "FFFFFF" : "000000" }), { align: AlignmentType.CENTER }), 1600, { fill: i === 0 ? NAVY : (j === 0 ? L1 : "FFFFFF"), b: bx(i === 0 ? NAVY : "B8C2DB", 6) })) })) }),
+  p(t("Hinweis: Der Schlüssel ist ein Vorschlag (üblicher Prozentschlüssel) und kann an die schulinterne Vorgabe angepasst werden.", { size: 17, italics: true, color: MUTED }), { before: 40 }),
   p(t("Bemerkung: ____________________________________________________________________________________________________________", { size: 19 }), { before: 40 })];
 (async () => {
   const doc = new Document({ styles: { default: { document: { run: { font: "Calibri", size: 19 } } } }, sections: [{ properties: { page: { size: { width: 11906, height: 16838, orientation: PageOrientation.LANDSCAPE }, margin: { top: 500, bottom: 500, left: 600, right: 600 } } }, footers: { default: footer }, children: d }] });
