@@ -20,20 +20,20 @@ function slide(kicker, title, notes) {
 }
 const bar = (s, runs) => { box(s, 0.6, 6.25, 12.15, 0.8, NAVY); s.addText(runs, { isTextBox: true, x: 0.9, y: 6.25, w: 11.6, h: 0.8, fontFace: BODY, fontSize: 27, color: WHITE, valign: "middle", margin: 0 }); };
 const LET = require("./daten.js").LETTER;
-const SHORT = [["1715", "Ludwig XIV. stirbt, hohe Schulden"], ["1778 bis 1783", "Krieg in Amerika, noch mehr Schulden"], ["1787", "Steuerplan scheitert"], ["1788", "Missernte, Staatsbankrott droht"], ["August 1788", "König kündigt Generalstände an"], ["Frühjahr 1789", "Wahl, Beschwerdehefte"], ["5. Mai 1789", "Generalstände werden eröffnet"], ["17. Juni 1789", "Nationalversammlung"], ["20. Juni 1789", "Ballhausschwur"], ["Anfang Juli 1789", "Soldaten um Paris"], ["14. Juli 1789", "Sturm auf die Bastille"], ["Sommer 1789", "Bauern greifen Schlösser an"], ["4. August 1789", "Vorrechte abgeschafft"], ["26. August 1789", "Erklärung der Menschenrechte"]];
+const SHORT = [["17. Juni 1789", "Nationalversammlung"], ["20. Juni 1789", "Ballhausschwur"], ["14. Juli 1789", "Sturm auf die Bastille"], ["4. August 1789", "Vorrechte abgeschafft"], ["26. August 1789", "Erklärung der Menschenrechte"]];
 // Fortschrittsleiste: 14 Punkte, bis "upto" gefüllt
-function dots(s, upto, from) { for (let i = 1; i <= 14; i++) { const x = 0.6 + (i - 1) * 0.87; s.addShape(pres.shapes.OVAL, { x, y: 1.62, w: 0.3, h: 0.3, fill: { color: i >= from && i <= upto ? RED : i < from ? NAVY : LIGHT2 }, line: { type: "none" } }); } s.addShape(pres.shapes.LINE, { x: 0.75, y: 1.77, w: 11.3, h: 0, line: { color: ICE, width: 1 } }); }
+function dots(s, upto, from) { for (let i = 1; i <= 5; i++) { const x = 0.6 + (i - 1) * 2.6; s.addShape(pres.shapes.OVAL, { x, y: 1.62, w: 0.3, h: 0.3, fill: { color: i >= from && i <= upto ? RED : i < from ? NAVY : LIGHT2 }, line: { type: "none" } }); } s.addShape(pres.shapes.LINE, { x: 0.75, y: 1.77, w: 10.4, h: 0, line: { color: ICE, width: 1 } }); }
 
 // 1 Auftrag
 {
   const s = slide("Vorwissen aktivieren · Übung 1", "Die Vorgeschichte in der richtigen Reihenfolge",
     "Dient dem Ziel „Ich kann die Ereignisse von 1715 bis zur Menschenrechtserklärung in die richtige Reihenfolge bringen“. Ansage: „Stifte liegen. Ihr hört nur zu. Jetzt arbeitet ihr zu zweit. Flüsterstufe. Nur dein Partner hört dich. Die Aufgabe steht an der Tafel.“ Jede Person hat Blatt und Schnipsel. Legt, nicht kleben. Durch die Reihen gehen, nichts verraten. Wer fertig ist: Stift hinlegen.");
   box(s, 0.6, 1.7, 12.15, 3.3, LIGHT2);
-  ["Lege die 14 Schnipsel in die richtige Reihenfolge.", "Sprich mit deinem Partner: Was war zuerst, was danach?", "Klebe noch nicht auf. Wir kontrollieren gemeinsam."].forEach((st, i) => { circ(s, i + 1, 0.85, 1.95 + i * 1.0, 0.5, NAVY); txt(s, st, { x: 1.65, y: 1.95 + i * 1.0, w: 10.8, h: 0.9, fontSize: 27, bold: true }); });
+  ["Lege die 5 Schnipsel in die richtige Reihenfolge.", "Sprich mit deinem Partner: Was war zuerst, was danach?", "Klebe noch nicht auf. Wir kontrollieren gemeinsam."].forEach((st, i) => { circ(s, i + 1, 0.85, 1.95 + i * 1.0, 0.5, NAVY); txt(s, st, { x: 1.65, y: 1.95 + i * 1.0, w: 10.8, h: 0.9, fontSize: 27, bold: true }); });
   bar(s, [{ text: "Zeit: ", options: { bold: true } }, { text: "3 Min. · zu zweit · Flüsterstufe      ", options: {} }, { text: "Fertig? Stift hinlegen.", options: { italic: true, color: ICE } }]);
 }
 // 2 bis 4 Kontrolle
-const groups = [[1, 5, "Kontrolle 1: Felder 1 bis 5", "Aufdecken, Feld für Feld. Frage bei jedem Feld: „Warum steht es vor dem nächsten?“ Stichproben 2 bis 3 Personen. Feld 2 und 3 stehen oft vertauscht: 1787 (Steuerplan) kommt nach dem Krieg in Amerika. Verbessern mit Grün (nur Zahlen am Blatt, noch nichts kleben)."], [6, 10, "Kontrolle 2: Felder 6 bis 10", "Feld 7 (5. Mai) vor Feld 8 (17. Juni), Feld 9 (20. Juni) direkt danach: Warum? Der König erkennt die Versammlung nicht an. Feld 10 (Anfang Juli): Soldaten, weil er Angst vor der Versammlung hat."], [11, 14, "Kontrolle 3: Felder 11 bis 14", "Feld 11 Bastille, Feld 12 Aufstände im Sommer, Feld 13 (4. August) und 14 (26. August). Frage: „Was haben Bastille und Aufstände mit dem 4. August zu tun?“ Danach: Alles gleich? Dann jetzt aufkleben."]];
+const groups = [[1, 5, "Kontrolle: Felder 1 bis 5", "Aufdecken, Feld für Feld. Frage bei jedem Feld: „Warum steht es vor dem nächsten?“ Stichproben 2 bis 3 Personen. 17. Juni vor 20. Juni: Der König erkennt die Versammlung nicht an. 14. Juli: Aufstände und Bastille, 4. August: Der König kontrolliert nicht mehr alles. Verbessern mit Grün (noch nicht kleben)."]];
 groups.forEach(([a, b, title, note]) => {
   const s = slide("Vorwissen aktivieren · Kontrolle", title, "Ansage: „Stifte liegen. Ihr hört nur zu. Vergleicht und verbessert mit Grün.“ " + note);
   dots(s, b, a);
@@ -50,19 +50,19 @@ groups.forEach(([a, b, title, note]) => {
 // 5 Kleben und deshalb
 {
   const s = slide("Vorwissen aktivieren · Zusammenhang", "Jetzt kleben, dann: Wie hängt das zusammen?",
-    "Ansage: „Jetzt klebt ihr auf. Stifte liegen erst danach.“ (1 Min.) Danach: Ihr zeichnet drei Pfeile ein, wir sprechen sie gemeinsam. Erwartung: 3 zu 5: Das Geld fehlt und die Privilegierten zahlen nicht, deshalb ruft der König die Generalstände. 8 zu 9: Der König erkennt die Nationalversammlung nicht an, deshalb sperrt er den Saal, deshalb der Ballhausschwur. 11 zu 13: Die Bastille und die Aufstände zeigen, dass der König nicht mehr alles kontrolliert, deshalb geben Klerus und Adel nach. Pfeile gemeinsam an die Folie zeichnen, die Klasse zeichnet mit (1 Minute).");
-  [["3  1787 →  5  August 1788", "Warum ruft der König die Generalstände?"], ["8  17. Juni →  9  20. Juni", "Warum der Ballhausschwur?"], ["11  Bastille →  13  4. August", "Warum geben Klerus und Adel nach?"]].forEach(([l, q], i) => {
-    const y = 1.8 + i * 1.45;
-    box(s, 0.6, y, 12.15, 1.25, LIGHT2); txt(s, l, { x: 0.9, y, w: 5.4, h: 1.25, fontSize: 27, bold: true, color: RED, valign: "middle" }); txt(s, "deshalb: " + q, { x: 6.4, y, w: 6.2, h: 1.25, fontSize: 27, fontFace: HEAD, valign: "middle" });
+    "Ansage: „Jetzt klebt ihr auf. Stifte liegen erst danach.“ (0,5 Min.) Danach zwei Pfeile gemeinsam. Erwartung: 1 zu 2: Der König erkennt die Nationalversammlung nicht an, deshalb sperrt er den Saal, deshalb der Ballhausschwur. 3 zu 4: Bastille und Aufstände zeigen, dass der König nicht mehr alles kontrolliert, deshalb geben Klerus und Adel nach (aus Angst vor weiteren Aufständen). Danach zwei Sätze (Folie 6).");
+  [["1  17. Juni →  2  20. Juni", "Warum der Ballhausschwur?"], ["3  Bastille →  4  4. August", "Warum geben Klerus und Adel nach?"]].forEach(([l, q], i) => {
+    const y = 1.8 + i * 1.7;
+    box(s, 0.6, y, 12.15, 1.5, LIGHT2); txt(s, l, { x: 0.9, y, w: 5.4, h: 1.5, fontSize: 27, bold: true, color: RED, valign: "middle" }); txt(s, "deshalb: " + q, { x: 6.4, y, w: 6.2, h: 1.5, fontSize: 27, fontFace: HEAD, valign: "middle" });
   });
-  bar(s, [{ text: "Jetzt: ", options: { bold: true } }, { text: "Zeichne die drei Pfeile mit „deshalb“.", options: {} }]);
+  bar(s, [{ text: "Jetzt: ", options: { bold: true } }, { text: "Zeichne die zwei Pfeile mit „deshalb“.", options: {} }]);
 }
 // 6 Pruefaufgabe
 {
   const s = slide("Vorwissen aktivieren · Prüfaufgabe", "Warum gaben Klerus und Adel am 4. August nach?",
-    "Dient dem Ziel „erklären, warum die Ereignisse aufeinander folgen“. Ansage: „Jetzt arbeitet ihr allein. Die Aufgabe steht an der Tafel.“ 1 Minute ins Heft. Stichprobe bei 2 bis 3 Personen. Erwartung (Auswahl): Klerus und Adel gaben nach, weil die Bauern Schlösser angriffen und der König nach der Bastille nicht mehr alles kontrollierte. Die Bauern griffen Schlösser an, deshalb … Bei Zeitnot nur mündlich. Danach: Gelenk zur Stunde: „Das war der Weg bis 1789. Heute: für wen galten diese Rechte?“");
+    "Dient dem Ziel „erklären, warum die Ereignisse aufeinander folgen“. Ansage: „Jetzt arbeitet ihr allein. Die Aufgabe steht an der Tafel.“ 1 Minute ins Heft. Stichprobe bei 2 bis 3 Personen. Erwartung (Auswahl): Klerus und Adel gaben nach, weil sie Angst vor weiteren Aufständen hatten. Nach dem Sturm auf die Bastille war der König nicht mehr sicher, deshalb musste er nachgeben. Bei Zeitnot nur mündlich. Danach: Gelenk zur Stunde: „Das war der Weg bis 1789. Heute: für wen galten diese Rechte?“");
   box(s, 0.6, 1.7, 12.15, 3.6, LIGHT2);
-  ["Schreibe zwei Sätze ins Heft.", "Klerus und Adel gaben nach, weil …", "Die Bauern griffen Schlösser an, deshalb …"].forEach((st, i) => { circ(s, i + 1, 0.85, 1.95 + i * 1.05, 0.5, i === 0 ? NAVY : RED); txt(s, st, { x: 1.65, y: 1.95 + i * 1.05, w: 10.8, h: 0.9, fontSize: 27, bold: i === 0, fontFace: i === 0 ? BODY : HEAD }); });
+  ["Schreibe zwei Sätze ins Heft.", "Klerus und Adel gaben nach, weil …", "Nach dem Sturm auf die Bastille …, deshalb …"].forEach((st, i) => { circ(s, i + 1, 0.85, 1.95 + i * 1.05, 0.5, i === 0 ? NAVY : RED); txt(s, st, { x: 1.65, y: 1.95 + i * 1.05, w: 10.8, h: 0.9, fontSize: 27, bold: i === 0, fontFace: i === 0 ? BODY : HEAD }); });
   bar(s, [{ text: "Zeit: ", options: { bold: true } }, { text: "1 Min. · allein · leise      ", options: {} }, { text: "Fertig? Stift hinlegen.", options: { italic: true, color: ICE } }]);
 }
 pres.writeFile({ fileName: "../Praesentation_Uebersicht_Vorgeschichte_8D.pptx" }).then(() => console.log("ok"));
