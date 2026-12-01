@@ -30,8 +30,8 @@ function blatt(loesung) {
   const sent = (l) => p([t(l, { size: 22 }), t("\t")], { tabs: [{ type: TabStopType.RIGHT, position: 10300, leader: LeaderType.UNDERSCORE }], before: 160, after: 60 });
   const foot = loesung
     ? p([t("deshalb-Pfeile (Beispiele): ", { bold: true, size: 20, color: RED }), t("14. Juli (3) → 4. August (4): Die Aufstände zeigen, dass der König nicht mehr alles kontrolliert, deshalb geben Klerus und Adel nach.   17. Juni (1) → 20. Juni (2): Er erkennt die Nationalversammlung nicht an, deshalb lässt er den Saal sperren.   Sätze zur Prüfaufgabe (Beispiel): Klerus und Adel gaben nach, weil sie Angst vor weiteren Aufständen hatten. Nach dem Sturm auf die Bastille war der König nicht mehr sicher, deshalb musste er nachgeben.", { size: 20, color: MUTED })], { before: 100 })
-    : p([t("Klebe die Schnipsel erst nach der Kontrolle auf. Dann zeichnet ihr gemeinsam „deshalb“-Pfeile ein und schreibt zwei Sätze (unten).", { size: 19, italics: true, color: MUTED })], { before: 100 });
-  return [...kopf(loesung ? "Lösung: Der Weg zur Menschenrechtserklärung" : "Der Weg zur Menschenrechtserklärung", loesung ? "(für die Lehrkraft)" : (N === 5 ? "vom 17. Juni bis zum 26. August 1789" : "von 1715 bis 1789")), tb, foot, ...(loesung ? [] : [sent("Klerus und Adel gaben nach, weil"), sent("Nach dem Sturm auf die Bastille ..., deshalb")])];
+    : p([t("Klebe die Schnipsel erst nach der Kontrolle (Lösungswort RECHT) auf.", { size: 19, italics: true, color: MUTED })], { before: 100 });
+  return [...kopf(loesung ? "Lösung: Der Weg zur Menschenrechtserklärung" : "Der Weg zur Menschenrechtserklärung", loesung ? "(für die Lehrkraft)" : (N === 5 ? "vom 17. Juni bis zum 26. August 1789" : "von 1715 bis 1789")), tb, foot];
 }
 // Schnipselblatt (gemischt), Schnittlinien gestrichelt
 function schnipsel() {
