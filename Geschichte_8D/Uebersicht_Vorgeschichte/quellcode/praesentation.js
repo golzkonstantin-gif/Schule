@@ -29,7 +29,7 @@ function dots(s, upto, from) { for (let i = 1; i <= 5; i++) { const x = 0.6 + (i
   const s = slide("Vorwissen aktivieren · Übung 1", "Die Vorgeschichte in der richtigen Reihenfolge",
     "Dient dem Ziel „Ich kann die Ereignisse von 1715 bis zur Menschenrechtserklärung in die richtige Reihenfolge bringen“. Ansage: „Stifte liegen. Ihr hört nur zu. Jetzt arbeitet ihr zu zweit. Flüsterstufe. Nur dein Partner hört dich. Die Aufgabe steht an der Tafel.“ Jede Person hat Blatt und Schnipsel. Die Schnipsel haben kein Datum: Die Klasse muss die Ereignisse deuten und ihr Vorwissen nutzen. Legt, nicht kleben. Durch die Reihen gehen, nichts verraten. Wer fertig ist: Stift hinlegen.");
   box(s, 0.6, 1.7, 12.15, 3.3, LIGHT2);
-  ["Lege die 5 Schnipsel in die richtige Reihenfolge.", "Begründe deinem Partner: Warum kommt dieses Ereignis vor dem nächsten?", "Klebe noch nicht auf. Wir kontrollieren gemeinsam."].forEach((st, i) => { circ(s, i + 1, 0.85, 1.95 + i * 1.0, 0.5, NAVY); txt(s, st, { x: 1.65, y: 1.95 + i * 1.0, w: 10.8, h: 0.9, fontSize: 27, bold: true }); });
+  ["Lege die 5 Schnipsel in die richtige Reihenfolge.", "Begründe deinem Partner: Warum kommt dieses Ereignis vor dem nächsten?", "Die Buchstaben ergeben in der richtigen Reihenfolge ein Lösungswort. Noch nicht kleben."].forEach((st, i) => { circ(s, i + 1, 0.85, 1.95 + i * 1.0, 0.5, NAVY); txt(s, st, { x: 1.65, y: 1.95 + i * 1.0, w: 10.8, h: 0.9, fontSize: 27, bold: true }); });
   bar(s, [{ text: "Zeit: ", options: { bold: true } }, { text: "3 Min. · zu zweit · Flüsterstufe      ", options: {} }, { text: "Fertig? Stift hinlegen.", options: { italic: true, color: ICE } }]);
 }
 // 2 bis 4 Kontrolle
@@ -45,7 +45,7 @@ groups.forEach(([a, b, title, note]) => {
     txt(s, SHORT[k][0], { x: 1.5, y, w: 3.6, h: rh - 0.1, fontSize: 27, bold: true, color: RED, valign: "middle" });
     circ(s, LET[k + 1], 12.1, y + 0.09, 0.5, RED); txt(s, SHORT[k][1], { x: 5.2, y, w: 6.8, h: rh - 0.1, fontSize: 27, fontFace: HEAD, valign: "middle" });
   }
-  bar(s, [{ text: "Jetzt: ", options: { bold: true } }, { text: "Vergleiche und verbessere mit Grün.", options: {} }]);
+  bar(s, [{ text: "Jetzt: ", options: { bold: true } }, { text: "Lösungswort RECHT. Schreibe das Datum auf jeden Schnipsel.", options: {} }]);
 });
 // 5 Kleben und deshalb
 {

@@ -10,4 +10,6 @@ module.exports = [
 module.exports.MIX = [4, 2, 5, 1, 3];
 
 // Buchstabe je Ereignis (Position im gemischten Schnipselblatt, von oben nach unten A bis N)
-module.exports.LETTER = module.exports.MIX.reduce((o, k, i) => { o[k] = "ABCDEFGHIJKLMN"[i]; return o; }, {});
+// Fünf Ereignisse: Die Buchstaben ergeben in der richtigen Reihenfolge das Lösungswort RECHT
+module.exports.WORT = "RECHT";
+module.exports.LETTER = module.exports.MIX.reduce((o, k, i) => { o[k] = module.exports.WORT[k - 1]; return o; }, {});
