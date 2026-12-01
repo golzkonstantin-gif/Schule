@@ -110,6 +110,8 @@ Er ergänzt das bisherige Muster (AVIVA, Ziel und Ablauf an der Tafel, feste Ans
 
 9. **Vorwissen in jedem Element prüfen (ab 17.11., gilt sofort und für alle Klassen und Fächer):** Für jede Phase, Erklär-Portion, Übung, Aufgabe, jeden Merksatz und jedes Material wird gefragt, was es voraussetzt und wo dieses Vorwissen aktiv reaktiviert wird. Im Skript steht dazu eine Zeile „Vorwissen: Voraussetzung → wo reaktiviert“. Kritische Fragen: Reaktivieren alle oder nur einige? Liegt es lange zurück? Hat die Klasse es laut Reflexionslog wirklich sicher gezeigt? Fehlt die Reaktivierung, wird sie ergänzt oder das Element gekürzt bzw. verschoben, und verbleibende Risiken werden der Lehrkraft vor der Übergabe genannt. Hintergrund: Die Direkte Instruktion nennt notwendiges Vorwissen ausdrücklich als Stolperstelle (einige erinnern sich, das ist kein Signal für die ganze Klasse), und die gescheiterten Stunden (Zeitformen bauen, Präteritum) setzten zu viel Vorwissen voraus.
 
+10. **Gruppenarbeit nur nach Einzelarbeit (ab 01.12., gilt sofort):** Vor jeder Gruppenarbeit findet ein Sozialformwechsel mit Einzelarbeit statt, damit alle kognitiv gefordert sind und jeder etwas mitbringt. Einzelphase mit fester, kurzer Zeit und schriftlichem Ergebnis (Stichworte im Heft), danach Austausch in der Gruppe. Die Einzelzeit wird im Zeitplan eingerechnet. Ansage im Skript wörtlich, z. B.: „Jetzt arbeitet ihr allein und schreibt Stichworte ins Heft. Danach tauscht ihr euch in der Gruppe aus.“ (Passt zu „allein, Partner, Plenum“ der Direkten Instruktion.)
+
 Dazu gelten:
 - Ergebnissicherung nicht in die Hausaufgabe schieben. Die Leistungsbewertung folgt erst danach.
 - Material vorab bereitlegen oder verteilen lassen, damit keine Austeilaktionen Zeit kosten.

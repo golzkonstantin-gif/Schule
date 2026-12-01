@@ -35,6 +35,7 @@ Die folgenden Vorlieben und Reflexionen gelten für die gesamte weitere Planung,
   - Wenn ein Schüler an der Tafel arbeitet, brauchen alle anderen einen eigenen Auftrag, z. B. dasselbe am Platz oder zu zweit lösen, mitschreiben oder prüfen.
   - Sortier- und Zuordnungsaufgaben erst am Platz oder zu zweit bearbeiten, dann an der Tafel vergleichen.
   - Die Sortierphase in der Stunde „Welche Zeitform wann?“ war chaotisch, weil immer nur ein Schüler beschäftigt war.
+  - **Gruppenarbeit (Stand 01.12.):** Vor jeder Gruppenarbeit gibt es einen Sozialformwechsel mit **Einzelarbeit**, damit alle kognitiv gefordert sind und jeder etwas in die Gruppe mitbringt. Die Einzelphase hat eine feste, kurze Zeit und ein schriftliches Ergebnis (Stichworte im Heft). Danach tauscht sich die Gruppe aus. Die Einzelzeit wird im Zeitplan mitgerechnet, die Gruppenarbeit wird nicht ohne sie geplant.
 
 - **Alle Klassen der Lehrkraft bestehen aus Leistungssportlern.** Beispiele, Übungssätze und Schreibanlässe dort an Training, Wettkampf, Trainer und Alltag im Leistungssport anknüpfen, **wo es sich anbietet – nicht erzwingen** (Stand 12.10.). Bei literarischen Texten steht der Text im Vordergrund. Die Sportarten der jeweiligen Klasse stehen im Reflexionslog der Klasse.
 
