@@ -142,6 +142,8 @@ Beispiele aus unterschiedlichen Zeiten und Lagern wählen (Kontroversitätsgebot
 
 **Zeit:** In einer 45-Minuten-Stunde reichen Reaktivierung, Brücke und Modellieren; Üben folgt in der nächsten Stunde. „Auswerten“ wird dabei nicht gestrichen.
 
+**Analyse als gefaltetes Methodenblatt (Idee der Lehrkraft, 01.12., nur wenn es sich anbietet):** Statt eines Methodenblatts mit allen Schritten auf einmal gibt es gestufte Arbeitsaufträge zum Umklappen: Auftrag 1 „Eindruck beschreiben“, danach „Einzelheiten beschreiben“ mit unterschiedlichen Schwerpunkten (z. B. Personen, Gegenstände und Symbole, Hintergrund und Raum, Beschriftung), später Analysieren, Deuten und optional Urteilen. Unter jeder Klappe liegen gestufte Hilfen (Hinweis, Leitfrage, Teillösung). Beim Deuten und Urteilen nur Satzanfänge, keine Lösungswege. Die Schwerpunkt-Einzelarbeit dient zugleich als Einzelarbeit vor der Gruppenarbeit. Vorher muss die Klasse lernen, wie man mit den Klappen arbeitet (Hilfen vorab vorstellen). Ohne Blatt geht dasselbe an der Tafel (Aufträge nacheinander aufdecken, Hilfekarten am Pult). Gedruckte Vorlagen nur, wenn es sich anbietet.
+
 ## Hinweis für schriftliche Entwürfe
 
 Falls bei einer Hospitation ein schriftlicher Entwurf verlangt wird, lässt sich das Tafelskript in dieses Muster überführen: Lehr- und Lernbedingungen, Sequenzplanung, didaktisch-methodisches Konzept, Verlaufsplanung (Phase, Zeit, Inhalt, Impulse, erwartetes Schülerverhalten, Organisationsform, Medien), didaktische Reserve (bei uns: Phasen mit *).
