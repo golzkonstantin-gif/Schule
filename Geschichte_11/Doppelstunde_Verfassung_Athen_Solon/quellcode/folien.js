@@ -32,7 +32,7 @@ const slide = (bg = C.white) => { const s = pres.addSlide(); s.background = { co
 // 2 Ziel und Ablauf
 { const s = slide(); title(s, "Ziel und Ablauf", 0); tag(s, "Ankommen");
   txt(s, "Ich kann ein Verfassungsschaubild selbst erstellen, mit Solon vergleichen und erklären, wie Athen demokratischer wurde.", { x: 0.45, y: 1.3, w: 9.1, h: 1.3, bold: true, color: C.terra, valign: "middle" });
-  steps(s, ["Wiederholung: Stimmt das?", "So baut man ein Schaubild", "Eigenes Schaubild erstellen", "Vergleich mit Solon", "Wie demokratisch wurde Athen?"], 2.75, 0.55);
+  steps(s, ["Wiederholung: Stimmt das?", "So baut man ein Schaubild", "Eigenes Schaubild erstellen", "Vergleich mit Solon", "Urteil aus Sicht eines Adligen"], 2.75, 0.55);
   num(s); s.addNotes("0–3 Min. Ziel vorlesen. Mindestziel: eigenes Schaubild mit beschrifteten Pfeilen und die Vergleichstabelle. Die Reflexion am Ende wird nie gestrichen."); }
 
 // 3–4 Wiederholung: Falschbehauptungen
@@ -112,17 +112,16 @@ const V = D.vergleich;
     txt(s, wer + ": " + was, { x: 2.0, y, w: 7.55, h: 0.85, valign: "middle" }); });
   num(s); s.addNotes("72–77 Min. Ordnet die Veränderungen aus der Tabelle den Reformern zu, die die Klasse kennt. Kurze Prüffrage: „Wem verdanken wir das Los für die Archonten?“ (Themistokles) – „Wem die Diäten?“ (Perikles)"); }
 
-// 16 Reflexion
-{ const s = slide(); title(s, "Wie demokratisch wurde Athen?", 4); tag(s, "allein · 6 Min.");
-  panel(s, "Nenne den wichtigsten Schritt – und was undemokratisch blieb.", 0.45, 1.35, 9.1, 1.0, { line: C.terra, italic: true });
-  D.satzanfaenge.forEach((t, i) => txt(s, t, { x: 0.45, y: 2.5 + i * 0.5, w: 9.1, h: 0.5, color: C.muted, valign: "middle" }));
-  panel(s, "4–5 Sätze ins Heft", 0.45, 4.6, 9.1, 0.65, { fill: C.dark, line: C.dark, color: C.gold, bold: true, align: "center" });
-  num(s); s.addNotes("77–86 Min. Nie streichen. 6 Min. schreiben, dann 2–3 gezielt vorlesen lassen; die anderen prüfen: Steht ein Schritt mit ‚weil‘? Steht, was undemokratisch blieb?\nMögliche Argumente:\n– " + D.argumente.join("\n– ")); }
+// 16 Abschlussaufgabe: Urteil aus der Sicht eines Adligen
+{ const s = slide(); title(s, "Philon fragt dich", 4); tag(s, "allein · 6 Min.");
+  panel(s, "Philon, reicher Adliger der 1. Klasse, um 450 v. Chr.: „Hatte mein Urgroßvater unter Solon mehr Macht als ich heute? Welche Verfassung wäre für mich besser?“", 0.45, 1.3, 9.1, 1.75, { line: C.terra, italic: true });
+  D.satzanfaenge.forEach((t, i) => txt(s, t, { x: 0.45, y: 3.2 + i * 0.47, w: 9.1, h: 0.47, color: C.muted, valign: "middle" }));
+  num(s); s.addNotes("77–86 Min. Nie streichen. Sachurteil aus der Sicht eines Zeitgenossen (Entscheider-Perspektive, kein Rollenspiel): 4–5 Sätze ins Heft, dann 2–3 gezielt vorlesen; die anderen prüfen: Wird Solon mit heute verglichen? Steht ein Argument mit ‚weil‘?\nMögliche Argumente:\n– " + D.argumente.join("\n– ")); }
 
-// 17 Beispiel + Ziel
+// 17 Beispiel + Aha
 { const s = slide(); title(s, "So kann es lauten", 4); loesung(s);
-  txt(s, "Unter Solon entschied der Besitz, jetzt entschied das Los – und Diäten machten Ämter für alle Bürger möglich. Frauen, Metöken und Sklaven blieben aber ausgeschlossen.", { x: 0.45, y: 1.35, w: 9.1, h: 2.4 });
-  panel(s, "Ziel erreicht? Schaubild · Vergleich · Urteil", 0.45, 4.0, 9.1, 0.9, { line: C.terra, color: C.terra, bold: true });
-  num(s); s.addNotes("86–90 Min. Ausführliches Beispiel: " + D.muster + "\nAusblick: Montag Sparta – ein ganz anderer Weg."); }
+  txt(s, "Für Philon war Solons Verfassung besser: Damals entschied der Besitz – heute das Los, und er muss dem Volk Rechenschaft ablegen.", { x: 0.45, y: 1.35, w: 9.1, h: 2.2 });
+  panel(s, "Was Philon missfällt, zeigt: Athen ist demokratischer geworden.", 0.45, 3.85, 9.1, 1.2, { fill: C.dark, line: C.dark, color: C.gold, bold: true });
+  num(s); s.addNotes("86–90 Min. Auflösung: Der Perspektivwechsel macht die Demokratisierung sichtbar – je weniger Vorteile der Adel hat, desto mehr Macht hat das Volk. Rückbezug auf das Ziel.\nAusführliches Beispiel: " + D.muster + "\nAusblick: Montag Sparta – ein ganz anderer Weg."); }
 
 pres.writeFile({ fileName: OUT }).then(() => console.log("done"));

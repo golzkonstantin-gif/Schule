@@ -45,9 +45,9 @@ const hinten = [
       cell([P(k, { bold: true, size: 20, after: 0 })], cw[0]), cell([P("")], cw[1]), cell([P("")], cw[2]), cell([P("")], cw[3])] })),
   ] }),
   P("", { after: 60 }),
-  H("3", "Wie demokratisch wurde Athen?", "ins Heft · 4–5 Sätze"),
-  P(D.reflexion, { size: 21, italics: true, after: 60 }),
-  P(D.satzanfaenge.join("   "), { size: 20, color: C.muted }),
+  H("3", "Philon fragt dich", "ins Heft · 4–5 Sätze"),
+  P(D.reflexion, { size: 21, italics: true, after: 60, line: 270 }),
+  P(D.satzanfaenge.join("   "), { size: 20, color: C.muted, line: 270 }),
 ];
 const doc = new Document({ sections: [
   { properties: { page: { size: { width: 11906, height: 16838, orientation: PageOrientation.LANDSCAPE }, margin: { top: 500, bottom: 400, left: 550, right: 550 } } }, children: vorne },
