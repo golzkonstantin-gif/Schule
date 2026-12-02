@@ -7,47 +7,43 @@ const sd = (c, s = 6) => ({ style: BorderStyle.SINGLE, size: s, color: c });
 const bx = (c, s) => ({ top: sd(c, s), bottom: sd(c, s), left: sd(c, s), right: sd(c, s) });
 const nb = { style: BorderStyle.NONE, size: 0, color: "FFFFFF" };
 const cell = (ch, w, o = {}) => new TableCell({ children: Array.isArray(ch) ? ch : [ch], width: { size: w, type: WidthType.DXA }, shading: o.fill ? { fill: o.fill, type: ShadingType.CLEAR, color: "auto" } : undefined, borders: o.b || bx("B8C2DB", 6), margins: { top: 50, bottom: 50, left: 90, right: 90 }, verticalAlign: o.v || VerticalAlign.TOP, columnSpan: o.span });
-const W = [450, 3500, 5300, 1050, 1050, 1050, 1000, 2200]; const TOT = W.reduce((a, b) => a + b, 0);
-const th = (txt, i) => cell(p(t(txt, { bold: true, size: 18, color: "FFFFFF" }), { align: i >= 3 && i <= 6 ? AlignmentType.CENTER : AlignmentType.LEFT }), W[i], { fill: NAVY, b: bx(NAVY, 6), v: VerticalAlign.CENTER });
+const W = [450, 3000, 4300, 2300, 900, 900, 900, 950, 1650]; const TOT = W.reduce((a, b) => a + b, 0);
+const th = (txt, i) => cell(p(t(txt, { bold: true, size: 18, color: "FFFFFF" }), { align: i >= 4 && i <= 7 ? AlignmentType.CENTER : AlignmentType.LEFT }), W[i], { fill: NAVY, b: bx(NAVY, 6), v: VerticalAlign.CENTER });
 const BOX = "☐";
-const Q = (nr, frage, antwort, pt) => new TableRow({ cantSplit: true, children: [
-  cell(p(t(String(nr), { bold: true, size: 22, color: GOLD })), W[0], { fill: L1 }), cell(p(t(frage, { size: 19, bold: true })), W[1]), cell(p(t(antwort, { size: 18, color: "1B5E3A" })), W[2], { fill: "F6FBF7" }),
-  cell(p(t(BOX, { size: 30 }), { align: AlignmentType.CENTER }), W[3], { v: VerticalAlign.CENTER }), cell(p(t(BOX, { size: 30 }), { align: AlignmentType.CENTER }), W[4], { v: VerticalAlign.CENTER }), cell(p(t(BOX, { size: 30 }), { align: AlignmentType.CENTER }), W[5], { v: VerticalAlign.CENTER }),
-  cell(p(t("___ / " + pt, { size: 18 }), { align: AlignmentType.CENTER }), W[6], { v: VerticalAlign.CENTER }), cell(p(t("")), W[7])] });
-const sect = (txt) => new TableRow({ cantSplit: true, children: [cell(p(t(txt, { bold: true, size: 22, color: NAVY, font: "Cambria" })), TOT, { fill: L2, span: 8 })] });
+const Q = (nr, frage, antwort, hilfe, pt) => new TableRow({ cantSplit: true, children: [
+  cell(p(t(String(nr), { bold: true, size: 22, color: GOLD })), W[0], { fill: L1 }), cell(p(t(frage, { size: 19, bold: true })), W[1]), cell(p(t(antwort, { size: 17, color: "1B5E3A" })), W[2], { fill: "F6FBF7" }), cell(p(t(hilfe, { size: 17, italics: true, color: MUTED })), W[3], { fill: GOLDL }),
+  cell(p(t(BOX, { size: 30 }), { align: AlignmentType.CENTER }), W[4], { v: VerticalAlign.CENTER }), cell(p(t(BOX, { size: 30 }), { align: AlignmentType.CENTER }), W[5], { v: VerticalAlign.CENTER }), cell(p(t(BOX, { size: 30 }), { align: AlignmentType.CENTER }), W[6], { v: VerticalAlign.CENTER }),
+  cell(p(t("___ / " + pt, { size: 18 }), { align: AlignmentType.CENTER }), W[7], { v: VerticalAlign.CENTER }), cell(p(t("")), W[8])] });
+const sect = (txt) => new TableRow({ cantSplit: true, children: [cell(p(t(txt, { bold: true, size: 22, color: NAVY, font: "Cambria" })), TOT, { fill: L2, span: 9 })] });
 const rows = [
-  new TableRow({ tableHeader: true, children: ["Nr.", "Frage", "Erwartete Antwort (Stichworte)", "richtig", "mit Hilfe", "nicht gefunden", "Punkte", "Notiz"].map(th) }),
+  new TableRow({ tableHeader: true, children: ["Nr.", "Frage (mündlich)", "Erwartete Antwort (Stichworte)", "Impuls, wenn die Antwort fehlt", "allein", "mit Hilfe", "nicht gefunden", "Punkte", "Notiz"].map(th) }),
   sect("A  Absolutismus"),
-  Q(1, "Was bedeutet „Absolutismus“?", "Herrschaftsform in Europa (17./18. Jh.): ein einzelner Monarch (König, Fürst) herrscht allein und uneingeschränkt (absolut); niemand kann ihn stoppen. 1 P: Monarch herrscht allein; 1 P: uneingeschränkt.", 2),
-  Q(2, "Passt die Aussage „Ein Parlament muss jeder Steuererhöhung des Königs zustimmen“ zum Absolutismus? Warum (nicht)?", "Passt nicht: Ein Parlament würde die Macht des Königs begrenzen.", 1),
-  Q(3, "Nenne die fünf Säulen, auf die Ludwig XIV. seine Macht stützte.", "Verwaltung und Justiz · Adel und Hof (Versailles) · Wirtschaft (Merkantilismus) · Religion (Gottesgnadentum) · Heer (stehendes Heer). 5 genannt: 3 P, 3 bis 4: 2 P, 1 bis 2: 1 P.", 3),
-  Q(4, "Wähle eine Säule und erkläre, wie der König damit seine Macht sichert.", "Beispiele: Verwaltung und Justiz: Beamte handeln in seinem Namen, lettres de cachet, Kontrolle über das Land. Adel und Hof: Vorrechte und Feste, der Adel leistet keinen Widerstand. Wirtschaft: Staat lenkt die Wirtschaft, Geld für Hof, Beamte, Heer. Religion: Gottesgnadentum, 1685 ein König, ein Glaube. Heer: Berufssoldaten, Macht mit Gewalt durchsetzen. 1 P Merkmal, 2 P Wirkung.", 3),
-  Q(5, "Wahr oder falsch? Ludwig XIV. verzichtete auf Söldner und baute ein stehendes Heer auf.", "Wahr.", 1),
-  Q(6, "Wahr oder falsch? Ludwig XIV. erlaubte den Protestanten die freie Religionsausübung.", "Falsch: 1685 beendete er die religiöse Toleranz, ein König, ein Glaube. 1 P Kreuz, 1 P Begründung.", 2),
-  Q(7, "Wahr oder falsch? Die Beamten Ludwigs XIV. waren dem Adel zum Gehorsam verpflichtet.", "Falsch: Sie handelten im Namen des Königs und waren ihm zum Gehorsam verpflichtet.", 2),
-  Q(8, "Zusatz: Was ist Merkantilismus?", "Der Staat lenkt die Wirtschaft; es sollen mehr fertige Waren (Manufakturen) ins Ausland verkauft als von dort eingeführt werden (Zölle, Kolonien). Zusatzpunkt.", "+1"),
+  Q(1, "Erkläre, was man unter „Absolutismus“ versteht.", "Herrschaftsform in Europa (17./18. Jh.): ein einzelner Monarch (König, Fürst) herrscht allein und uneingeschränkt (absolut); niemand kann ihn stoppen. 1 P Monarch herrscht allein, 1 P uneingeschränkt.", "Wer entscheidet im Absolutismus? Kann ihn jemand bremsen?", 2),
+  Q(2, "Nenne die fünf Säulen, auf die Ludwig XIV. seine Macht stützte.", "Verwaltung und Justiz · Adel und Hof (Versailles) · Wirtschaft (Merkantilismus) · Religion (Gottesgnadentum) · Heer (stehendes Heer). 5 genannt: 3 P, 3 bis 4: 2 P, 1 bis 2: 1 P.", "Denke an Beamte, Versailles, Colbert, Religion, Soldaten.", 3),
+  Q(3, "Wähle eine Säule und erkläre, wie der König damit seine Macht sichert.", "Verwaltung und Justiz: Beamte handeln in seinem Namen, lettres de cachet, Kontrolle über das Land. Adel und Hof: Vorrechte, Feste, der Adel leistet keinen Widerstand. Wirtschaft: Staat lenkt die Wirtschaft, Geld für Hof, Beamte, Heer. Religion: Gottesgnadentum, 1685 ein König, ein Glaube. Heer: Berufssoldaten, Macht mit Gewalt durchsetzen. 1 P Merkmal, 2 P Wirkung.", "Was genau tat der König? Und was bewirkte das für seine Macht?", 3),
+  Q(4, "Warum passt ein Parlament, das jeder Steuererhöhung zustimmen muss, nicht zum Absolutismus?", "Ein Parlament würde die Macht des Königs begrenzen, er herrscht aber allein und uneingeschränkt.", "Wessen Zustimmung braucht der König im Absolutismus?", 2),
+  Q(5, "Wie behandelte Ludwig XIV. die Protestanten, und warum?", "1685 beendete er die religiöse Toleranz: Wie nur einen König sollte es nur einen Glauben geben (Gottesgnadentum). 1 P Behandlung, 1 P Grund.", "Denke an das Jahr 1685 und das Gottesgnadentum.", 2),
+  Q(6, "Was hatte der König mit seinem Heer vor, und was kostete es?", "Stehendes Heer aus Berufssoldaten statt Söldner (bis 400 000 Mann), um Macht nach innen und außen durchzusetzen; kostete in Friedenszeiten ein Drittel des Staatshaushalts, ständige Steuererhöhungen. 1 P Heer, 1 P Kosten.", "Söldner oder Berufssoldaten? Woher kam das Geld?", 2),
+  Q(7, "Zusatz: Was ist Merkantilismus?", "Der Staat lenkt die Wirtschaft; es sollen mehr fertige Waren (Manufakturen) ins Ausland verkauft als von dort eingeführt werden (Zölle, Kolonien). Zusatzpunkt.", "Wer war Colbert?", "+1"),
   sect("B  Die drei Stände"),
-  Q(9, "Nenne die drei Stände und ordne die Zahlen zu: ca. 150 000, ca. 500 000, ca. 20 000 000.", "Klerus ca. 150 000 · Adel ca. 500 000 · Dritter Stand (Bauern und Bürger) ca. 20 000 000. 1 P je Stand.", 3),
-  Q(10, "Welche Vorrechte hatten Klerus und Adel?", "Klerus: keine Steuern zahlen, eigene Gerichte. Adel: keine Steuern zahlen, alleiniges Jagdrecht. Dritter Stand: keine Vorrechte. 1 P je Stand mit Vorrechten.", 2),
-  Q(11, "Welche Pflichten hatten die Stände?", "Klerus: für die Armen sorgen. Adel: verwaltende Aufgaben im Staat übernehmen. Dritter Stand (Bauern und Bürger): Steuern und hohe Abgaben zahlen, im Krieg Soldaten stellen. 1 P bei zwei Ständen richtig, 2 P bei allen drei.", 2),
-  Q(12, "Wahr oder falsch? Der Klerus musste den Kirchenzehnt an den Dritten Stand (Bauern und Bürger) zahlen.", "Falsch: Umgekehrt, der Dritte Stand zahlte dem Klerus den Kirchenzehnt (10 % vom Einkommen). 1 P Kreuz, 1 P Begründung.", 2),
-  Q(13, "Wahr oder falsch? Der Adel hatte das alleinige Jagdrecht.", "Wahr.", 1),
-  Q(14, "Wahr oder falsch? Der Dritte Stand (Bauern und Bürger) musste hohe Pachtgebühren an die Grundherren zahlen.", "Wahr.", 1),
-  Q(15, "Wahr oder falsch? Der Adel musste hohe Steuern an den König zahlen.", "Falsch: Der Adel war steuerfrei (Vorrecht), Steuern zahlte der Dritte Stand. 1 P Kreuz, 1 P Begründung.", 2),
-  Q(16, "Wahr oder falsch? Ranghohe Posten in der Armee erhielten ausschließlich Adlige.", "Wahr.", 1),
-  Q(17, "Wer durfte politisch mitbestimmen, wer war ausgeschlossen?", "Der Adel bestimmte das politische Geschehen mit (der Klerus musste nicht genannt werden); der Dritte Stand (Bauern und Bürger) war von der Mitbestimmung ausgeschlossen. 1 P je Teil.", 2),
+  Q(8, "Nenne die drei Stände und sage, wie viele Menschen etwa dazugehörten.", "Klerus ca. 150 000 · Adel ca. 500 000 · Dritter Stand (Bauern und Bürger) ca. 20 000 000. 1 P je Stand.", "Wer waren die wenigsten, wer die meisten?", 3),
+  Q(9, "Welche Vorrechte hatten Klerus und Adel, und welche Pflichten hatten die Stände?", "Vorrechte: Klerus: keine Steuern, eigene Gerichte; Adel: keine Steuern, alleiniges Jagdrecht; Dritter Stand: keine. Pflichten: Klerus für die Armen sorgen; Adel verwaltende Aufgaben im Staat; Dritter Stand Steuern und hohe Abgaben, im Krieg Soldaten stellen. 1 P Vorrechte, 2 P Pflichten (zwei von drei Ständen: 1 P).", "Wer zahlte Steuern, wer nicht? Wer sorgte für die Armen?", 3),
+  Q(10, "Wer musste wem was zahlen?", "Der Dritte Stand (Bauern und Bürger) zahlte Steuern an den König, Pacht an die Grundherren, den Kirchenzehnt (10 %) an den Klerus. Der Adel war steuerfrei. 1 P je Zahlung (drei).", "Wer trug die Last: Adel, Klerus oder Dritter Stand?", 3),
+  Q(11, "Warum war die Ständegesellschaft für den Dritten Stand (Bauern und Bürger) ungerecht? Begründe mit zwei Punkten.", "Mehrere gute Antworten: Er war die größte Gruppe (ca. 20 Mio.), zahlte alle Steuern und Abgaben, hatte keine Vorrechte, war von der politischen Mitbestimmung ausgeschlossen, hohe Posten in der Armee bekam nur der Adel. 1 P je zutreffender Begründung mit Beleg, 1 P Urteil.", "Vergleiche die Zahl der Menschen mit der Zahl der Vorrechte.", 3),
+  Q(12, "Wer durfte politisch mitbestimmen, wer war ausgeschlossen?", "Der Adel bestimmte das politische Geschehen mit (der Klerus musste nicht genannt werden); der Dritte Stand (Bauern und Bürger) war ausgeschlossen. 1 P je Teil.", "Wer entschied, wer nicht?", 2),
+  Q(13, "Wer bekam die hohen Posten in der Armee, und was heißt das für den Dritten Stand?", "Ausschließlich Adlige; der Dritte Stand hatte keine Aufstiegschancen in der Armee. 1 P Adlige, 1 P Folge.", "Wer durfte Offizier werden?", 2),
 ];
-const iB = rows.findIndex((r, i) => i > 0 && r.options && false) ;
-const splitAt = rows.length - 10; // Abschnitt B beginnt bei Zeile (Header + Abschnitt A + 8 Fragen)
+
+ // Abschnitt B beginnt bei Zeile (Header + Abschnitt A + 8 Fragen)
 const mkTable = (rs) => new Table({ width: { size: TOT, type: WidthType.DXA }, columnWidths: W, rows: rs });
-const tbA = mkTable(rows.slice(0, 10)); // Kopf, Abschnitt A, Fragen 1 bis 8
-const tbB = mkTable([rows[0], ...rows.slice(10)]); // Kopf, Abschnitt B, Fragen 9 bis 17
+const tbA = mkTable(rows.slice(0, 9)); // Kopf, Abschnitt A, Fragen 1 bis 7
+const tbB = mkTable([rows[0], ...rows.slice(9)]); // Kopf, Abschnitt B, Fragen 9 bis 17
 const band = new Table({ width: { size: TOT, type: WidthType.DXA }, columnWidths: [TOT], rows: [new TableRow({ height: { value: 90, rule: "exact" }, children: [cell(p(t("", { size: 2 })), TOT, { fill: GOLD, b: { top: nb, bottom: nb, left: nb, right: nb } })] })] });
 const footer = new Footer({ children: [new Paragraph({ alignment: AlignmentType.RIGHT, children: [new TextRun({ font: "Calibri", size: 16, color: MUTED, children: ["Mündliche Nachprüfung Absolutismus und Stände · Seite ", PageNumber.CURRENT] })] })] });
 const d = [band,
   p([t("GESCHICHTE · KLASSE 8   ", { size: 17, bold: true, color: MUTED }), t("Name: ______________________________   Klasse: ________   Datum: ____________", { size: 19 })], { before: 60, after: 20 }),
   p([t("Mündliche Nachprüfung: Absolutismus und Stände", { font: "Cambria", size: 34, bold: true, color: NAVY }), t("   Fragekatalog für die Lehrkraft", { size: 20, color: MUTED })], { after: 40 }),
-  p(t("Vorgehen: Frage stellen, ohne zu helfen. Findet die Person die Antwort allein, kreuze „richtig“ an. Hilft ein gezielter Hinweis (zum Beispiel das Stichwort „Säule“ oder „Steuern“), kreuze „mit Hilfe“ an (halbe Punktzahl, abgerundet). Sonst „nicht gefunden“. Die Antworten stehen in der grünen Spalte. Grundlage: Test und Lernübersicht zu Absolutismus und Stände.", { size: 18, italics: true, color: MUTED }), { after: 80 }),
+  p(t("Vorgehen (mündlich, etwa 10 bis 12 Minuten): Frage stellen, Antwort abwarten, nicht unterbrechen. Fehlt die Antwort, gib den Impuls aus der gelben Spalte („mit Hilfe“: halbe Punktzahl, abgerundet). Findet die Person die Antwort allein, kreuze „allein“ an. Sonst „nicht gefunden“. Die Antworten stehen in der grünen Spalte. Wahr-oder-falsch-Aussagen gibt es hier nicht: Die Person erklärt, nennt und begründet in eigenen Worten. Grundlage: Test und Lernübersicht zu Absolutismus und Stände.", { size: 18, italics: true, color: MUTED }), { after: 80 }),
   tbA,
   new Paragraph({ children: [new PageBreak()], spacing: { after: 0 } }),
   tbB,
