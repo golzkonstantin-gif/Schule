@@ -1,5 +1,5 @@
 // Fehlerdetektiv: Sachtext mit 15 Fehlern (Zahl je Fehlerart vorgegeben). Ohne Farbflächen, ohne Zeitangaben.
-// MODE=ab: Arbeitsblatt, drei Fassungen (je 1 Seite) · MODE=loesung: Lösung, drei Fassungen · PL=1: Arbeitsblatt Handball mit polnischer Aufgabe + Worterklärungen.
+// MODE=ab: Arbeitsblatt (1 Seite) · MODE=loesung: Lösung · PL=1: Arbeitsblatt mit polnischer Aufgabe + Worterklärungen. Eine allgemeine Fassung für alle (Rückmeldung 3.12.).
 const fs = require("fs");
 const { Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, BorderStyle, AlignmentType } = require("docx");
 const D = require("./fehlertext_daten.js");
@@ -17,7 +17,7 @@ const ART = Object.fromEntries(D.ARTEN.map((a) => [a[0], a]));
 function blatt(sport, first) {
   const F = D.FT[sport];
   const out = [];
-  out.push(p([t(SOL ? "Lösung · Fehlerdetektiv" : "Fehlerdetektiv: Finde die 15 Fehler", { bold: true, size: 32, color: NAVY, font: "Cambria" }), t("   Sachtext · " + sport, { size: 20, it: true, color: MUTED })], { after: 80, pb: !first }));
+  out.push(p([t(SOL ? "Lösung · Fehlerdetektiv" : "Fehlerdetektiv: Finde die 15 Fehler", { bold: true, size: 32, color: NAVY, font: "Cambria" }), t("   Sachtext", { size: 20, it: true, color: MUTED })], { after: 80, pb: !first }));
   if (!SOL) {
     const steps = ["Lies den Text einmal ganz.", "Streiche jedes falsche Wort durch und schreibe es richtig darüber. Setze fehlende Kommas ein.", "Zähle mit: Trage in die Tabelle ein, wie viele Fehler jeder Art du gefunden hast."];
     const stepsPL = ["Przeczytaj cały tekst.", "Skreśl każde błędne słowo i napisz je poprawnie nad nim. Wstaw brakujące przecinki.", "Licz: wpisz do tabeli, ile błędów każdego rodzaju znalazłeś/znalazłaś."];
@@ -34,7 +34,7 @@ function blatt(sport, first) {
     rows.push(new TableRow({ children: [cell([p(t(""), { after: 0 })], cw[0]), cell([p(t("Summe", { bold: true, size: 20 }), { after: 0 })], cw[1]), cell([p(t("15", { bold: true, size: 22 }), { after: 0, align: AlignmentType.CENTER })], cw[2]), cell([p(t(""), { after: 0 })], cw[3])] }));
     out.push(new Table({ columnWidths: cw, width: { size: cw.reduce((a, c) => a + c, 0), type: WidthType.DXA }, rows }));
     out.push(p([t("Tipp: ", { bold: true, size: 18, color: RED }), t("Signalwort davor (das, beim, zum, schnelles …)? → groß.   Passt „dieses“ oder „welches“? → das, sonst dass.", { size: 18, color: MUTED })], { before: 60, after: 40 }));
-    if (PLM) out.push(plp("Słowa: der Randori / das Abschlussspiel = walka/gra treningowa · die Verlängerung = dogrywka · die Zeitstrafe = kara czasowa · der Torraum = pole bramkowe · foulen = faulować · zusammenhalten = trzymać się razem.", { after: 40 }));
+    if (PLM) out.push(plp("Słowa: unterschätzt = niedoceniany · sich erholen = odpoczywać, regenerować się · der Tiefschlaf = sen głęboki · das Wachstumshormon = hormon wzrostu · ausschütten = wydzielać · das Gehirn = mózg · der Bildschirm = ekran · verlorene Zeit = stracony czas.", { after: 40 }));
   } else {
     out.push(p(t("Verbesserungen rot, Nummer hochgestellt. Kommas: rot mit Nummer.", { size: 18, it: true, color: MUTED }), { after: 60 }));
   }
@@ -62,9 +62,9 @@ function blatt(sport, first) {
   }
   return out;
 }
-const sports = PLM ? ["Handball"] : ["Judo", "Handball", "Gewichtheben"];
+const sports = ["Schlaf"];
 const children = sports.flatMap((s, i) => blatt(s, i === 0));
-const name = PLM ? "Handreichung_Polnisch_Fehlerdetektiv_Handball" : SOL ? "Fehlerdetektiv_Sachtext_3_Fassungen_Loesung" : "Fehlerdetektiv_Sachtext_3_Fassungen";
+const name = PLM ? "Handreichung_Polnisch_Fehlerdetektiv" : SOL ? "Fehlerdetektiv_Sachtext_Schlaf_Loesung" : "Fehlerdetektiv_Sachtext_Schlaf";
 const props = { page: { size: { width: 11906, height: 16838 }, margin: { top: 650, bottom: 550, left: 700, right: 700 } } };
 Packer.toBuffer(new Document({ styles: { default: { document: { run: { font: "Calibri", size: 22 } } } }, sections: [{ properties: props, children }] }))
   .then((buf) => fs.writeFileSync(__dirname + "/../" + name + ".docx", buf));
