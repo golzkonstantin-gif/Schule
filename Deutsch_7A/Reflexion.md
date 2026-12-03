@@ -453,3 +453,11 @@ Die Lehrkraft möchte das weiterverfolgen, noch ohne Material. Die Satzklammer (
   - **Wunsch 3.12.:** Als Schnipsel. Umgesetzt: `Schnipsel_Fehlerdetektiv_Schlaf` (2 pro A4, Fehlerzahlen als Zählleiste oben). Das A4-Arbeitsblatt entfällt; Lösung und polnische Fassung bleiben.
   - **Wunsch 3.12.:** Zählleiste mit den Fehlerarten oben weglassen, nur „insgesamt 15 Fehler“ angeben. Umgesetzt im Schnipsel und in der polnischen Fassung; die Lösung behält die Übersicht nach Fehlerart für die Lehrkraft.
   - **Wunsch 3.12.:** Lösung dazu. Umgesetzt als `Schnipsel_Fehlerdetektiv_Schlaf_Loesung` (gleiches Schnipsel-Format, 2 pro A4, Verbesserungen rot mit Nummer 1–15, zum Vergleichen und Verbessern mit Grün). Die A4-Lösung mit Übersicht nach Fehlerart bleibt für die Lehrkraft.
+
+### Fehlerdetektiv „Schlaf – das unterschätzte Training“ (Rückmeldung 3.12.)
+- Material: `Sachtexte/Woche5/` (`Schnipsel_Fehlerdetektiv_Schlaf`, Lösung, Handreichung Polnisch)
+- Was hat funktioniert: Vorher wurden die vier Schwerpunkte (Substantive groß, Verben als Substantive, das/dass, Komma vor weil/wenn/dass) an der Tafel noch einmal geübt – dabei ging es.
+- Wo hing die Klasse (konkretes Beispiel): Im Fehlertext (15 Fehler, nur Gesamtzahl angegeben) haben die Schüler **kaum Fehler gefunden**. Das an der Tafel Geübte wurde nicht auf den zusammenhängenden Text übertragen.
+- Eigene Beobachtungen: Die Lehrkraft war „wirklich schockiert“. Die Schüler haben diskutiert, dass sie **Rechtschreibung nicht bräuchten** – Haltungs- und Relevanzproblem, nicht nur Wissensproblem.
+- Mögliche Ursachen (Analyse Claude, mit der Lehrkraft zu besprechen): Fehler im Fließtext finden ist eine andere, schwierigere Fähigkeit als eine Regel in Einzelsätzen anwenden (man liest über Fehler hinweg); vier Fehlerarten gleichzeitig und ohne Angabe pro Art → ungezielte Suche; keine Suchstrategie als Werkzeug vorab; Relevanz von Rechtschreibung nicht ausdrücklich gemacht.
+- Nächster Schritt / neue Baustellen: Rechtschreibung neu angehen – Relevanz klären, Fehlersuche kleinschrittig mit Strategie (Durchgänge je Fehlerart). Vorgehen wird besprochen.
