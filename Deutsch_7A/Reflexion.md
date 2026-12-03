@@ -451,3 +451,4 @@ Die Lehrkraft möchte das weiterverfolgen, noch ohne Material. Die Satzklammer (
   - **Rückmeldung 3.12.:** Der Fehlertext muss nicht sportartspezifisch sein – eine allgemeine Fassung für alle. Anpassung wird besprochen.
   - **Umgesetzt (3.12.):** Eine allgemeine Fassung „Schlaf – das unterschätzte Training“ (`Fehlerdetektiv_Sachtext_Schlaf` + `_Loesung`, `Handreichung_Polnisch_Fehlerdetektiv`), gleicher Aufbau und gleiche Fehlerverteilung (5/4/3/3, Nr. 1–15). Die drei Sportarten-Fassungen sind gelöscht.
   - **Wunsch 3.12.:** Als Schnipsel. Umgesetzt: `Schnipsel_Fehlerdetektiv_Schlaf` (2 pro A4, Fehlerzahlen als Zählleiste oben). Das A4-Arbeitsblatt entfällt; Lösung und polnische Fassung bleiben.
+  - **Wunsch 3.12.:** Zählleiste mit den Fehlerarten oben weglassen, nur „insgesamt 15 Fehler“ angeben. Umgesetzt im Schnipsel und in der polnischen Fassung; die Lösung behält die Übersicht nach Fehlerart für die Lehrkraft.

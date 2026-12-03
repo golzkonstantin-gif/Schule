@@ -1,5 +1,5 @@
 // Fehlerdetektiv: Sachtext mit 15 Fehlern (Zahl je Fehlerart vorgegeben). Ohne Farbflächen, ohne Zeitangaben.
-// MODE=schnipsel: Schnipsel für die Klasse (2 pro A4) · MODE=ab: Arbeitsblatt (1 Seite) · MODE=loesung: Lösung · PL=1: Arbeitsblatt mit polnischer Aufgabe + Worterklärungen. Eine allgemeine Fassung für alle (Rückmeldung 3.12.).
+// MODE=schnipsel: Schnipsel für die Klasse (2 pro A4, nur Gesamtzahl 15 – Wunsch 3.12.) · MODE=ab: Arbeitsblatt (1 Seite) · MODE=loesung: Lösung · PL=1: Arbeitsblatt mit polnischer Aufgabe + Worterklärungen. Eine allgemeine Fassung für alle (Rückmeldung 3.12.).
 const fs = require("fs");
 const { Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, BorderStyle, AlignmentType } = require("docx");
 const D = require("./fehlertext_daten.js");
@@ -19,20 +19,9 @@ function blatt(sport, first) {
   const out = [];
   out.push(p([t(SOL ? "Lösung · Fehlerdetektiv" : "Fehlerdetektiv: Finde die 15 Fehler", { bold: true, size: 32, color: NAVY, font: "Cambria" }), t("   Sachtext", { size: 20, it: true, color: MUTED })], { after: 80, pb: !first }));
   if (!SOL) {
-    const steps = ["Lies den Text einmal ganz.", "Streiche jedes falsche Wort durch und schreibe es richtig darüber. Setze fehlende Kommas ein.", "Zähle mit: Trage in die Tabelle ein, wie viele Fehler jeder Art du gefunden hast."];
-    const stepsPL = ["Przeczytaj cały tekst.", "Skreśl każde błędne słowo i napisz je poprawnie nad nim. Wstaw brakujące przecinki.", "Licz: wpisz do tabeli, ile błędów każdego rodzaju znalazłeś/znalazłaś."];
+    const steps = ["Lies den Text einmal ganz.", "Streiche jedes falsche Wort durch und schreibe es richtig darüber. Setze fehlende Kommas ein. Im Text sind insgesamt 15 Fehler."];
+    const stepsPL = ["Przeczytaj cały tekst.", "Skreśl każde błędne słowo i napisz je poprawnie nad nim. Wstaw brakujące przecinki. W tekście jest razem 15 błędów."];
     steps.forEach((x, i) => { out.push(p([t(`${i + 1}. `, { bold: true, color: NAVY }), t(x, { bold: true, color: NAVY })], { after: PLM ? 0 : 30 })); if (PLM) out.push(plp(stepsPL[i], { after: 30 })); });
-    const cw = [700, 5300, 1700, 1700];
-    const hdr = (x) => cell([p(t(x, { bold: true, size: 19, color: NAVY }), { after: 0 })], 0);
-    const rows = [new TableRow({ children: ["", "Fehlerart", "im Text", "gefunden"].map((x, i) => new TableCell({ children: [p(t(x, { bold: true, size: 19, color: NAVY }), { after: 0, align: i > 1 ? AlignmentType.CENTER : undefined })], width: { size: cw[i], type: WidthType.DXA }, borders: bs(b(BorderStyle.SINGLE, 6, "B9C6E8")), margins: { top: 40, bottom: 40, left: 100, right: 100 } })) })];
-    D.ARTEN.forEach(([k, z, name, n, pl]) => rows.push(new TableRow({ children: [
-      cell([p(t(z, { bold: true, size: 22, color: z === "Z" ? GREEN : RED }), { after: 0, align: AlignmentType.CENTER })], cw[0]),
-      cell([p(t(name, { size: 20 }), { after: 0 }), ...(PLM ? [p(t(pl, { size: 17, it: true, color: PLC }), { after: 0 })] : [])], cw[1]),
-      cell([p(t(String(n), { bold: true, size: 22 }), { after: 0, align: AlignmentType.CENTER })], cw[2]),
-      cell([p(t("", { size: 22 }), { after: 0 })], cw[3]),
-    ] })));
-    rows.push(new TableRow({ children: [cell([p(t(""), { after: 0 })], cw[0]), cell([p(t("Summe", { bold: true, size: 20 }), { after: 0 })], cw[1]), cell([p(t("15", { bold: true, size: 22 }), { after: 0, align: AlignmentType.CENTER })], cw[2]), cell([p(t(""), { after: 0 })], cw[3])] }));
-    out.push(new Table({ columnWidths: cw, width: { size: cw.reduce((a, c) => a + c, 0), type: WidthType.DXA }, rows }));
     out.push(p([t("Tipp: ", { bold: true, size: 18, color: RED }), t("Signalwort davor (das, beim, zum, schnelles …)? → groß.   Passt „dieses“ oder „welches“? → das, sonst dass.", { size: 18, color: MUTED })], { before: 60, after: 40 }));
     if (PLM) out.push(plp("Słowa: unterschätzt = niedoceniany · sich erholen = odpoczywać, regenerować się · der Tiefschlaf = sen głęboki · das Wachstumshormon = hormon wzrostu · ausschütten = wydzielać · das Gehirn = mózg · der Bildschirm = ekran · verlorene Zeit = stracony czas.", { after: 40 }));
   } else {
@@ -65,20 +54,15 @@ function blatt(sport, first) {
 // Schnipsel (Standard für die Klasse): zwei gleiche Schnipsel pro A4 hoch, kompakt.
 function schnipsel() {
   const F = D.FT.Schlaf, IN = W - 300, out = [];
-  out.push(p([t("Fehlerdetektiv: Finde die 15 Fehler", { bold: true, size: 26, color: NAVY, font: "Cambria" })], { after: 30 }));
-  out.push(p([t("1. ", { bold: true, size: 19, color: NAVY }), t("Lies den Text.  ", { bold: true, size: 19, color: NAVY }), t("2. ", { bold: true, size: 19, color: NAVY }), t("Streiche falsche Wörter durch und schreibe sie richtig darüber. Setze fehlende Kommas ein.  ", { bold: true, size: 19, color: NAVY }), t("3. ", { bold: true, size: 19, color: NAVY }), t("Zähle mit.", { bold: true, size: 19, color: NAVY })], { after: 40 }));
-  const cw = Math.floor(IN / 4);
-  out.push(new Table({ columnWidths: [cw, cw, cw, IN - 3 * cw], width: { size: IN, type: WidthType.DXA }, rows: [new TableRow({ children: D.ARTEN.map(([k, z, name, n], i) => new TableCell({ width: { size: i < 3 ? cw : IN - 3 * cw, type: WidthType.DXA }, borders: bs(b(BorderStyle.SINGLE, 6, "B9C6E8")), margins: { top: 30, bottom: 30, left: 80, right: 80 }, children: [
-    p([t(z + "  ", { bold: true, size: 18, color: z === "Z" ? GREEN : RED }), t(name.replace(" (Signalwort!)", "").replace(" (vor weil, wenn, dass)", " vor weil/wenn/dass"), { size: 16 })], { after: 10 }),
-    p([t(n + " Fehler", { bold: true, size: 18 }), t("   gefunden: ____", { size: 17, color: MUTED })], { after: 0 }),
-  ] })) })] }));
+  out.push(p([t("Fehlerdetektiv: Finde die 15 Fehler", { bold: true, size: 26, color: NAVY, font: "Cambria" }), t("   Im Text sind insgesamt 15 Fehler.", { size: 19, it: true, color: MUTED })], { after: 30 }));
+  out.push(p([t("1. ", { bold: true, size: 19, color: NAVY }), t("Lies den Text.  ", { bold: true, size: 19, color: NAVY }), t("2. ", { bold: true, size: 19, color: NAVY }), t("Streiche falsche Wörter durch und schreibe sie richtig darüber. Setze fehlende Kommas ein.", { bold: true, size: 19, color: NAVY })], { after: 40 }));
   out.push(p(t(F.titel, { bold: true, size: 22, font: "Cambria", color: NAVY }), { before: 70, after: 0 }));
   let runs = [];
-  const flush = () => { if (runs.length) out.push(p(runs, { line: 490, after: 20 })); runs = []; };
+  const flush = () => { if (runs.length) out.push(p(runs, { line: 530, after: 20 })); runs = []; };
   F.seg.forEach((x) => {
-    if (typeof x === "string") runs.push(t(x, { size: 21 }));
+    if (typeof x === "string") runs.push(t(x, { size: 22 }));
     else if (x[0] === "#") { flush(); out.push(p(t(x[1], { bold: true, size: 21, font: "Cambria" }), { before: 20, after: 0, keepNext: true })); }
-    else runs.push(t(x[0], { size: 21 }));
+    else runs.push(t(x[0], { size: 22 }));
   });
   flush();
   return out;
