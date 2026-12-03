@@ -23,9 +23,9 @@ const G = {
     daten: "26. August 1789  ·  14. Juli 1789  ·  5. Mai 1789  ·  4. August 1789  ·  20. Juni 1789",
     lösungDaten: ["14. Juli 1789", "4. August 1789", "5. Mai 1789", "20. Juni 1789", "26. August 1789"],
     aussagen: [["Der Krieg in Amerika machte die Finanzen Frankreichs schlechter.", "wahr", ""], ["Im Jahr 1787 stimmten Adel und Klerus zu, auch Steuern zu zahlen.", "falsch", "Der Plan scheiterte: Adel und Klerus wollten keine Steuern zahlen."], ["Die Generalstände wurden 1789 zum ersten Mal einberufen.", "falsch", "Sie hatten seit 1614 nicht mehr getagt."], ["Bei der Abstimmung nach Ständen konnte der Dritte Stand (Bauern und Bürger) überstimmt werden.", "wahr", ""]],
-    ereignisTitel: "Der Sturm auf die Bastille (14. Juli 1789)",
-    a3: ["a) Beschreibe, was am 14. Juli 1789 in Paris geschah, und nenne einen Grund.", "b) Bilanz: Was bewirkte der Sturm auf die Bastille? Was kostete er?", "c) Beurteile: War der Sturm ein wirksamer und zugleich gerechtfertigter Schritt? Nenne einen Maßstab und begründe."],
-    l3: ["Die Menschen in Paris stürmen die Bastille (Festung und Gefängnis des Königs). Grund: Hunger, Brot teuer, Angst vor den Soldaten um Paris.", "Bewirkte: Der König zieht Soldaten ab, zeigt, dass er nicht mehr alles kontrolliert; Aufstände im Land. Kostete: Tote, Gewalt.", "Offen, mit Maßstab (wirksam, gerecht, verantwortbar): zum Beispiel wirksam, weil der König nachgeben musste, aber nicht gerechtfertigt, weil es Opfer gab: wirksam heißt nicht gerechtfertigt."],
+    ereignisTitel: "Der Sturm auf die Bastille",
+    a3: ["a) Beschreibe, was beim Sturm auf die Bastille geschah, und nenne einen Grund dafür.", "b) Welche Folgen hatte der Sturm? Nenne eine Folge für den König und eine Folge für die Menschen in Paris.", "c) Sachurteil: Hat der Sturm erreicht, was die Menschen wollten? Begründe mit einem Beleg.", "d) Werturteil: Ist es vertretbar, für dieses Ziel Gewalt anzuwenden? Nenne deinen Maßstab (zum Beispiel Menschenleben, Recht auf Widerstand) und begründe."],
+    l3: ["a) Die Menschen in Paris stürmen die Bastille (Festung und Gefängnis des Königs). Grund: Hunger und teures Brot, Angst vor den Soldaten um Paris, Zeichen gegen die Macht des Königs. (1 P Beschreibung, 1 P Grund)", "b) König: zieht Soldaten ab, verliert die Kontrolle, muss nachgeben. Menschen: Aufstände im ganzen Land, aber auch Tote und Gewalt. (1 P je Folge)", "c) Ja: Der König gab nach und zog die Soldaten ab. Beleg nötig. (1 P)", "d) Offen, mit Maßstab: Menschenleben, Verhältnismäßigkeit (nicht vertretbar) oder Recht auf Widerstand, keine andere Möglichkeit (vertretbar). Wirksam heißt nicht gerechtfertigt. (1 P)"],
     artikel: ["Artikel 3 (gekürzt):", "Der Ursprung jeder Herrschaft liegt bei der Nation, also beim Volk."], artikelNr: 3, begriff: "Volkssouveränität", vorher: "Der König bestimmte allein.",
     wortliste: "Nationalversammlung  ·  Generalstände  ·  Verfassung  ·  begrenzt  ·  vergrößert  ·  konstitutionelle  ·  absolute  ·  Republik",
   },
@@ -34,45 +34,41 @@ const G = {
     daten: "4. August 1789  ·  5. Mai 1789  ·  26. August 1789  ·  20. Juni 1789  ·  14. Juli 1789",
     lösungDaten: ["20. Juni 1789", "26. August 1789", "14. Juli 1789", "5. Mai 1789", "4. August 1789"],
     aussagen: [["Eine schlechte Ernte machte 1788 das Brot teurer.", "wahr", ""], ["Der König kündigte die Generalstände an, weil der Staat zu viel Geld hatte.", "falsch", "Der Staat hatte hohe Schulden, der Staatsbankrott drohte."], ["Der Dritte Stand (Bauern und Bürger) erklärte sich am 17. Juni zur Nationalversammlung.", "wahr", ""], ["Bei der Abstimmung nach Köpfen hatte der Dritte Stand (580 Abgeordnete) weniger Stimmen als Klerus (290) und Adel (270) zusammen.", "falsch", "580 sind mehr als 290 plus 270 (560): Nach Köpfen hätte der Dritte Stand die Mehrheit."]],
-    ereignisTitel: "Der Ballhausschwur (20. Juni 1789)",
-    a3: ["a) Beschreibe, was am 20. Juni 1789 in Versailles geschah, und nenne einen Grund.", "b) Bilanz: Was bewirkte der Ballhausschwur? Worin unterschied er sich vom Sturm auf die Bastille?", "c) Beurteile: War der Ballhausschwur ein wirksamer und zugleich gerechtfertigter Schritt? Nenne einen Maßstab und begründe."],
-    l3: ["Der König lässt den Sitzungssaal sperren, die Abgeordneten schwören im Ballhaus, nicht auseinanderzugehen, bis es eine Verfassung gibt. Grund: Der Dritte Stand hatte sich zur Nationalversammlung erklärt, der König erkennt sie nicht an.", "Bewirkte: Die Versammlung bleibt zusammen, die Nationalversammlung wird zum Gegenspieler des Königs. Unterschied: gewaltlos, kein Blutvergießen.", "Offen, mit Maßstab (wirksam, gerecht, verantwortbar): zum Beispiel wirksam, weil die Versammlung zusammenblieb, und gerechtfertigt, weil ohne Gewalt und für Mitsprache."],
+    ereignisTitel: "Der Ballhausschwur",
+    a3: ["a) Beschreibe, was beim Ballhausschwur geschah, und nenne einen Grund dafür.", "b) Welche Folgen hatte der Schwur? Nenne eine Folge für den König und eine Folge für die Abgeordneten.", "c) Sachurteil: Hat der Schwur erreicht, was die Abgeordneten wollten? Begründe mit einem Beleg.", "d) Werturteil: Ist es vertretbar, dass die Abgeordneten den Befehl des Königs missachteten? Nenne deinen Maßstab (zum Beispiel Recht auf Mitbestimmung, Gehorsam gegenüber dem König) und begründe."],
+    l3: ["a) Der König lässt den Sitzungssaal sperren, die Abgeordneten schwören im Ballhaus, nicht auseinanderzugehen, bis es eine Verfassung gibt. Grund: Der Dritte Stand hatte sich zur Nationalversammlung erklärt, der König erkennt sie nicht an. (1 P Beschreibung, 1 P Grund)", "b) König: kann die Versammlung nicht auflösen, verliert an Macht. Abgeordnete: bleiben zusammen, werden zum Gegenspieler des Königs. (1 P je Folge)", "c) Ja: Die Versammlung blieb zusammen und arbeitete an der Verfassung weiter. Beleg nötig. (1 P)", "d) Offen, mit Maßstab: Recht auf Mitbestimmung (vertretbar, gewaltlos) oder Gehorsam gegenüber dem König (nicht vertretbar). (1 P)"],
     artikel: ["Artikel 11 (gekürzt):", "Jeder darf frei sagen, schreiben und drucken, was er denkt."], artikelNr: 11, begriff: "Meinungsfreiheit", vorher: "Der König kontrollierte, was gedruckt wurde (Zensur).",
     wortliste: "begrenzt  ·  Republik  ·  absolute  ·  Verfassung  ·  Generalstände  ·  vergrößert  ·  Nationalversammlung  ·  konstitutionelle",
   },
 };
-// ---------- Test ----------
+// ---------- Test (Kartenlayout) ----------
+const CW = 9750; // Breite des Karteninhalts
+const lineC = [{ type: TabStopType.RIGHT, position: CW - 150, leader: LeaderType.UNDERSCORE }];
+const wlc = (n = 1) => Array.from({ length: n }, () => p(t("\t"), { tabs: lineC, after: 20, before: 150 }));
+const card = (nr, titel, pt, children) => table([650, CW], [[cell(p(t(String(nr), { font: "Cambria", size: 40, bold: true, color: "FFFFFF" }), { align: AlignmentType.CENTER, after: 0 }), 650, { fill: NAVY, b: bx(NAVY, 6), v: VerticalAlign.TOP }), cell([p([t(titel, { bold: true, size: 24, color: NAVY }), t("      " + pt, { size: 19, color: MUTED, bold: true })], { after: 40 }), ...children], CW, { b: bx("C5CEE6", 8) })]]);
+const gap = () => p(t("", { size: 6 }), { after: 50 });
+const instr = (x) => p(t(x, { size: 19, italics: true, color: MUTED }), { after: 40 });
 function testDoc(g) {
   const D = G[g]; const d = [];
-  d.push(tricolore());
-  d.push(p([t("GESCHICHTE · KLASSE 8   ", { size: 16, bold: true, color: MUTED }), t("Name: ______________________________   Datum: ____________   Punkte: ___ / 25 (+1)", { size: 19 })], { before: 40, after: 10 }));
-  d.push(p([t("Test: Die Französische Revolution bis 1791", { font: "Cambria", size: 32, bold: true, color: NAVY }), t("   Gruppe " + g, { size: 26, bold: true, color: RED })], { after: 20 }));
-  d.push(p(t("Arbeitszeit: 30 Minuten. Schreibe in ganzen Sätzen und verwende Fachbegriffe. Daten sind vorgegeben.", { size: 19, italics: true, color: MUTED }), { after: 50 }));
-  // Aufgabe 1
-  d.push(head("1", "Die Ereignisse und ihre Daten", "5 Punkte"));
-  d.push(table([6200, 4300], [[cell([p(t("Schreibe zu jedem Ereignis das passende Datum.", { size: 19, italics: true }), { after: 30 }), ...D.ereignisse.map(([l, e]) => p([t(l + ")  " + e + "\t", { size: 20 })], { tabs: [{ type: TabStopType.RIGHT, position: 6000, leader: LeaderType.UNDERSCORE }], after: 30, before: 50 }))], 6200, { b: NB }), cell([p(t("Daten (durcheinander):", { bold: true, size: 19, color: NAVY }), { after: 30 }), p(t(D.daten, { size: 20 }), { after: 0 })], 4300, { fill: L1, b: bx("B8C2DB", 6), v: VerticalAlign.CENTER })]]));
-  // Aufgabe 2
-  d.push(head("2", "Vorgeschichte: Wahr oder falsch?", "6 Punkte"));
-  d.push(p(t("Kreuze an. Bei „falsch“ musst du die Aussage begründen oder verbessern.", { size: 19, italics: true, color: MUTED }), { after: 30 }));
-  d.push(table([4400, 800, 800, 4500], [[cell(p(t("Aussage", { bold: true, size: 19 })), 4400, { fill: L2 }), cell(p(t("wahr", { bold: true, size: 19 }), { align: AlignmentType.CENTER }), 800, { fill: L2 }), cell(p(t("falsch", { bold: true, size: 19 }), { align: AlignmentType.CENTER }), 800, { fill: L2 }), cell(p(t("Begründung (nur bei falsch)", { bold: true, size: 19 })), 4500, { fill: L2 })], ...D.aussagen.map(([a]) => [cell(p(t(a, { size: 19 })), 4400), cell(p(t("☐", { size: 24 }), { align: AlignmentType.CENTER }), 800, { v: VerticalAlign.CENTER }), cell(p(t("☐", { size: 24 }), { align: AlignmentType.CENTER }), 800, { v: VerticalAlign.CENTER }), cell(p(t("")), 4500)])]));
-  // Aufgabe 3
-  d.push(head("3", D.ereignisTitel, "6 Punkte"));
-  D.a3.forEach((q, i) => { d.push(p(t(q, { size: 20 }), { after: 10, keepNext: true })); d.push(...wl(i === 2 ? 3 : 2)); });
-  // Aufgabe 4
-  d.push(head("4", "Verzicht auf die Vorrechte und Menschenrechte", "4 Punkte"));
-  d.push(p([t(D.artikel[0] + " ", { bold: true, size: 19, color: NAVY }), t("„" + D.artikel[1] + "“", { italics: true, size: 20 })], { after: 20 }));
-  d.push(p(t("a) Gib den Artikel in eigenen Worten wieder.", { size: 20 }), { after: 5, keepNext: true })); d.push(...wl(1));
-  d.push(p([t("b) Welcher heutige Begriff passt? Kreuze an:  ", { size: 20 }), t("☐ Gleichheit   ☐ Meinungsfreiheit   ☐ Eigentumsrecht   ☐ Volkssouveränität", { size: 20 })], { after: 10, before: 40 }));
-  d.push(p(t("c) Was war vorher anders?", { size: 20 }), { after: 5, keepNext: true })); d.push(...wl(1));
-  d.push(p(t("d) Warum gaben Klerus und Adel am 4. August 1789 nach?", { size: 20 }), { after: 5, before: 40, keepNext: true })); d.push(...wl(2));
-  // Aufgabe 5
+  d.push(table([9000, 1500], [[cell([p(t("Test: Die Französische Revolution", { font: "Cambria", size: 36, bold: true, color: "FFFFFF" }), { after: 10 }), p(t("von den Generalständen bis zur Verfassung 1791 · 30 Minuten", { size: 20, color: "CADCFC" }), { after: 0 })], 9000, { fill: NAVY, b: bx(NAVY, 6), v: VerticalAlign.CENTER }), cell(p(t(g, { font: "Cambria", size: 80, bold: true, color: "FFFFFF" }), { align: AlignmentType.CENTER, after: 0 }), 1500, { fill: RED, b: bx(RED, 6), v: VerticalAlign.CENTER })]]));
+  d.push(p([t("Name: ________________________________   Datum: ______________", { size: 21 }), t("      Punkte: ____ / 25 (+1)", { size: 21, bold: true })], { before: 80, after: 30 }));
+  d.push(instr("Schreibe in ganzen Sätzen und verwende Fachbegriffe. Die Daten für Aufgabe 1 stehen im Kasten."));
+  // 1
+  d.push(card(1, "Ereignisse und Daten", "5 Punkte", [instr("Schreibe zu jedem Ereignis das passende Datum."), table([5800, 3800], [[cell(D.ereignisse.map(([l, e]) => p([t(l + ")  " + e + "\t", { size: 21 })], { tabs: [{ type: TabStopType.RIGHT, position: 5600, leader: LeaderType.UNDERSCORE }], after: 20, before: 70 })), 5800, { b: NB }), cell([p(t("Daten (durcheinander)", { bold: true, size: 19, color: NAVY }), { after: 30 }), p(t(D.daten, { size: 21 }), { after: 0 })], 3800, { fill: L1, b: bx("B8C2DB", 6), v: VerticalAlign.CENTER })]])]));
+  d.push(gap());
+  // 2
+  d.push(card(2, "Vorgeschichte: Wahr oder falsch?", "6 Punkte", [instr("Kreuze an. Bei „falsch“ musst du die Aussage begründen oder verbessern."), table([4300, 750, 750, 3950], [[cell(p(t("Aussage", { bold: true, size: 19 })), 4300, { fill: L2 }), cell(p(t("wahr", { bold: true, size: 19 }), { align: AlignmentType.CENTER }), 750, { fill: L2 }), cell(p(t("falsch", { bold: true, size: 19 }), { align: AlignmentType.CENTER }), 750, { fill: L2 }), cell(p(t("Begründung (nur bei falsch)", { bold: true, size: 19 })), 3950, { fill: L2 })], ...D.aussagen.map(([a]) => [cell(p(t(a, { size: 20 })), 4300), cell(p(t("☐", { size: 28 }), { align: AlignmentType.CENTER }), 750, { v: VerticalAlign.CENTER }), cell(p(t("☐", { size: 28 }), { align: AlignmentType.CENTER }), 750, { v: VerticalAlign.CENTER }), cell(p(t("")), 3950)])])]));
+  d.push(gap());
+  // 3
+  d.push(card(3, D.ereignisTitel, "6 Punkte", D.a3.flatMap((q, i) => [p(t(q, { size: 21 }), { after: 10, before: i ? 60 : 0, keepNext: true }), ...wlc(i === 3 ? 3 : 2)])));
+  // 4 (Seite 2)
   d.push(new Paragraph({ children: [new PageBreak()], spacing: { after: 0 } }));
-  d.push(head("5", "Die Verfassung von 1791", "4 Punkte"));
-  d.push(p(t("Ergänze die Lücken mit Wörtern aus dem Kasten (nicht alle werden gebraucht).", { size: 19, italics: true, color: MUTED }), { after: 20 }));
-  d.push(table([W], [[cell(p(t(D.wortliste, { size: 20 })), W, { fill: L1 })]]));
-  d.push(p(t("Im September 1791 beschließt die ______________________________ die erste ______________________ Frankreichs. Der König bleibt, aber seine Macht wird ______________________. Frankreich ist jetzt eine ______________________ Monarchie.", { size: 21 }), { before: 80, after: 40 }));
-  d.push(p([t("Zusatzaufgabe (1 Zusatzpunkt): ", { bold: true, size: 20 }), t("Nenne eine Enttäuschung an der Verfassung von 1791 aus Sicht der Bauern.", { size: 20 })], { before: 60, after: 10 }));
-  d.push(...wl(3));
+  d.push(card(4, "Verzicht auf die Vorrechte und Menschenrechte", "4 Punkte", [p([t(D.artikel[0] + " ", { bold: true, size: 20, color: NAVY }), t("„" + D.artikel[1] + "“", { italics: true, size: 21 })], { after: 40 }), p(t("a) Gib den Artikel in eigenen Worten wieder.", { size: 21 }), { after: 10, keepNext: true }), ...wlc(2), p([t("b) Welcher heutige Begriff passt? Kreuze an.", { size: 21 })], { before: 70, after: 20 }), p(t("☐ Gleichheit      ☐ Meinungsfreiheit      ☐ Eigentumsrecht      ☐ Volkssouveränität", { size: 21 }), { after: 20 }), p(t("c) Was war vorher anders?", { size: 21 }), { before: 50, after: 10, keepNext: true }), ...wlc(2), p(t("d) Warum gaben Klerus und Adel auf ihre Vorrechte auf?", { size: 21 }), { before: 50, after: 10, keepNext: true }), ...wlc(2)]));
+  d.push(gap());
+  // 5
+  d.push(card(5, "Die Verfassung von 1791", "4 Punkte", [instr("Ergänze die Lücken mit Wörtern aus dem Kasten. Nicht alle Wörter werden gebraucht."), table([CW - 200], [[cell(p(t(D.wortliste, { size: 21 })), CW - 200, { fill: L1 })]]), p(t("Im September 1791 beschließt die ______________________________ die erste ______________________ Frankreichs. Der König bleibt, aber seine Macht wird ______________________. Frankreich ist jetzt eine ______________________ Monarchie.", { size: 22 }), { before: 100, after: 20 })]));
+  d.push(gap());
+  d.push(card("+", "Zusatzaufgabe", "1 Zusatzpunkt", [p(t("Nenne eine Enttäuschung an der Verfassung von 1791 aus Sicht der Bauern.", { size: 21 }), { after: 10 }), ...wlc(2)]));
   return d;
 }
 const footer = (g) => new Footer({ children: [new Paragraph({ alignment: AlignmentType.RIGHT, children: [new TextRun({ font: "Calibri", size: 16, color: MUTED, children: ["Test Französische Revolution · Gruppe " + g + " · Seite ", PageNumber.CURRENT] })] })] });
@@ -89,7 +85,7 @@ function erwartung() {
     d.push(table([2400, 8100], [
       [cell(p(t("1 Daten (5 P)", { bold: true, size: 19 })), 2400, { fill: L2 }), cell(p(t(D.ereignisse.map(([l], i) => l + ") " + D.lösungDaten[i]).join("   ·   ") + ". 1 P je Datum.", { size: 19, color: GREEN })), 8100)],
       [cell(p(t("2 Wahr oder falsch (6 P)", { bold: true, size: 19 })), 2400, { fill: L2 }), cell(D.aussagen.map(([a, l, b], i) => p(t(String.fromCharCode(97 + i) + ") " + l + (b ? ": " + b : "") + (l === "wahr" ? " (1 P)" : " (1 P Kreuz, 1 P Begründung)"), { size: 19, color: GREEN }), { after: 10 })), 8100)],
-      [cell(p(t("3 " + D.ereignisTitel + " (6 P)", { bold: true, size: 19 })), 2400, { fill: L2 }), cell(D.l3.map((l, i) => p(t(String.fromCharCode(97 + i) + ") " + l + " (2 P: 1 P Inhalt, 1 P Begründung oder Beleg)", { size: 19, color: GREEN }), { after: 10 })), 8100)],
+      [cell(p(t("3 " + D.ereignisTitel + " (6 P)", { bold: true, size: 19 })), 2400, { fill: L2 }), cell(D.l3.map((l) => p(t(l, { size: 19, color: GREEN }), { after: 10 })), 8100)],
       [cell(p(t("4 Menschenrechte (4 P)", { bold: true, size: 19 })), 2400, { fill: L2 }), cell([p(t("a) Artikel " + D.artikelNr + " in eigenen Worten (1 P). b) " + D.begriff + " (1 P). c) Vorher: " + D.vorher + " (1 P). d) Klerus und Adel gaben nach, weil sie Angst vor weiteren Aufständen hatten, nicht freiwillig (1 P).", { size: 19, color: GREEN }))], 8100)],
       [cell(p(t("5 Verfassung (4 P)", { bold: true, size: 19 })), 2400, { fill: L2 }), cell(p(t("Nationalversammlung · Verfassung · begrenzt · konstitutionelle (je 1 P).", { size: 19, color: GREEN })), 8100)],
       [cell(p(t("Zusatz (+1 P)", { bold: true, size: 19 })), 2400, { fill: L2 }), cell(p(t("Zum Beispiel: Nur etwa 4,3 von 26 Millionen dürfen wählen (Aktivbürger); Frauen und arme Männer ausgeschlossen; Bauern ohne Steuern sind Passivbürger; der König bleibt.", { size: 19, color: GREEN })), 8100)],
