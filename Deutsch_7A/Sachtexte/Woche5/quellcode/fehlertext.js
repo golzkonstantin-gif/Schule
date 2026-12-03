@@ -1,5 +1,5 @@
 // Fehlerdetektiv: Sachtext mit 15 Fehlern (Zahl je Fehlerart vorgegeben). Ohne Farbflächen, ohne Zeitangaben.
-// MODE=schnipsel: Schnipsel für die Klasse (2 pro A4, nur Gesamtzahl 15 – Wunsch 3.12.) · MODE=ab: Arbeitsblatt (1 Seite) · MODE=loesung: Lösung · PL=1: Arbeitsblatt mit polnischer Aufgabe + Worterklärungen. Eine allgemeine Fassung für alle (Rückmeldung 3.12.).
+// MODE=schnipsel_loesung: Lösung im Schnipsel-Format (2 pro A4) · MODE=schnipsel: Schnipsel für die Klasse (2 pro A4, nur Gesamtzahl 15 – Wunsch 3.12.) · MODE=ab: Arbeitsblatt (1 Seite) · MODE=loesung: Lösung · PL=1: Arbeitsblatt mit polnischer Aufgabe + Worterklärungen. Eine allgemeine Fassung für alle (Rückmeldung 3.12.).
 const fs = require("fs");
 const { Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, BorderStyle, AlignmentType } = require("docx");
 const D = require("./fehlertext_daten.js");
@@ -54,24 +54,25 @@ function blatt(sport, first) {
 // Schnipsel (Standard für die Klasse): zwei gleiche Schnipsel pro A4 hoch, kompakt.
 function schnipsel() {
   const F = D.FT.Schlaf, IN = W - 300, out = [];
-  out.push(p([t("Fehlerdetektiv: Finde die 15 Fehler", { bold: true, size: 26, color: NAVY, font: "Cambria" }), t("   Im Text sind insgesamt 15 Fehler.", { size: 19, it: true, color: MUTED })], { after: 30 }));
-  out.push(p([t("1. ", { bold: true, size: 19, color: NAVY }), t("Lies den Text.  ", { bold: true, size: 19, color: NAVY }), t("2. ", { bold: true, size: 19, color: NAVY }), t("Streiche falsche Wörter durch und schreibe sie richtig darüber. Setze fehlende Kommas ein.", { bold: true, size: 19, color: NAVY })], { after: 40 }));
+  out.push(p([t(SNL ? "Lösung · Fehlerdetektiv" : "Fehlerdetektiv: Finde die 15 Fehler", { bold: true, size: 26, color: NAVY, font: "Cambria" }), t(SNL ? "   Verbesserungen rot, mit Nummer 1–15. Vergleiche und verbessere mit Grün." : "   Im Text sind insgesamt 15 Fehler.", { size: 19, it: true, color: MUTED })], { after: 30 }));
+  if (!SNL) out.push(p([t("1. ", { bold: true, size: 19, color: NAVY }), t("Lies den Text.  ", { bold: true, size: 19, color: NAVY }), t("2. ", { bold: true, size: 19, color: NAVY }), t("Streiche falsche Wörter durch und schreibe sie richtig darüber. Setze fehlende Kommas ein.", { bold: true, size: 19, color: NAVY })], { after: 40 }));
   out.push(p(t(F.titel, { bold: true, size: 22, font: "Cambria", color: NAVY }), { before: 70, after: 0 }));
-  let runs = [];
+  let runs = [], nr = 0;
   const flush = () => { if (runs.length) out.push(p(runs, { line: 530, after: 20 })); runs = []; };
   F.seg.forEach((x) => {
     if (typeof x === "string") runs.push(t(x, { size: 22 }));
     else if (x[0] === "#") { flush(); out.push(p(t(x[1], { bold: true, size: 21, font: "Cambria" }), { before: 20, after: 0, keepNext: true })); }
-    else runs.push(t(x[0], { size: 22 }));
+    else if (!SNL) runs.push(t(x[0], { size: 22 }));
+    else { nr++; runs.push(t(x[1], { size: 22, bold: true, color: RED }), t(String(nr), { size: 22, sup: true, bold: true, color: RED })); }
   });
   flush();
   return out;
 }
 const sports = ["Schlaf"];
-const SN = MODE === "schnipsel";
+const SN = MODE === "schnipsel" || MODE === "schnipsel_loesung", SNL = MODE === "schnipsel_loesung";
 const frame = () => new Table({ columnWidths: [W], width: { size: W, type: WidthType.DXA }, rows: [new TableRow({ cantSplit: true, children: [new TableCell({ width: { size: W, type: WidthType.DXA }, borders: bs(b(BorderStyle.DASHED, 6, GRAY)), margins: { top: 90, bottom: 90, left: 150, right: 150 }, children: schnipsel() })] })] });
 const children = SN ? [frame(), p(t("✂", { size: 16, color: GRAY }), { before: 20, after: 20 }), frame()] : sports.flatMap((s, i) => blatt(s, i === 0));
-const name = SN ? "Schnipsel_Fehlerdetektiv_Schlaf" : PLM ? "Handreichung_Polnisch_Fehlerdetektiv" : SOL ? "Fehlerdetektiv_Sachtext_Schlaf_Loesung" : "Fehlerdetektiv_Sachtext_Schlaf";
+const name = SNL ? "Schnipsel_Fehlerdetektiv_Schlaf_Loesung" : SN ? "Schnipsel_Fehlerdetektiv_Schlaf" : PLM ? "Handreichung_Polnisch_Fehlerdetektiv" : SOL ? "Fehlerdetektiv_Sachtext_Schlaf_Loesung" : "Fehlerdetektiv_Sachtext_Schlaf";
 const props = { page: { size: { width: 11906, height: 16838 }, margin: SN ? { top: 400, bottom: 300, left: 700, right: 700 } : { top: 650, bottom: 550, left: 700, right: 700 } } };
 Packer.toBuffer(new Document({ styles: { default: { document: { run: { font: "Calibri", size: 22 } } } }, sections: [{ properties: props, children }] }))
   .then((buf) => fs.writeFileSync(__dirname + "/../" + name + ".docx", buf));
