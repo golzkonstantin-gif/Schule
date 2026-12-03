@@ -68,7 +68,7 @@ function testDoc(g) {
   // 5
   d.push(card(5, "Die Verfassung von 1791", "4 Punkte", [instr("Ergänze die Lücken mit Wörtern aus dem Kasten. Nicht alle Wörter werden gebraucht."), table([CW - 200], [[cell(p(t(D.wortliste, { size: 21 })), CW - 200, { fill: L1 })]]), p(t("Im September 1791 beschließt die ______________________________ die erste ______________________ Frankreichs. Der König bleibt, aber seine Macht wird ______________________. Frankreich ist jetzt eine ______________________ Monarchie.", { size: 22 }), { before: 100, after: 20 })]));
   d.push(gap());
-  d.push(card("+", "Zusatzaufgabe", "1 Zusatzpunkt", [p(t("Nenne eine Enttäuschung an der Verfassung von 1791 aus Sicht der Bauern.", { size: 21 }), { after: 10 }), ...wlc(2)]));
+  d.push(card("+", "Zusatzaufgabe", "1 Zusatzpunkt", [p(t("Viele Bauern waren mit der Verfassung von 1791 unzufrieden. Erkläre einen Grund dafür.", { size: 21 }), { after: 10 }), ...wlc(2)]));
   return d;
 }
 const footer = (g) => new Footer({ children: [new Paragraph({ alignment: AlignmentType.RIGHT, children: [new TextRun({ font: "Calibri", size: 16, color: MUTED, children: ["Test Französische Revolution · Gruppe " + g + " · Seite ", PageNumber.CURRENT] })] })] });
