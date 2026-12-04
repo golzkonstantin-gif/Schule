@@ -27,7 +27,7 @@ const G = {
     a3: ["a) Beschreibe den Ablauf des Sturms auf die Bastille in zwei bis drei Sätzen: Wer stürmte was, und wie endete der Tag?", "b) Erkläre in ganzen Sätzen, warum es zum Sturm auf die Bastille kam. Gehe auf zwei Ursachen ein und verbinde sie mit „weil“ oder „deshalb“.", "c) Sachurteil: Beurteile, ob der Sturm erreicht hat, was die Menschen wollten. Nenne ihr Ziel und ein Ergebnis als Beleg."],
     l3: ["a) Die Pariser stürmen die Bastille (Festung und Gefängnis des Königs), um Waffen und Pulver zu holen; die Festung fällt, es gibt Tote. (2 P)", "b) Zwei von: Hunger und teures Brot, Angst vor den Soldaten um Paris, Wut auf die Macht des Königs, Entlassung eines beliebten Ministers. Je Ursache mit „weil/deshalb“ verbunden. (2 P)", "c) Ziel: sich vor den Soldaten schützen / Bewaffnung / Zeichen gegen den König. Beleg: Der König zog die Soldaten ab und gab nach. (2 P: 1 P Ziel, 1 P passendes Ergebnis als Beleg)"],
     artikel: ["Artikel 3 (gekürzt):", "Der Ursprung jeder Herrschaft liegt bei der Nation, also beim Volk."], artikelNr: 3, begriff: "Volkssouveränität", vorher: "Der König bestimmte allein.",
-    wortliste: "Nationalversammlung  ·  König  ·  Generalstände  ·  Verfassung  ·  Menschenrechtserklärung  ·  begrenzt  ·  vergrößert  ·  konstitutionelle  ·  absolute",
+    wortliste: "die Nationalversammlung  ·  der König  ·  die Generalstände  ·  die Verfassung  ·  die Menschenrechtserklärung  ·  begrenzt  ·  vergrößert  ·  konstitutionelle  ·  absolute",
   },
   B: {
     ereignisse: [["a", "Der Ballhausschwur"], ["b", "Die Erklärung der Menschen- und Bürgerrechte"], ["c", "Der Sturm auf die Bastille"], ["d", "Die Eröffnung der Generalstände"], ["e", "Der Verzicht auf die Vorrechte"]],
@@ -38,7 +38,7 @@ const G = {
     a3: ["a) Beschreibe den Ablauf des Ballhausschwurs in zwei bis drei Sätzen: Wer schwor was, und wo?", "b) Erkläre in ganzen Sätzen, warum es zum Ballhausschwur kam. Gehe auf zwei Ursachen ein und verbinde sie mit „weil“ oder „deshalb“.", "c) Sachurteil: Beurteile, ob der Schwur erreicht hat, was die Abgeordneten wollten. Nenne ihr Ziel und ein Ergebnis als Beleg."],
     l3: ["a) Der König lässt den Sitzungssaal sperren, die Abgeordneten weichen ins Ballhaus aus und schwören, nicht auseinanderzugehen, bis es eine Verfassung gibt. (2 P)", "b) Zwei von: Der Dritte Stand (Bauern und Bürger) hatte sich zur Nationalversammlung erklärt; der König erkannte sie nicht an; Streit um die Abstimmung nach Ständen; der König sperrte den Saal. Je Ursache mit „weil/deshalb“ verbunden. (2 P)", "c) Ziel: zusammenbleiben und eine Verfassung schaffen. Beleg: Der König konnte die Versammlung nicht auflösen, sie arbeitete weiter. (2 P: 1 P Ziel, 1 P Beleg)"],
     artikel: ["Artikel 11 (gekürzt):", "Jeder darf frei sagen, schreiben und drucken, was er denkt."], artikelNr: 11, begriff: "Meinungsfreiheit", vorher: "Der König kontrollierte, was gedruckt wurde (Zensur).",
-    wortliste: "absolute  ·  Verfassung  ·  begrenzt  ·  Generalstände  ·  Nationalversammlung  ·  konstitutionelle  ·  Menschenrechtserklärung  ·  vergrößert  ·  König",
+    wortliste: "absolute  ·  die Verfassung  ·  begrenzt  ·  die Generalstände  ·  die Nationalversammlung  ·  konstitutionelle  ·  die Menschenrechtserklärung  ·  vergrößert  ·  der König",
   },
 };
 // ---------- Test (Kartenlayout) ----------
