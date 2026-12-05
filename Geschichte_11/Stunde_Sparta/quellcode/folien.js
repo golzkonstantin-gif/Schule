@@ -27,7 +27,7 @@ const slide = (bg = C.white) => { const s = pres.addSlide(); s.background = { co
   txt(s, "GESCHICHTE · KLASSE 11", { x: 0.7, y: 1.0, w: 8.6, h: 0.5, bold: true, color: C.gold, charSpacing: 2 });
   txt(s, D.titel, { x: 0.7, y: 1.55, w: 8.6, h: 1.5, fontSize: 40, bold: true, fontFace: H, color: C.white });
   txt(s, "Gesellschaft · Wirtschaft · Verfassung", { x: 0.7, y: 3.3, w: 8.6, h: 0.6, color: "E8DFD0" });
-  s.addNotes("Material: Text_und_Fragen_Sparta (A4 doppelseitig: vorne Text, hinten Fragentabelle), Hilfen_Lehrkraft_Sparta (nur für dich), Antworten_Sparta.\nZeit: Input 5 Min. (Folien 2–5) – Einzelarbeit 25 Min. (Folie 6) – Auswertung 15 Min. (Folien 7–12)."); }
+  s.addNotes("Material: Text_und_Fragen_Sparta (A4 doppelseitig: vorne Text, hinten Fragentabelle), Hilfen_Lehrkraft_Sparta (nur für dich), Antworten_Sparta.\nZeit: Input 5 Min. (Folien 2–6, mit Karte) – Einzelarbeit 27 Min. (Folie 7) – Auswertung 13 Min. (Folien 8–11)."); }
 
 // 2 Ziel und Ablauf
 { const s = slide(); title(s, "Ziel und Ablauf", 0); tag(s, "Ankommen");
@@ -42,13 +42,20 @@ const slide = (bg = C.white) => { const s = pres.addSlide(); s.background = { co
   panel(s, "Heute: Woher kommt dieses Bild von Sparta?", 0.45, 3.9, 9.1, 0.95, { fill: C.dark, line: C.dark, color: C.gold, bold: true });
   num(s); s.addNotes("1–2 Min. Zwei Schüler kurz fragen, dann das mittlere Feld zeigen (beim Vorführen: Animation oder einfach stehen lassen). Gelenk: „Heute klärt ihr, wie Sparta wirklich aufgebaut war – und warum es so hart wurde.“"); }
 
+// 3b Regionale Einordnung: Karte
+{ const s = slide(); title(s, "Wo liegt Sparta?", 2); tag(s, "Karte");
+  s.addImage({ path: __dirname + "/../Karte_Sparta.png", x: 0.45, y: 1.2, w: 6.9, h: 4.31 });
+  txt(s, "Athen: am Meer", { x: 7.5, y: 1.6, w: 2.1, h: 1.2, bold: true, color: C.dark, valign: "middle" });
+  txt(s, "Sparta: im Binnenland", { x: 7.5, y: 3.0, w: 2.1, h: 1.2, bold: true, color: C.terra, valign: "middle" });
+  num(s); s.addNotes("2–3 Min. Regionale Einordnung, direkt zeigen: Peloponnes – Lakonien mit Sparta im Tal des Eurotas – das Nachbarland Messenien, das Sparta erobert – Athen in Attika, rund 150 km entfernt.\nPrüffragen (2–3 Schüler): „Auf welcher Halbinsel liegt Sparta?“ (Peloponnes) – „Welches Nachbarland hat Sparta erobert?“ (Messenien) – „Wer von beiden wird eher eine Seemacht – und warum?“ (Athen: am Meer, Hafen; Sparta: im Binnenland → Landmacht)\nGelenk: „Zwei Städte, 150 km voneinander entfernt – und doch fast in allem verschieden.“"); }
+
 // 4 Sparta auf einen Blick
 { const s = slide(); title(s, "Sparta auf einen Blick", 2); tag(s, "zuhören");
-  [["Wo?", "Süden der Peloponnes, Landschaft Lakonien"], ["Was?", "Gegenstück zu Athen: kein Volk an der Macht, sondern ein Kriegerstaat"], ["Wichtig", "Sparta eroberte das Nachbarland Messenien"]].forEach(([a, b], i) => {
+  [["Wann?", "6. und 5. Jh. v. Chr. – zur Zeit der Demokratie in Athen"], ["Was?", "Gegenstück zu Athen: kein Volk an der Macht, sondern ein Kriegerstaat"], ["Wichtig", "Sparta eroberte das Nachbarland Messenien"]].forEach(([a, b], i) => {
     const y = 1.35 + i * 1.3;
     txt(s, a, { x: 0.45, y, w: 1.9, h: 1.1, bold: true, color: C.terra, fontFace: H, valign: "middle" });
     panel(s, b, 2.4, y, 7.15, 1.1, { line: C.terra }); });
-  num(s); s.addNotes("2–4 Min. Direkt erklären: „Athen kennt ihr. Sparta war die andere Großmacht Griechenlands – und fast überall das Gegenteil. Merkt euch: Sparta hat ein ganzes Nachbarland unterworfen. Das ist der Schlüssel für heute.“"); }
+  num(s); s.addNotes("3–4 Min. Direkt erklären: „Athen kennt ihr. Sparta war die andere Großmacht Griechenlands – und fast überall das Gegenteil. Merkt euch: Sparta hat ein ganzes Nachbarland unterworfen. Das ist der Schlüssel für heute.“"); }
 
 // 5 Drei Gruppen (Begriffe)
 { const s = slide(); title(s, "Drei Gruppen", 2); tag(s, "Begriffe");
