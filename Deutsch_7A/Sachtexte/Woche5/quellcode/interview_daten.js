@@ -35,13 +35,14 @@ module.exports = {
     ["die Verkehrssprache", "eine Sprache, mit der sich Menschen mit verschiedenen Muttersprachen verständigen.", "język, którym porozumiewają się ludzie o różnych językach ojczystych"],
   ],
   // Interview S. 2 (Stand 5.12.): Reporterfragen steuern den Inhalt; freie Zeilen; 2–3 Wendungen als Angebot (Randspalte).
-  // [Abschnitt, Reporterfrage (… = selbst ergänzen), Wendungen, stern, Schreibzeilen]
+  // [Abschnitt, Reporterfrage (… = selbst ergänzen), Wendungen, stern, Schreibzeilen, (gedruckter Schlusssatz des Reporters)]
+  // Abschluss (Rückmeldung 5.12.): feste Schlussfrage, die eine kurze Zusammenfassung verlangt (Bezug KA 3).
   INTERVIEW: [
     ["Fremdwort", "Was ist eigentlich eine Theorie? Und warum gibt es mehrere davon?", ["Eine Theorie ist …", "Man kann auch sagen: …"], false, 4],
     ["1. Theorie", "Was besagt die erste Theorie – und wer zählt alles zu den Sprechern einer Sprache?", ["Die erste Theorie besagt, dass …", "Dazu zählt man …", "Auch …"], false, 5],
     ["2. Theorie", "Und außerdem? Worauf achtet die zweite Theorie – und was hat die Amtssprache damit zu tun?", ["Nach der zweiten Theorie …", "Das heißt, …", "Mit Amtssprache meint man …"], false, 5],
     ["3. Theorie", "Heißt das, dass eine Sprache mit vielen Sprechern automatisch eine Weltsprache ist?", ["Nein. Die dritte Theorie …", "Mit Verkehrssprache meint man …", "Deshalb …"], true, 5],
-    ["Abschluss", "Zum Schluss: …?", ["Ich hoffe, dass …", "Vielen Dank für …"], true, 3],
+    ["Abschluss", "Zum Schluss: Was ist das Wichtigste, das unsere Zuschauer über Weltsprachen wissen sollten?", ["Kurz gesagt: …", "Am wichtigsten ist, dass …"], true, 3, "Vielen Dank für das Gespräch!"],
   ],
   CHECKLISTE: [
     ["Ich habe mindestens 2 gedankliche Brücken benutzt (dazu, auch, außerdem, deshalb).", "Użyłem/użyłam co najmniej 2 słów łączących."],

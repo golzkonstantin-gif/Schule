@@ -34,7 +34,7 @@ if (!PLM) {
   const RW = 3000, LW = W - RW;
   const lnL = () => p(t("\t", { size: 21 }), { tabs: [{ type: TabStopType.RIGHT, position: LW - 220, leader: LeaderType.UNDERSCORE }], line: LH, after: 0 });
   const NOB = bs(b(BorderStyle.NONE, 0, "FFFFFF"));
-  D.INTERVIEW.forEach(([a, q, xs, st, n]) => {
+  D.INTERVIEW.forEach(([a, q, xs, st, n, nach]) => {
     schreib.push(p(t((st ? "* " : "") + a, { bold: true, size: 22, color: NAVY, font: "Cambria" }), { before: 80, after: 10, keepNext: true }));
     if (q.includes("…")) { const [pre, post] = q.split("…"); schreib.push(lnQ(pre, post)); }
     else schreib.push(p([t("Reporter: ", { bold: true, size: 21, color: NAVY }), t(q, { size: 21 })], { after: 20, keepNext: true }));
@@ -48,6 +48,7 @@ if (!PLM) {
         ...xs.map((x) => p(t(x, { size: 19, color: MUTED }), { after: 30 })),
       ] }),
     ] })] }));
+    if (nach) schreib.push(p([t("Reporter: ", { bold: true, size: 21, color: NAVY }), t(nach, { size: 21 })], { before: 40, after: 0 }));
   });
   schreib.push(p(t("Checkliste – prüfe dein Interview", { bold: true, size: 22, color: RED, font: "Cambria" }), { before: 120, after: 30, keepNext: true }));
   D.CHECKLISTE.forEach(([x]) => schreib.push(p([t("☐  ", { size: 21 }), t(x, { size: 20 })], { after: 15 })));
