@@ -102,7 +102,10 @@ FOOT = "Deutsch 7A · Sachtexte · Weltsprachen – ein Interview";
 // 5 Ausschnitt AB: Muster + „Nicht abschreiben“ (Bild aus AB_Interview_Weltsprachen, erzeugt mit ab_ausschnitte.sh)
 {
   const s = base("Informieren · Muster (Arbeitsblatt)", "So beginnt das Interview", "Ausschnitt vom AB. Zwei Schüler lesen das Muster in Rollen vor. Dann auf den roten Kasten zeigen: Beispielpaar abgeschrieben ✗ / eigene Worte ✓.");
-  s.addImage({ path: __dirname + "/../bilder/AB_Ausschnitt_Muster.png", x: 0.6, y: 1.55, w: 12.1, h: 12.1 * 662 / 1520 });
+  const img = __dirname + "/../bilder/AB_Ausschnitt_Muster.png", buf = require("fs").readFileSync(img);
+  const iw = buf.readUInt32BE(16), ih = buf.readUInt32BE(20); // PNG-Kopf: Breite, Höhe
+  let w = 12.1, h = w * ih / iw; if (h > 5.25) { h = 5.25; w = h * iw / ih; }
+  s.addImage({ path: img, x: (13.333 - w) / 2, y: 1.5, w, h });
 }
 // 6 Allein schreiben
 uebung("Verarbeiten · Schreiben", "Schreibe das Interview weiter", [

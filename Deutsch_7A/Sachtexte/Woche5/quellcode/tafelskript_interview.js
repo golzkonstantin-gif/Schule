@@ -177,7 +177,7 @@ doc.push(table([2300, 7906], [
   ["Interview", "auf dem AB bei „Mein Interview“: Expertenname · „Was ist eine Theorie?“ · Theorien 1 und 2 (* 3) mit abgehakten Pflicht-Bausteinen · * Abschluss"],
   ["Verbesserung", "mit Grün nach der Partnerphase"],
 ].map(([a, b]) => row([tc(a, 2300, { bold: true }), tc(b, 7906)]))));
-doc.push(p([S("Material: ", { bold: true }), S("Präsentation „Stunde_Interview_Weltsprachen.pptx“ · AB „AB_Interview_Weltsprachen“ (A4 beidseitig: S. 1 Muster, Hinweis „Nicht abschreiben“ mit Beispielpaar, Fremdwörter, Beginn „Mein Interview“; S. 2 Schreibzeilen mit Pflicht-Bausteinen – geschrieben wird direkt auf dem AB) · Lehrbuch S. 186 · Leseband-Texte · Handreichung Polnisch für S-PL („Handreichung_Polnisch_Interview_Weltsprachen“).")], { before: 80, after: 60 }));
+doc.push(p([S("Material: ", { bold: true }), S("Präsentation „Stunde_Interview_Weltsprachen.pptx“ · AB „AB_Interview_Weltsprachen“ (A4 beidseitig: S. 1 Auftrag, Muster, Hinweis „Nicht abschreiben“ mit Beispielpaar, Fremdwörter; S. 2 das ganze Interview als Schreibzeilen mit Pflicht-Bausteinen – geschrieben wird direkt auf dem AB) · Lehrbuch S. 186 · Leseband-Texte · Handreichung Polnisch für S-PL („Handreichung_Polnisch_Interview_Weltsprachen“).")], { before: 80, after: 60 }));
 
 doc.push(avivaPhase("A", "Ankommen: Ziel und Ablauf", 2));
 doc.push(...steps([["zuhoeren", { say: "Stifte liegen. Ihr hört nur zu. Den Text ‚Weltsprachen‘ kennt ihr. Heute macht ihr daraus ein Interview: Ein Reporter fragt, ein Experte antwortet. Erst schreibt jeder allein, dann arbeitet ihr zu zweit.", do: ["Folie 1–2."] }]]));

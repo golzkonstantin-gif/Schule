@@ -19,42 +19,42 @@ const EXP = "Prof. Dr. ____________";
 
 let children;
 if (!PLM) {
-  const muster = D.MUSTER.map(([sp, x]) => p([t((sp === "E" ? EXP : "Reporter") + ": ", { bold: true, size: 23, color: sp === "E" ? GREEN : NAVY }), ...rich(x, 21)], { after: 40 }));
-  // Schreibteil „Mein Interview“ (beginnt auf S. 1, geht auf S. 2 weiter) – jeder Pflicht-Baustein beginnt eine Zeile (Linie per Tabulator mit Unterstrich bis zum Rand)
+  const muster = D.MUSTER.map(([sp, x]) => p([t((sp === "E" ? EXP : "Reporter") + ": ", { bold: true, size: 26, color: sp === "E" ? GREEN : NAVY }), ...rich(x, 26)], { after: 40 }));
+  // Schreibteil „Mein Interview“ – vollständig auf S. 2 (Wunsch 5.12.: Interview nicht auf zwei Seiten verteilen) – jeder Pflicht-Baustein beginnt eine Zeile (Linie per Tabulator mit Unterstrich bis zum Rand)
   const TAB = [{ type: TabStopType.RIGHT, position: W, leader: LeaderType.UNDERSCORE }];
-  const LH = 540;
+  const LH = 600;
   const ln = (runs, o = {}) => p([...runs, t("\t", { size: 21, color: "9AA3B5" })], { tabs: TAB, line: LH, after: 0, indent: o.indent });
   const lnQ = (pre, post) => p([t("Reporter: ", { bold: true, size: 21, color: NAVY }), t(pre, { size: 21 }), t("\t", { size: 21 }), t(post, { size: 21 })], { tabs: [{ type: TabStopType.RIGHT, position: W - 200, leader: LeaderType.UNDERSCORE }], line: LH, after: 0 });
   const schreib = [
-    p([t("Mein Interview", { bold: true, size: 30, color: NAVY, font: "Cambria" }), t("   Weltsprachen · LB S. 186", { size: 19, it: true, color: MUTED })], { before: 160, after: 40, keepNext: true }),
+    p([t("Mein Interview", { bold: true, size: 30, color: NAVY, font: "Cambria" }), t("   Weltsprachen · LB S. 186", { size: 19, it: true, color: MUTED })], { pb: true, after: 40, keepNext: true }),
     p([t("Mein Experte: Prof. Dr. ", { bold: true, size: 22, color: GREEN }), t("\t", { size: 22 })], { tabs: [{ type: TabStopType.LEFT, position: 7600, leader: LeaderType.UNDERSCORE }], line: LH, after: 20 }),
     p(t("… Dazu gibt es mehrere Theorien. Es sind drei.  (Ende des Musters – hier geht es weiter)", { size: 19, it: true, color: MUTED }), { after: 40 }),
   ];
   D.GERUEST.forEach(([a, q, xs, st]) => {
-    schreib.push(p(t((st ? "* " : "") + a, { bold: true, size: 22, color: NAVY, font: "Cambria" }), { before: 90, after: 10, keepNext: true, pb: a === "1. Theorie" }));
+    schreib.push(p(t((st ? "* " : "") + a, { bold: true, size: 22, color: NAVY, font: "Cambria" }), { before: 90, after: 10, keepNext: true }));
     if (q.includes("…")) { const [pre, post] = q.split("…"); schreib.push(lnQ(pre, post)); }
     else schreib.push(p([t("Reporter: ", { bold: true, size: 21, color: NAVY }), t(q, { size: 21 })], { line: LH, after: 0 }));
-    schreib.push(p(t("Experte:", { bold: true, size: 21, color: GREEN }), { after: 0, line: LH }));
-    xs.forEach((x) => {
+    xs.forEach((x, xi) => {
+      const lab = xi === 0 ? [t("Experte:  ", { bold: true, size: 21, color: GREEN })] : [];
       if (x.startsWith("Reporter:")) { schreib.push(ln([t("☐  ", { size: 21 }), t("Reporter: ", { bold: true, size: 21, color: NAVY }), t(x.replace("Reporter: ", "").replace(" …", " "), { size: 21 })])); return; }
       const start = x === "… (kurze Antwort)" ? "" : x.replace(/ …$/, " ").replace(/…/g, "________________");
-      schreib.push(ln([t("☐  ", { size: 21 }), t(start, { size: 21, bold: true })], { indent: { left: 0 } }));
+      schreib.push(ln([...lab, t("☐  ", { size: 21 }), t(start, { size: 21, bold: true })], { indent: { left: 0 } }));
     });
-    schreib.push(ln([t("", { size: 21 })]), ln([t("", { size: 21 })]));
+    schreib.push(ln([t("", { size: 21 })]));
   });
   children = [
-    p([t("Weltsprachen – ein Interview", { bold: true, size: 34, color: NAVY, font: "Cambria" }), t("   LB S. 186", { size: 21, it: true, color: MUTED })], { after: 50 }),
-    ...D.AUFTRAG.map((x, i) => p([t(`${i + 1}. `, { bold: true, size: 23, color: NAVY }), t(x, { bold: true, size: 23, color: NAVY })], { after: 20 })),
+    p([t("Weltsprachen – ein Interview", { bold: true, size: 37, color: NAVY, font: "Cambria" }), t("   LB S. 186", { size: 24, it: true, color: MUTED })], { after: 50 }),
+    ...D.AUFTRAG.map((x, i) => p([t(`${i + 1}. `, { bold: true, size: 26, color: NAVY }), t(x, { bold: true, size: 26, color: NAVY })], { after: 20 })),
     hd("Muster: So beginnt das Interview"),
     box(muster, NAVY, 8),
     p(t(""), { after: 60 }),
     box([
-      p(t(D.EIGENE.text, { bold: true, size: 23 }), { after: 40 }),
-      p([t("✗ abgeschrieben: ", { bold: true, size: 22, color: RED }), t(D.EIGENE.falsch, { size: 22 })], { after: 15 }),
-      p([t("✓ eigene Worte: ", { bold: true, size: 22, color: GREEN }), t(D.EIGENE.richtig, { size: 22 })], { after: 0 }),
+      p(t(D.EIGENE.text, { bold: true, size: 26 }), { after: 40 }),
+      p([t("✗ abgeschrieben: ", { bold: true, size: 25, color: RED }), t(D.EIGENE.falsch, { size: 25 })], { after: 15 }),
+      p([t("✓ eigene Worte: ", { bold: true, size: 25, color: GREEN }), t(D.EIGENE.richtig, { size: 25 })], { after: 0 }),
     ], RED, 14),
     hd("Fremdwörter erklären"),
-    ...D.WORT.map(([w, e]) => p([t(w + " – ", { bold: true, size: 22 }), t(e, { size: 22 })], { after: 25 })),
+    ...D.WORT.map(([w, e]) => p([t(w + " – ", { bold: true, size: 25 }), t(e, { size: 25 })], { after: 25 })),
     ...schreib,
   ];
 } else {
