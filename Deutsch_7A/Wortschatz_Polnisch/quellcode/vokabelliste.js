@@ -283,6 +283,10 @@ const rows = [
   r("das Signalwort", "die Signalwörter", "**słowo-sygnał** (np. rodzajnik, beim, zum)", "Signalwort davor → groß"),
   r("der Artikel · die Präposition", "die Artikel · die Präpositionen", "**rodzajnik** · **przyimek**", "das, ein · bei, zu, nach"),
   r("das Possessivpronomen · das Adjektiv", "die Possessivpronomen · die Adjektive", "**zaimek dzierżawczy** · **przymiotnik**", "mein, dein · schnell, laut"),
+  r("das Interview · der Reporter · der Experte", "die Interviews · die Reporter · die Experten", "**wywiad** · **reporter** · **ekspert**", "Reporter: … Prof. Dr. …: …"),
+  r("die Muttersprache · die Fremdsprache", "die Muttersprachen · die Fremdsprachen", "**język ojczysty** · **język obcy**", "Weltsprachen, LB S. 186"),
+  r("die Amtssprache · die Verkehrssprache", "die Amtssprachen · die Verkehrssprachen", "**język urzędowy** · **język komunikacji międzynarodowej**", "Weltsprachen, LB S. 186"),
+  r("das Verknüpfungswort (gedankliche Brücke)", "die Verknüpfungswörter", "**słowo łączące** („most myślowy“)", "dazu, auch, außerdem, deshalb"),
 ];
 
 const doc = [
