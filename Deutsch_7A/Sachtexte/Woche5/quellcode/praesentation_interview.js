@@ -71,7 +71,7 @@ FOOT = "Deutsch 7A · Sachtexte · Weltsprachen – ein Interview";
 }
 // 2 Ziel und Ablauf
 {
-  const s = base("Ankommen", "Ziel und Ablauf", "Ansage: „Stifte liegen. Ihr hört nur zu. Den Text ‚Weltsprachen‘ kennt ihr. Heute macht ihr daraus ein Interview: Ein Reporter fragt, ein Experte antwortet. Erst schreibt jeder allein, dann arbeitet ihr zu zweit.“");
+  const s = base("Ankommen", "Ziel und Ablauf", "Ansage: „Stifte liegen. Ihr hört nur zu. Den Text ‚Weltsprachen‘ kennt ihr. Heute macht ihr daraus ein Interview: Ein Reporter fragt, ein Experte erklärt – in eigenen Worten. Erst schreibt jeder allein, dann arbeitet ihr zu zweit.“");
   box(s, 0.6, 1.55, 12.1, 1.2, WHITE, { line: RED, lw: 2.5 });
   txt(s, [{ text: "Ziel:  ", options: { bold: true, color: RED } }, { text: D.ZIEL, options: { italic: true } }], { x: 0.9, y: 1.68, w: 11.6, h: 0.95, fontSize: 18, valign: "middle" });
   ["Leseband", "Vom Sachtext zum Interview: das Muster", "Allein: Interview weiterschreiben", "Zu zweit: vergleichen, verbessern, in Rollen lesen", "Zielcheck"].forEach((a, i) => {
@@ -90,8 +90,8 @@ FOOT = "Deutsch 7A · Sachtexte · Weltsprachen – ein Interview";
 }
 // 4 Vom Sachtext zum Interview
 {
-  const s = base("Informieren · Muster", "Vom Sachtext zum Interview", "Kurz (ca. 5 Min.): Muster auf dem AB gemeinsam lesen, zwei Schüler lesen es mit verteilten Rollen vor. Dann die vier Punkte. LB-Aufgabe 2 (gedankliche Brücken) ist im Muster markiert: „Dazu“.");
-  [["Sprecher + Doppelpunkt", "Reporter: …   Prof. Dr. …: …   – keine Anführungszeichen", NAVY], ["Ein Abschnitt = eine Frage", "Jede Theorie bekommt eine Frage und eine Antwort.", GREEN], ["Gedankliche Brücken", "dazu, auch, außerdem, deshalb verbinden Frage und Antwort.", BLUE], ["Nur Informationen aus dem Text", "Erfinden darfst du nur den Namen – Experten haben meist einen Titel.", RED]].forEach(([a, b2, c], i) => {
+  const s = base("Informieren · Muster", "Vom Sachtext zum Interview", "Kurz (ca. 4 Min.): Muster auf dem AB, zwei Schüler lesen es in Rollen vor. Dann die vier Punkte – Schwerpunkt Punkt 4: eigene Worte (Beispielpaar). LB-Aufgabe 2 (gedankliche Brücken) steckt in den Pflicht-Bausteinen.");
+  [["Sprecher + Doppelpunkt", "Reporter: …   Prof. Dr. …: …   – keine Anführungszeichen. Den Namen erfindest du (mit Titel).", NAVY], ["Pflicht-Bausteine in fester Reihenfolge", "Jeder Baustein kommt vor – abhaken. Darin stecken die gedanklichen Brücken (dazu, auch, außerdem, deshalb).", GREEN], ["Fremdwörter erklären", "Theorie, Amtssprache, Verkehrssprache: „Eine Theorie ist …“, „Mit … meint man …“", BLUE], ["In eigenen Worten – nicht abschreiben!", "✗ „Laut Internetportal Wikipedia wird die Anzahl …“   ✓ „Wikipedia schätzt, dass es ungefähr 7079 Sprachen gibt.“", RED]].forEach(([a, b2, c], i) => {
     const y = 1.6 + i * 1.15;
     box(s, 0.6, y, 12.1, 1.0, WHITE, { line: c, lw: 2 });
     num(s, i + 1, 0.8, y + 0.25, c, 0.5);
@@ -102,17 +102,17 @@ FOOT = "Deutsch 7A · Sachtexte · Weltsprachen – ein Interview";
 // 5 Allein schreiben
 uebung("Verarbeiten · Schreiben", "Schreibe das Interview weiter", [
   "Gib deinem Experten einen Namen (mit Titel). Schreibe den Anfang aus dem Muster ab.",
-  "Schreibe zu jeder Theorie eine Frage und eine Antwort. Nutze die Stichpunkte.",
-  "Leite mit gedanklichen Brücken über (dazu, außerdem, deshalb). Achte auf das Komma vor dass.",
-  "Schreibe einen kurzen Abschluss: Dank und Verabschiedung.",
-], "18 Minuten · allein · Heft", "Herumgehen. Häufige Fehler: Antworten wie ein Sachtext ohne Frage · erfundene Fakten · Anführungszeichen · fehlendes Komma vor dass. Der Name darf witzig sein (Prof. Dr. Spongebob ist erlaubt).");
+  "Schreibe weiter: erst „Was ist eigentlich eine Theorie?“, dann die Theorien 1 und 2.",
+  "Benutze alle Pflicht-Bausteine in der Reihenfolge und hake sie ab. Erkläre in eigenen Worten.",
+  "* Schreibe Theorie 3 und den Abschluss.",
+], "20 Minuten · allein · Heft", "Herumgehen. Die Inhalte holen die Schüler selbst aus dem Text (Z. 12–43). Häufige Fehler: Sätze aus dem Text abgeschrieben · Baustein vergessen · erfundene Fakten · fehlendes Komma vor dass. Der Name darf witzig sein (Prof. Spongebob ist erlaubt).");
 // 6 Zu zweit
 uebung("Verarbeiten · Partnerarbeit", "Zu zweit: vergleichen und spielen", [
   "Lest euch eure Interviews gegenseitig vor.",
-  "Prüft: Kommen alle drei Theorien vor? Steht nur drin, was im Text steht?",
-  "Verbessert mit Grün.",
+  "Sucht abgeschriebene Sätze und formuliert sie gemeinsam um.",
+  "Prüft: Sind alle Pflicht-Bausteine abgehakt? Verbessert mit Grün.",
   "Lest ein Interview mit verteilten Rollen: Einer ist Reporter, einer Experte.",
-], "7 Minuten · zu zweit · Heft", "Zwei Paare für den Zielcheck auswählen.");
+], "6 Minuten · zu zweit · Heft", "Zwei Paare für den Zielcheck auswählen.");
 // 7 Zielcheck
 {
   const s = base("Auswerten · Zielcheck", "Zielcheck: Ziel erreicht?", "Ein bis zwei Paare lesen in Rollen vor. Die Klasse prüft mit den drei Fragen (✓/✗) und begründet. Notieren, wem etwas fehlt.");

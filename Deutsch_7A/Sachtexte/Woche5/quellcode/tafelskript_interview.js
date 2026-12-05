@@ -153,47 +153,47 @@ const D = require("./interview_daten.js");
 const avivaPhase = (k, title, min) => p([t(`${k}  `, { font: "Cambria", size: 28, bold: true, color: C.hv }), t(title, { font: "Cambria", size: 28, bold: true, color: NAVY }), t(`   ${min} Min.`, { size: 20, bold: true, color: "C77C12" })], { before: 200, after: 100, keepNext: true });
 const doc = [];
 doc.push(kicker("Tafelskript für die Lehrkraft · Einzelstunde (45 Min.) · AVIVA · mit Präsentation (7 Folien)"), h1("Frag die Expertin! – Weltsprachen als Interview"));
-doc.push(box([p([S("Bezug: ", { bold: true }), S("Der Text „Weltsprachen“ (LB S. 186, Z. 1–43) ist bekannt. Heute wird er in ein Interview umgeschrieben – das prüft, ob die Informationen verstanden sind (KA 3: Informationen entnehmen). LB-Aufgabe 2 (Verweiswörter als „gedankliche Brücken“: dazu, auch, außerdem, deshalb) ist als sprachliche Hilfe eingebaut. Aus den letzten Stunden: Rechtschreibung (Komma vor dass, Substantive groß) wird im Sprachkasten aufgegriffen; Ideenhilfen als Stichpunkte, Satzanfänge statt fertiger Sätze. Absprachen: erst allein, dann zu zweit; Muster am selben Text; keine Höflichkeitsform „Sie“ (Fragen ohne Anrede); Namen der Experten wählen die Schüler selbst.")], { after: 0 })]));
+doc.push(box([p([S("Bezug: ", { bold: true }), S("Der Text „Weltsprachen“ (LB S. 186, Z. 1–43) ist bekannt. Heute wird er in ein Interview umgeschrieben – das prüft, ob die Informationen verstanden sind (KA 3: Informationen entnehmen). Rückmeldung der Lehrkraft (5.12.) umgesetzt: Die Schüler arbeiten die drei Theorien selbst aus dem Text heraus (keine Inhalts-Stichpunkte); ein verbindliches Gerüst mit Pflicht-Bausteinen (abhaken) steuert, was vorkommen muss; der Reporter fragt „Was ist eigentlich eine Theorie?“ – die Fremdwörter Theorie, Amtssprache, Verkehrssprache stehen schülerfreundlich erklärt auf dem AB; ausdrücklicher Hinweis „Nicht abschreiben, eigene Worte“ mit Beispielpaar. LB-Aufgabe 2 (gedankliche Brücken: dazu, auch, außerdem, deshalb) steckt in den Pflicht-Bausteinen; das Komma vor dass kommt mehrfach vor. Absprachen: erst allein, dann zu zweit; Muster am selben Text; keine Höflichkeitsform „Sie“; Namen der Experten wählen die Schüler selbst.")], { after: 0 })]));
 doc.push(p([S("Ziel: ", { bold: true }), S(D.ZIEL, { italics: true })], { before: 120, after: 40 }));
-doc.push(p([S("Antwort auf „Was habt ihr heute gelernt?“: ", { bold: true }), S("„Ich habe aus dem Sachtext ein Interview gemacht: Zu jeder Theorie stellt der Reporter eine Frage, der Experte antwortet mit den Informationen aus dem Text. Mit dazu, außerdem und deshalb verbindet man Fragen und Antworten.“")], { after: 80 }));
+doc.push(p([S("Antwort auf „Was habt ihr heute gelernt?“: ", { bold: true }), S("„Ich habe die Informationen aus dem Sachtext in eigenen Worten als Interview erklärt: drei Theorien, und was eine Theorie, eine Amtssprache und eine Verkehrssprache ist. Mit dazu, außerdem und deshalb verbindet man Fragen und Antworten.“")], { after: 80 }));
 doc.push(board("Seitentafel links · vor der Stunde anschreiben, bleibt stehen", [
   p([t("Ziel: ", { bold: true, size: 20, color: NAVY }), t(D.ZIEL, { size: 20, italics: true })], { after: 40 }),
-  ...["Leseband", "Vom Sachtext zum Interview: das Muster", "Allein: Interview weiterschreiben", "Zu zweit: vergleichen, verbessern, in Rollen lesen", "Zielcheck"].map((a, i) => p(t(`${i + 1}  ${a}`, { size: 20 }), { after: 10 })),
+  ...["Leseband", "Vom Sachtext zum Interview: das Muster", "Allein: Interview weiterschreiben (* Theorie 3)", "Zu zweit: abgeschriebene Sätze umformulieren, in Rollen lesen", "Zielcheck"].map((a, i) => p(t(`${i + 1}  ${a}`, { size: 20 }), { after: 10 })),
 ]));
 doc.push(p(t(""), { after: 40 }));
 doc.push(h3("Ablauf"));
 doc.push(grid([800, 900, 1200, 3300, 4006], ["Zeit", "AVIVA", "Folie", "Phase", "Alle Schüler …"], [
   ["2′", "A", "1–2", "Ziel und Ablauf", "hören zu"],
   ["10′", "V", "3", "Leseband", "lesen mit der angesagten Methode"],
-  ["5′", "I", "4", "Vom Sachtext zum Interview: Muster", "lesen das Muster mit, zwei lesen in Rollen vor"],
-  ["18′", "V", "5", "Allein: Interview weiterschreiben", "schreiben im Heft mit Stichpunkten und Sprachkasten"],
-  ["7′", "V", "6", "Zu zweit: vergleichen, verbessern, spielen", "lesen vor, prüfen, verbessern mit Grün, lesen in Rollen"],
+  ["4′", "I", "4", "Vom Sachtext zum Interview: Muster", "lesen das Muster mit, zwei lesen in Rollen vor"],
+  ["20′", "V", "5", "Allein: Interview weiterschreiben", "schreiben im Heft mit Pflicht-Bausteinen, holen Inhalte aus dem Text"],
+  ["6′", "V", "6", "Zu zweit: umformulieren, verbessern, spielen", "suchen abgeschriebene Sätze, verbessern mit Grün, lesen in Rollen"],
   ["3′", "A", "7", "Zielcheck", "prüfen ein vorgelesenes Interview mit drei Fragen"],
 ], { bold: [true, true, false, true, false], colors: [C.hv, C.hv, MUTED, NAVY, null], h: 320 }));
-doc.push(p([S("Zeit: ", { bold: true, color: C.hv }), S("45 Min. Wenn es eng wird: in der Partnerphase nur vergleichen und verbessern, das Rollenlesen im Zielcheck.")], { before: 80, after: 60 }));
+doc.push(p([S("Zeit: ", { bold: true, color: C.hv }), S("45 Min. Theorie 3 und Abschluss sind * – wer nicht fertig wird, schreibt sie in der nächsten Stunde. Wenn es eng wird: Rollenlesen erst im Zielcheck.")], { before: 80, after: 60 }));
 doc.push(h3("So sieht das Heft am Ende aus"));
 doc.push(table([2300, 7906], [
   ["Überschrift", "Weltsprachen – ein Interview (LB S. 186) · Datum"],
-  ["Interview", "Anfang aus dem Muster mit eigenem Expertennamen · Fragen und Antworten zu den drei Theorien · Abschluss"],
+  ["Interview", "Anfang aus dem Muster mit eigenem Expertennamen · „Was ist eine Theorie?“ · Theorien 1 und 2 (* 3) mit Pflicht-Bausteinen · * Abschluss"],
   ["Verbesserung", "mit Grün nach der Partnerphase"],
 ].map(([a, b]) => row([tc(a, 2300, { bold: true }), tc(b, 7906)]))));
-doc.push(p([S("Material: ", { bold: true }), S("Präsentation „Stunde_Interview_Weltsprachen.pptx“ · AB „AB_Interview_Weltsprachen“ (1 Seite: Muster, Stichpunkte, Sprachkasten) · Lehrbuch S. 186 · Leseband-Texte · Handreichung Polnisch für S-PL („Handreichung_Polnisch_Interview_Weltsprachen“).")], { before: 80, after: 60 }));
+doc.push(p([S("Material: ", { bold: true }), S("Präsentation „Stunde_Interview_Weltsprachen.pptx“ · AB „AB_Interview_Weltsprachen“ (1 Seite: Muster, Hinweis „Nicht abschreiben“ mit Beispielpaar, Fremdwörter erklärt, Gerüst mit Pflicht-Bausteinen) · Lehrbuch S. 186 · Leseband-Texte · Handreichung Polnisch für S-PL („Handreichung_Polnisch_Interview_Weltsprachen“).")], { before: 80, after: 60 }));
 
 doc.push(avivaPhase("A", "Ankommen: Ziel und Ablauf", 2));
 doc.push(...steps([["zuhoeren", { say: "Stifte liegen. Ihr hört nur zu. Den Text ‚Weltsprachen‘ kennt ihr. Heute macht ihr daraus ein Interview: Ein Reporter fragt, ein Experte antwortet. Erst schreibt jeder allein, dann arbeitet ihr zu zweit.", do: ["Folie 1–2."] }]]));
 doc.push(avivaPhase("V", "Vorwissen aktivieren: Leseband", 10));
 doc.push(...steps([["partner", { say: "Nehmt euren Leseband-Text. Heute lest ihr mit der Methode … (ansagen). Nach jedem Abschnitt fasst ihr in einem Satz zusammen, worum es ging.", do: ["Folie 3. Methode nach Methodenkarte, an der Tafel benennen."] }]]));
-doc.push(avivaPhase("I", "Informieren: vom Sachtext zum Interview", 5));
+doc.push(avivaPhase("I", "Informieren: vom Sachtext zum Interview", 4));
 doc.push(...steps([
   ["gemeinsam", { say: "Ich teile das Arbeitsblatt aus. Lest das Muster mit. Wer liest den Reporter, wer den Experten?", do: ["AB austeilen, zwei Schüler lesen das Muster in Rollen vor."] }],
-  ["zuhoeren", { say: "Stifte liegen. Ihr hört nur zu. Vier Dinge sind beim Interview wichtig: Erstens steht vor jedem Beitrag der Name mit Doppelpunkt, ohne Anführungszeichen. Zweitens bekommt jede Theorie eine Frage und eine Antwort. Drittens verbinden gedankliche Brücken wie dazu, außerdem und deshalb die Fragen und Antworten. Viertens steht nur drin, was im Text steht – erfinden dürft ihr nur den Namen. Experten haben meist einen Titel.", sol: "Im Muster: „Dazu“ (gedankliche Brücke, blau) · „wissen, dass“ (Komma vor dass, rot)", do: ["Folie 4."] }],
+  ["zuhoeren", { say: "Stifte liegen. Ihr hört nur zu. Vier Dinge sind wichtig: Erstens steht vor jedem Beitrag der Name mit Doppelpunkt, ohne Anführungszeichen – den Namen erfindet ihr, Experten haben meist einen Titel. Zweitens benutzt ihr alle Pflicht-Bausteine in der Reihenfolge und hakt sie ab. Drittens erklärt der Experte die Fremdwörter: Theorie, Amtssprache, Verkehrssprache. Viertens – das Wichtigste: Nicht abschreiben! Der Experte erklärt in eigenen Worten. Seht euch das Beispiel im roten Kasten an.", sol: "Im Muster: „Dazu“ (gedankliche Brücke, blau) · „schätzt, dass“ (Komma vor dass, rot) · Beispielpaar: abgeschrieben ✗ / eigene Worte ✓", do: ["Folie 4."] }],
 ]));
-doc.push(avivaPhase("V", "Verarbeiten: allein weiterschreiben", 18));
-doc.push(...steps([["luecken", { say: "Jetzt arbeitet ihr allein. Die Aufgabe steht vorne. Gebt eurem Experten einen Namen, schreibt den Anfang aus dem Muster ab und dann zu jeder Theorie eine Frage und eine Antwort. Nutzt die Stichpunkte und den Sprachkasten. Zum Schluss ein kurzer Abschluss. Fertig? Stift hinlegen und noch einmal durchlesen.", sol: "z. B. Reporter: Was besagt die erste Theorie? – Experte: Die erste Theorie besagt, dass eine Weltsprache sehr viele Sprecherinnen und Sprecher hat. Dazu zählt man die Menschen mit dieser Muttersprache und auch die, die sie als Fremdsprache gelernt haben. · Reporter: Und außerdem? – Experte: Außerdem gibt es eine zweite Theorie: … geografische Verbreitung … Amtssprache · Reporter: Heißt das, dass viele Sprecher genügen? – Experte: Nein. Nach der dritten Theorie … Verkehrssprache … Deshalb gilt eine Sprache mit vielen Sprechern, die selten international verwendet wird, nicht als Weltsprache.", do: ["Folie 5. Herumgehen. Häufige Fehler: erfundene Fakten · Anführungszeichen · fehlendes Komma vor dass · Antworten ohne Bezug zur Frage."] }]]));
-doc.push(avivaPhase("V", "Verarbeiten: zu zweit vergleichen und spielen", 7));
-doc.push(...steps([["partner", { say: "Jetzt arbeitet ihr zu zweit. Lest euch eure Interviews vor. Prüft: Kommen alle drei Theorien vor? Steht nur drin, was im Text steht? Verbessert mit Grün. Dann lest ihr ein Interview mit verteilten Rollen.", do: ["Folie 6. Zwei Paare für den Zielcheck auswählen."] }]]));
+doc.push(avivaPhase("V", "Verarbeiten: allein weiterschreiben", 20));
+doc.push(...steps([["luecken", { say: "Jetzt arbeitet ihr allein. Die Aufgabe steht vorne. Gebt eurem Experten einen Namen, schreibt den Anfang aus dem Muster ab. Dann schreibt ihr weiter: erst ‚Was ist eigentlich eine Theorie?‘, dann die Theorien. Benutzt alle Pflicht-Bausteine in der Reihenfolge und hakt sie ab. Die Inhalte findet ihr im Text, Zeile 12 bis 43 – erklärt sie in eigenen Worten. Theorie 3 und der Abschluss sind Stern. Fertig? Stift hinlegen und noch einmal durchlesen.", sol: "z. B. Reporter: Was ist eigentlich eine Theorie? – Experte: Eine Theorie ist eine begründete Erklärung von Wissenschaftlern. Man kann auch sagen: ein Denkansatz. · Reporter: Was besagt die erste Theorie? – Experte: Die erste Theorie besagt, dass eine Weltsprache sehr viele Sprecherinnen und Sprecher hat. Dazu zählt man die Menschen mit dieser Muttersprache und auch die, die sie als Fremdsprache gelernt haben. · Reporter: Und außerdem? Was sagt die zweite Theorie? – Experte: Nach der zweiten Theorie ist die Verbreitung entscheidend. Das heißt, man schaut, in wie vielen Ländern und auf wie vielen Kontinenten die Sprache gesprochen wird. Weiterhin zählt, in wie vielen Ländern sie Amtssprache ist. Mit Amtssprache meint man … · * Reporter: Heißt das, dass viele Sprecher genügen? – Experte: Nein. Die dritte Theorie untersucht, wie wichtig eine Sprache international ist. Mit Verkehrssprache meint man … Deshalb gilt eine Sprache mit vielen Sprechern, die selten international verwendet wird, nicht als Weltsprache.", do: ["Folie 5. Herumgehen. Häufige Fehler: Sätze aus dem Text abgeschrieben (auf das Beispielpaar zeigen) · Pflicht-Baustein vergessen · erfundene Fakten · fehlendes Komma vor dass."] }]]));
+doc.push(avivaPhase("V", "Verarbeiten: zu zweit umformulieren und spielen", 6));
+doc.push(...steps([["partner", { say: "Jetzt arbeitet ihr zu zweit. Lest euch eure Interviews vor. Sucht abgeschriebene Sätze und formuliert sie gemeinsam um. Prüft: Sind alle Pflicht-Bausteine abgehakt? Verbessert mit Grün. Dann lest ihr ein Interview mit verteilten Rollen.", do: ["Folie 6. Zwei Paare für den Zielcheck auswählen."] }]]));
 doc.push(avivaPhase("A", "Auswerten: Zielcheck", 3));
-doc.push(...steps([["kontrolle", { say: "Zielcheck. Ein Paar liest vor. Alle prüfen mit den drei Fragen: Alle drei Theorien? Nur aus dem Text? Gedankliche Brücke? Haken oder Kreuz – und begründet.", do: ["Folie 7. Notieren, wem etwas fehlt."] }]]));
+doc.push(...steps([["kontrolle", { say: "Zielcheck. Ein Paar liest vor. Alle prüfen mit den drei Fragen: Alle Pflicht-Bausteine? In eigenen Worten? Nur aus dem Text? Haken oder Kreuz – und begründet.", do: ["Folie 7. Notieren, wem etwas fehlt."] }]]));
 
 doc.pop();
 const bul = (head, txt) => p([S("• ", { bold: true, color: C.hv }), ...(head ? [S(head + " ", { bold: true })] : []), S(txt)], { after: 40, indent: { left: 240, hanging: 240 } });
@@ -202,8 +202,8 @@ doc.push(new Paragraph({ pageBreakBefore: true, children: [t("FÜR DIE LEHRKRAFT
 doc.push(refHead("1  AVIVA – Struktur und Transparenz", C.hv));
 doc.push(bul("Ankommen:", "Ziel als „Ich kann …“ und Ablauf an der Seitentafel."));
 doc.push(bul("Vorwissen aktivieren:", "Leseband; der bekannte Text wird nicht neu gelesen, sondern für das Interview genutzt."));
-doc.push(bul("Informieren:", "Knapp: Muster am selben Text, vier Merkmale des Interviews – wenig Lehrervortrag, schnell ins Schreiben."));
-doc.push(bul("Verarbeiten:", "Erst allein, dann zu zweit (Absprache); Stichpunkte als Ideenhilfe, Satzanfänge statt fertiger Sätze."));
+doc.push(bul("Informieren:", "Knapp: Muster am selben Text, vier Merkmale – Schwerpunkt „eigene Worte“ mit Beispielpaar (wie bei Beleg/Verbesserung)."));
+doc.push(bul("Verarbeiten:", "Erst allein, dann zu zweit (Absprache). Die Schüler arbeiten die Theorien selbst heraus; verbindliche Pflicht-Bausteine statt offenem Sprachkasten (Rückmeldung 5.12.)."));
 doc.push(bul("Auswerten:", "Zielcheck mit drei Fragen genau zum Ziel."));
 doc.push(refHead("2  Direkte Instruktion (DI)", NAVY));
 doc.push(bul("Ziel und Relevanz:", "Informationen entnehmen und umformen – Kern der KA 3."));
@@ -211,10 +211,11 @@ doc.push(bul("Ich – Wir – Ihr:", "Muster (Ich), gemeinsam in Rollen lesen (W
 doc.push(bul("Rückmeldung:", "Partnervergleich mit Prüffragen, Rollenlesen, Zielcheck."));
 doc.push(bul("Klarheit:", "Feste Ansagen, gleiches Übungsformat, keine Zeitangaben auf dem AB."));
 doc.push(refHead("3  Differenzierung", "2A8C8C"));
-doc.push(bul("", "Stichpunkte zu jeder Theorie, Satzanfänge für Reporter und Experte, Worterklärungen (Amtssprache, Verkehrssprache); Rechtschreibhinweise aus den letzten Stunden (Komma vor dass, Substantive groß)."));
+doc.push(bul("", "Pflicht-Bausteine geben die Struktur und den Inhalt vor, ohne ihn zu verraten; Fremdwörter schülerfreundlich erklärt; Theorie 3 und Abschluss als *; Rechtschreibhinweise aus den letzten Stunden (Komma vor dass, Substantive groß)."));
 doc.push(bul("", "S-PL: Handreichung mit Ziel, Ablauf, Aufgabe und Erklärungen auf Polnisch, Wortliste zum Text; keine Lösungen."));
 doc.push(refHead("4  Beobachtungsschwerpunkte", MUTED));
-doc.push(bul("", "Formulieren die Schüler die Informationen um, oder schreiben sie den Text nur ab?"));
+doc.push(bul("", "Formulieren die Schüler in eigenen Worten, oder schreiben sie Sätze aus dem Text ab? Hilft das Beispielpaar?"));
+doc.push(bul("", "Werden alle Pflicht-Bausteine benutzt? Gelingt die Erklärung der Fremdwörter?"));
 doc.push(bul("", "Werden die gedanklichen Brücken als Überleitungen genutzt?"));
 doc.push(bul("", "Sitzt das Komma vor dass inzwischen besser? Wie ist die Arbeitshaltung?"));
 
