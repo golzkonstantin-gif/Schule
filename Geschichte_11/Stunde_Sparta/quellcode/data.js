@@ -49,6 +49,7 @@ module.exports = {
   titel: "Sparta – ein Staat von Kriegern?",
   ziel: "Ich kann Gesellschaft, Wirtschaft und Verfassung Spartas beschreiben und erklären, warum Sparta ein Kriegerstaat wurde.",
   text, zeilen, zeileVon, Z,
+  glossar: [["Spartiaten", "Vollbürger"], ["Periöken", "freie Umwohnende ohne politische Rechte"], ["Heloten", "staatseigene Unfreie"], ["Ephoren", "„Aufseher“"], ["Gerusia", "Ältestenrat"]],
   nachweis: "Eigener Text nach Informationsblättern zu Sparta (Mayr, Geschichte aktuell, Auer) und dem Wissensstand der Forschung.",
   // [Frage, Fundstelle, Erwartung, Kurzlösung (Folie), Impuls (Hilfe 2), Satzanfang (Hilfe 3)]
   fragen: [

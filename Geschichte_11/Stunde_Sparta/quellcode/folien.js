@@ -1,4 +1,4 @@
-// Folien „Sparta – ein Staat von Kriegern?“ (Einzelstunde: Input 5 – Einzelarbeit 25 – Auswertung 15). AVIVA, alle Texte für die Klasse ≥ 27 pt, Foliennummern automatisch.
+// Folien „Sparta – ein Staat von Kriegern?“ (Einzelstunde: Input 5 – Einzelarbeit 27 – Auswertung 13). AVIVA, alle Texte für die Klasse ≥ 27 pt, Foliennummern automatisch.
 const pptxgen = require("pptxgenjs");
 const D = require("./data.js");
 const OUT = process.argv[2];
@@ -27,12 +27,12 @@ const slide = (bg = C.white) => { const s = pres.addSlide(); s.background = { co
   txt(s, "GESCHICHTE · KLASSE 11", { x: 0.7, y: 1.0, w: 8.6, h: 0.5, bold: true, color: C.gold, charSpacing: 2 });
   txt(s, D.titel, { x: 0.7, y: 1.55, w: 8.6, h: 1.5, fontSize: 40, bold: true, fontFace: H, color: C.white });
   txt(s, "Gesellschaft · Wirtschaft · Verfassung", { x: 0.7, y: 3.3, w: 8.6, h: 0.6, color: "E8DFD0" });
-  s.addNotes("Material: Text_Sparta (A4, 1 pro Schüler), Fragen_Sparta (A4 doppelseitig: vorne Fragentabelle, hinten stummes Schaubild quer), Hilfen_Lehrkraft_Sparta (nur für dich), Antworten_Sparta.\nZeit: Input 5 Min. (Folien 2–5) – Einzelarbeit 25 Min. (Folie 6) – Auswertung 15 Min. (Folien 7–12)."); }
+  s.addNotes("Material: Text_und_Fragen_Sparta (A4 doppelseitig: vorne Text, hinten Fragentabelle), Hilfen_Lehrkraft_Sparta (nur für dich), Antworten_Sparta.\nZeit: Input 5 Min. (Folien 2–5) – Einzelarbeit 25 Min. (Folie 6) – Auswertung 15 Min. (Folien 7–12)."); }
 
 // 2 Ziel und Ablauf
 { const s = slide(); title(s, "Ziel und Ablauf", 0); tag(s, "Ankommen");
   txt(s, "Ich kann Gesellschaft, Wirtschaft und Verfassung Spartas beschreiben – und erklären, warum Sparta ein Kriegerstaat wurde.", { x: 0.45, y: 1.3, w: 9.1, h: 1.35, bold: true, color: C.terra, valign: "middle" });
-  steps(s, ["Sparta auf einen Blick", "Text lesen, Fragen beantworten", "Lösungen und Schaubild", "Warum ein Kriegerstaat?"], 2.85, 0.6);
+  steps(s, ["Sparta auf einen Blick", "Text lesen, Fragen beantworten", "Lösungen vergleichen", "Warum ein Kriegerstaat?"], 2.85, 0.6);
   num(s); s.addNotes("0–1 Min. Ziel vorlesen. Mindestziel: Fragen 1–6 beantwortet. Die Abschlussfrage „Warum ein Kriegerstaat?“ wird nie gestrichen."); }
 
 // 3 Vorwissen
@@ -59,10 +59,10 @@ const slide = (bg = C.white) => { const s = pres.addSlide(); s.background = { co
   num(s); s.addNotes("4–5 Min. Begriffe vorlesen; sie stehen auch unten auf dem Textblatt. Warnung vor dem Fehler: „Spartaner“ meint alle Bewohner – „Spartiaten“ nur die Vollbürger."); }
 
 // 6 Auftrag Einzelarbeit
-{ const s = slide(); title(s, "Text und Fragen", 3); tag(s, "allein · 25 Min.");
-  steps(s, ["Lies den Text (Textblatt).", "Beantworte Fragen 1–8 in Stichworten.", "Notiere die Zeilen.", "Fertig? Fülle das Schaubild (Rückseite) aus."], 1.4, 0.8);
-  panel(s, "Text und Fragen liegen nebeneinander.", 0.45, 4.6, 9.1, 0.7, { line: C.soft });
-  num(s); s.addNotes("5–30 Min. Umhergehen mit dem Hilfeblatt (Fundstelle → Impuls → Satzanfang). Zuerst zu den Schwächeren. Stichproben im Heft/Blatt: Stehen Zeilen dabei? Frage 3 ist der Schlüssel (Heloten in der Überzahl) – dort genau nachlesen lassen.\nNach 20 Min. ansagen: „Noch 5 Minuten.“"); }
+{ const s = slide(); title(s, "Text und Fragen", 3); tag(s, "allein · 27 Min.");
+  steps(s, ["Lies den Text (Vorderseite).", "Beantworte Fragen 1–8 (Rückseite).", "Notiere die Zeilen.", "Fertig? Prüfe deine Zeilenangaben."], 1.4, 0.8);
+  panel(s, "Vorne der Text, hinten die Fragen.", 0.45, 4.6, 9.1, 0.7, { line: C.soft });
+  num(s); s.addNotes("5–32 Min. Umhergehen mit dem Hilfeblatt (Fundstelle → Impuls → Satzanfang). Zuerst zu den Schwächeren. Stichproben im Heft/Blatt: Stehen Zeilen dabei? Frage 3 ist der Schlüssel (Heloten in der Überzahl) – dort genau nachlesen lassen.\nNach 22 Min. ansagen: „Noch 5 Minuten.“"); }
 
 // 7–8 Lösungen
 const F = D.fragen;
@@ -73,27 +73,19 @@ const F = D.fragen;
     s.addText(String(a + i + 1), { isTextBox: true, shape: pres.shapes.OVAL, x: 0.45, y: y + 0.18, w: 0.5, h: 0.5, fill: { color: C.terra }, color: C.white, fontFace: H, fontSize: MIN, bold: true, align: "center", valign: "middle", margin: 0 });
     txt(s, kurz, { x: 1.1, y, w: 8.45, h: 0.9, valign: "middle", bold: true, color: C.terra });
   });
-  num(s); s.addNotes("30–35 Min. Vor jeder Lösung kurz Stichprobe: ein Schüler liest seine Antwort vor. Dann vergleichen und ergänzen.\n" + F.slice(a, b).map(([q, z, e], i) => (a + i + 1) + ". " + q + " (" + z + ") – " + e).join("\n")); });
-
-// 9–10 Schaubild
-{ const s = slide(); title(s, "Das Schaubild", 4); tag(s, "gemeinsam");
-  s.addImage({ path: __dirname + "/schaubild_stumm.png", x: 0.45, y: 1.25, w: 8.2, h: 4.3 });
-  num(s); s.addNotes("35–40 Min. Schaubild an die Tafel zeichnen (Tafelskizze in der Handreichung) und gemeinsam ausfüllen: Schüler sagen vom Platz, du trägst ein, alle füllen die Rückseite ihres Fragenblatts. Bei Unklarheiten hier klären."); }
-{ const s = slide(); title(s, "Das Schaubild", 4); loesung(s);
-  s.addImage({ path: __dirname + "/../Schaubild_Sparta_Loesung.png", x: 0.45, y: 1.25, w: 8.2, h: 4.3 });
-  num(s); s.addNotes("Vergleichen. Die Zeile „Darum ein Kriegerstaat“ bleibt für die Abschlussaufgabe zunächst offen – erst nach Folie 11 eintragen."); }
+  num(s); s.addNotes("32–40 Min. Vor jeder Lösung kurz Stichprobe: ein Schüler liest seine Antwort vor. Dann vergleichen und ergänzen.\n" + F.slice(a, b).map(([q, z, e], i) => (a + i + 1) + ". " + q + " (" + z + ") – " + e).join("\n")); });
 
 // 11 Abschlussaufgabe
 { const s = slide(); title(s, "Warum ein Kriegerstaat?", 4); tag(s, "allein · 2 Min.");
   panel(s, D.abschluss, 0.45, 1.35, 9.1, 1.25, { line: C.terra, italic: true });
   txt(s, "Antworte ihm in 2–3 Sätzen.", { x: 0.45, y: 2.85, w: 9.1, h: 0.6 });
   panel(s, "„Ich erkläre es dir: …, weil …“", 0.45, 3.7, 9.1, 0.95, { fill: C.dark, line: C.dark, color: C.gold, bold: true, align: "center" });
-  num(s); s.addNotes("40–43 Min. Nie streichen. Schriftlich 2 Min., dann 2–3 gezielt aufrufen (ein sicherer, ein unsicherer Schüler).\nMögliche Argumente:\n– " + D.argumente.join("\n– ")); }
+  num(s); s.addNotes("40–44 Min. Nie streichen. Schriftlich 2 Min., dann 2–3 gezielt aufrufen (ein sicherer, ein unsicherer Schüler).\nMögliche Argumente:\n– " + D.argumente.join("\n– ")); }
 
 // 12 Lösung + Ausblick
 { const s = slide(); title(s, "So kann es lauten", 4); loesung(s);
   txt(s, "Sparta beherrschte viel mehr Heloten, als es Bürger hatte. Weil sie sich immer wieder erhoben, mussten alle Spartiaten ständig kampfbereit sein.", { x: 0.45, y: 1.35, w: 9.1, h: 2.2 });
   panel(s, "Aber: Fast alles wissen wir von Athenern. Nächstes Mal: Athen und Sparta im Vergleich.", 0.45, 3.85, 9.1, 1.3, { fill: C.dark, line: C.dark, color: C.gold, bold: true });
-  num(s); s.addNotes("43–45 Min. Zurück zum Ziel: Haben wir erklärt, warum Sparta ein Kriegerstaat wurde? Ausblick auf die Doppelstunde: Quellen über Sparta stammen fast nur von Nicht-Spartanern (Text Z. " + D.zeileVon("Peloponnes. Was wir") + "–40) – darum prüfen wir dort, wem wir trauen können.\nVollständiges Beispiel: " + D.beispiel); }
+  num(s); s.addNotes("44–45 Min. Zurück zum Ziel: Haben wir erklärt, warum Sparta ein Kriegerstaat wurde? Ausblick auf die Doppelstunde: Quellen über Sparta stammen fast nur von Nicht-Spartanern (Text Z. " + D.zeileVon("Peloponnes. Was wir") + "–40) – darum prüfen wir dort, wem wir trauen können.\nVollständiges Beispiel: " + D.beispiel); }
 
 pres.writeFile({ fileName: OUT }).then(() => console.log("done"));
