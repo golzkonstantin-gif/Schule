@@ -1,5 +1,5 @@
-// AB „Weltsprachen – ein Interview“ (LB S. 186), Stand 5.12.: Muster in eigenen Worten, Hinweis „Nicht abschreiben“ mit Beispielpaar,
-// Wortkasten (Theorie, Amtssprache, Verkehrssprache), verbindliches Gerüst mit Pflicht-Bausteinen zum Abhaken. Ohne Farbflächen, ohne Zeitangaben.
+// AB „Weltsprachen – ein Interview“ (LB S. 186), Stand 5.12.: Muster in eigenen Worten, Hinweis „Nicht abschreiben“ mit Beispielpaar, S. 2 Interview mit inhaltssteuernden Reporterfragen, freien Zeilen, Wendungen als Angebot und Checkliste;
+// Wortkasten (Theorie, Amtssprache, Verkehrssprache). Ohne Farbflächen, ohne Zeitangaben.
 // PL=1: Handreichung Polnisch.
 const fs = require("fs");
 const { Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, BorderStyle, TabStopType, LeaderType } = require("docx");
@@ -20,9 +20,9 @@ const EXP = "Prof. Dr. ____________";
 let children;
 if (!PLM) {
   const muster = D.MUSTER.map(([sp, x]) => p([t((sp === "E" ? EXP : "Reporter") + ": ", { bold: true, size: 26, color: sp === "E" ? GREEN : NAVY }), ...rich(x, 26)], { after: 40 }));
-  // Schreibteil „Mein Interview“ – vollständig auf S. 2 (Wunsch 5.12.: Interview nicht auf zwei Seiten verteilen) – jeder Pflicht-Baustein beginnt eine Zeile (Linie per Tabulator mit Unterstrich bis zum Rand)
+  // Schreibteil „Mein Interview“ – vollständig auf S. 2. Stand 5.12.: Reporterfragen steuern den Inhalt, freie Zeilen, Wendungen als Angebot, Checkliste.
   const TAB = [{ type: TabStopType.RIGHT, position: W, leader: LeaderType.UNDERSCORE }];
-  const LH = 600;
+  const LH = 660;
   const ln = (runs, o = {}) => p([...runs, t("\t", { size: 21, color: "9AA3B5" })], { tabs: TAB, line: LH, after: 0, indent: o.indent });
   const lnQ = (pre, post) => p([t("Reporter: ", { bold: true, size: 21, color: NAVY }), t(pre, { size: 21 }), t("\t", { size: 21 }), t(post, { size: 21 })], { tabs: [{ type: TabStopType.RIGHT, position: W - 200, leader: LeaderType.UNDERSCORE }], line: LH, after: 0 });
   const schreib = [
@@ -30,18 +30,27 @@ if (!PLM) {
     p([t("Mein Experte: Prof. Dr. ", { bold: true, size: 22, color: GREEN }), t("\t", { size: 22 })], { tabs: [{ type: TabStopType.LEFT, position: 7600, leader: LeaderType.UNDERSCORE }], line: LH, after: 20 }),
     p(t("… Dazu gibt es mehrere Theorien. Es sind drei.  (Ende des Musters – hier geht es weiter)", { size: 19, it: true, color: MUTED }), { after: 40 }),
   ];
-  D.GERUEST.forEach(([a, q, xs, st]) => {
-    schreib.push(p(t((st ? "* " : "") + a, { bold: true, size: 22, color: NAVY, font: "Cambria" }), { before: 90, after: 10, keepNext: true }));
+  // je Abschnitt: Reporterfrage (steuert den Inhalt) über die ganze Breite, darunter links freie Schreibzeilen, rechts „Das kannst du verwenden“ (2–3 Wendungen)
+  const RW = 3000, LW = W - RW;
+  const lnL = () => p(t("\t", { size: 21 }), { tabs: [{ type: TabStopType.RIGHT, position: LW - 220, leader: LeaderType.UNDERSCORE }], line: LH, after: 0 });
+  const NOB = bs(b(BorderStyle.NONE, 0, "FFFFFF"));
+  D.INTERVIEW.forEach(([a, q, xs, st, n]) => {
+    schreib.push(p(t((st ? "* " : "") + a, { bold: true, size: 22, color: NAVY, font: "Cambria" }), { before: 80, after: 10, keepNext: true }));
     if (q.includes("…")) { const [pre, post] = q.split("…"); schreib.push(lnQ(pre, post)); }
-    else schreib.push(p([t("Reporter: ", { bold: true, size: 21, color: NAVY }), t(q, { size: 21 })], { line: LH, after: 0 }));
-    xs.forEach((x, xi) => {
-      const lab = xi === 0 ? [t("Experte:  ", { bold: true, size: 21, color: GREEN })] : [];
-      if (x.startsWith("Reporter:")) { schreib.push(ln([t("☐  ", { size: 21 }), t("Reporter: ", { bold: true, size: 21, color: NAVY }), t(x.replace("Reporter: ", "").replace(" …", " "), { size: 21 })])); return; }
-      const start = x === "… (kurze Antwort)" ? "" : x.replace(/ …$/, " ").replace(/…/g, "________________");
-      schreib.push(ln([...lab, t("☐  ", { size: 21 }), t(start, { size: 21, bold: true })], { indent: { left: 0 } }));
-    });
-    schreib.push(ln([t("", { size: 21 })]));
+    else schreib.push(p([t("Reporter: ", { bold: true, size: 21, color: NAVY }), t(q, { size: 21 })], { after: 20, keepNext: true }));
+    schreib.push(new Table({ columnWidths: [LW, RW], width: { size: W, type: WidthType.DXA }, rows: [new TableRow({ cantSplit: true, children: [
+      new TableCell({ width: { size: LW, type: WidthType.DXA }, borders: NOB, margins: { top: 0, bottom: 0, left: 0, right: 100 }, children: [
+        p([t("Experte: ", { bold: true, size: 21, color: GREEN }), t("\t", { size: 21 })], { tabs: [{ type: TabStopType.RIGHT, position: LW - 220, leader: LeaderType.UNDERSCORE }], line: LH, after: 0 }),
+        ...Array.from({ length: n - 1 }, lnL),
+      ] }),
+      new TableCell({ width: { size: RW, type: WidthType.DXA }, borders: { top: NOB.top, bottom: NOB.bottom, right: NOB.right, left: b(BorderStyle.SINGLE, 6, "B9C6E8") }, margins: { top: 60, bottom: 40, left: 140, right: 40 }, children: [
+        p(t("Das kannst du verwenden:", { size: 17, it: true, color: MUTED }), { after: 30 }),
+        ...xs.map((x) => p(t(x, { size: 19, color: MUTED }), { after: 30 })),
+      ] }),
+    ] })] }));
   });
+  schreib.push(p(t("Checkliste – prüfe dein Interview", { bold: true, size: 22, color: RED, font: "Cambria" }), { before: 120, after: 30, keepNext: true }));
+  D.CHECKLISTE.forEach(([x]) => schreib.push(p([t("☐  ", { size: 21 }), t(x, { size: 20 })], { after: 15 })));
   children = [
     p([t("Weltsprachen – ein Interview", { bold: true, size: 37, color: NAVY, font: "Cambria" }), t("   LB S. 186", { size: 24, it: true, color: MUTED })], { after: 50 }),
     ...D.AUFTRAG.map((x, i) => p([t(`${i + 1}. `, { bold: true, size: 26, color: NAVY }), t(x, { bold: true, size: 26, color: NAVY })], { after: 20 })),
@@ -63,12 +72,12 @@ if (!PLM) {
   children = [
     p([t("Handreichung · Weltsprachen – ein Interview", { bold: true, size: 28, color: NAVY, font: "Cambria" }), t("   LB S. 186", { size: 18, it: true, color: MUTED })], { after: 60 }),
     p([t("Cel: ", { bold: true, size: 19, color: PLC }), t(D.ZIEL_PL, { size: 19, it: true, color: PLC })], { after: 30 }),
-    plp("Przebieg: Leseband · wzór wywiadu · piszesz sama dalej w zeszycie według schematu (Pflicht-Bausteine) · w parach: porównujecie, szukacie przepisanych zdań, czytacie w rolach · Zielcheck."),
+    plp("Przebieg: Leseband · wzór wywiadu · piszesz sama wywiad na stronie 2 (odpowiadasz na pytania reportera) · w parach: porównujecie, szukacie przepisanych zdań, czytacie w rolach · Zielcheck."),
     p(t("Was ist zu tun? / Co masz zrobić?", { bold: true, size: 21, color: NAVY, font: "Cambria" }), { before: 80, after: 30 }),
     ...D.AUFTRAG.flatMap((x, i) => [p([t(`${i + 1}. `, { bold: true, size: 20, color: NAVY }), t(x, { size: 20 })], { after: 0 }), plp(D.AUFTRAG_PL[i], { indent: { left: 300 } })]),
     p(t("Nicht abschreiben!", { bold: true, size: 21, color: RED }), { before: 60, after: 10 }),
     plp(D.EIGENE.pl),
-    plp("Pflicht-Bausteine = obowiązkowe początki zdań. Każdy musi pojawić się w twoim wywiadzie, potem go odhaczasz (✓). Treść (o czym mówi teoria) znajdujesz sama w tekście."),
+    plp("Pytania reportera pokazują, co musi być w odpowiedzi. Po prawej są zwroty (Das kannst du verwenden) – możesz ich użyć, ale nie musisz. Na końcu sprawdź listę kontrolną: co najmniej 2 słowa łączące, wyjaśnione wyrazy obce, własne słowa, przecinek przed „dass“."),
     plp("Gedankliche Brücken = słowa łączące: dazu (do tego), auch (też), außerdem (poza tym), deshalb (dlatego). Przed „dass“ zawsze przecinek."),
     p(t("Fremdwörter / Wyrazy obce", { bold: true, size: 21, color: NAVY, font: "Cambria" }), { before: 60, after: 20 }),
     ...D.WORT.map(([w, , pl]) => p([t(w, { bold: true, size: 19 }), t("  –  " + pl, { size: 18, it: true, color: PLC })], { after: 15 })),

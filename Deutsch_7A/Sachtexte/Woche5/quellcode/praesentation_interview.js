@@ -90,8 +90,8 @@ FOOT = "Deutsch 7A · Sachtexte · Weltsprachen – ein Interview";
 }
 // 4 Vom Sachtext zum Interview
 {
-  const s = base("Informieren · Muster", "Vom Sachtext zum Interview", "Kurz (ca. 4 Min.): Muster auf dem AB, zwei Schüler lesen es in Rollen vor. Dann die vier Punkte – Schwerpunkt Punkt 4: eigene Worte (Beispielpaar). LB-Aufgabe 2 (gedankliche Brücken) steckt in den Pflicht-Bausteinen.");
-  [["Sprecher + Doppelpunkt", "Reporter: …   Prof. Dr. …: …   – keine Anführungszeichen. Den Namen erfindest du (mit Titel).", NAVY], ["Pflicht-Bausteine in fester Reihenfolge", "Jeder Baustein kommt vor – abhaken. Darin stecken die gedanklichen Brücken (dazu, auch, außerdem, deshalb).", GREEN], ["Fremdwörter erklären", "Theorie, Amtssprache, Verkehrssprache: „Eine Theorie ist …“, „Mit … meint man …“", BLUE], ["In eigenen Worten – nicht abschreiben!", "✗ „Laut Internetportal Wikipedia wird die Anzahl …“   ✓ „Wikipedia schätzt, dass es ungefähr 7079 Sprachen gibt.“", RED]].forEach(([a, b2, c], i) => {
+  const s = base("Informieren · Muster", "Vom Sachtext zum Interview", "Kurz (ca. 4 Min.): Muster auf dem AB, zwei Schüler lesen es in Rollen vor. Dann die vier Punkte – Schwerpunkt Punkt 4: eigene Worte (Beispielpaar). LB-Aufgabe 2 (gedankliche Brücken) ist Teil der Checkliste.");
+  [["Sprecher + Doppelpunkt", "Reporter: …   Prof. Dr. …: …   – keine Anführungszeichen. Den Namen erfindest du (mit Titel).", NAVY], ["Die Fragen des Reporters zeigen, was vorkommen muss", "Antworte genau darauf. Rechts auf dem AB stehen Wendungen, die du verwenden kannst.", GREEN], ["Fremdwörter erklären", "Theorie, Amtssprache, Verkehrssprache: „Eine Theorie ist …“, „Mit … meint man …“", BLUE], ["In eigenen Worten – nicht abschreiben!", "✗ „Laut Internetportal Wikipedia wird die Anzahl …“   ✓ „Wikipedia schätzt, dass es ungefähr 7079 Sprachen gibt.“", RED]].forEach(([a, b2, c], i) => {
     const y = 1.6 + i * 1.15;
     box(s, 0.6, y, 12.1, 1.0, WHITE, { line: c, lw: 2 });
     num(s, i + 1, 0.8, y + 0.25, c, 0.5);
@@ -109,27 +109,33 @@ FOOT = "Deutsch 7A · Sachtexte · Weltsprachen – ein Interview";
 }
 // 6 Allein schreiben
 uebung("Verarbeiten · Schreiben", "Schreibe das Interview weiter", [
-  "Gib deinem Experten bei „Mein Interview“ einen Namen (mit Titel).",
-  "Schreibe direkt auf dem AB weiter: erst „Was ist eigentlich eine Theorie?“, dann die Theorien 1 und 2.",
-  "Benutze alle Pflicht-Bausteine in der Reihenfolge und hake sie ab. Erkläre in eigenen Worten.",
-  "* Schreibe Theorie 3 und den Abschluss.",
-], "20 Minuten · allein · auf dem AB", "Herumgehen. Die Inhalte holen die Schüler selbst aus dem Text (Z. 12–43). Häufige Fehler: Sätze aus dem Text abgeschrieben · Baustein vergessen · erfundene Fakten · fehlendes Komma vor dass. Der Name darf witzig sein (Prof. Spongebob ist erlaubt).", (s, y) => {
+  "Gib deinem Experten auf Seite 2 einen Namen (mit Titel).",
+  "Beantworte die Fragen des Reporters: erst die Theorie-Frage, dann die Theorien 1 und 2.",
+  "Erkläre in eigenen Worten. Die Wendungen rechts kannst du verwenden.",
+  "* Theorie 3 und Abschluss. Prüfe am Ende mit der Checkliste.",
+], "20 Minuten · allein · auf dem AB", "Herumgehen. Die Inhalte holen die Schüler selbst aus dem Text (Z. 12–43). Häufige Fehler: Sätze aus dem Text abgeschrieben · Antwort trifft die Frage nicht (z. B. Fremdsprachler vergessen) · erfundene Fakten · fehlendes Komma vor dass. Der Name darf witzig sein (Prof. Spongebob ist erlaubt).", (s, y) => {
   txt(s, [{ text: "Gedankliche Brücken: ", options: { bold: true, color: BLUE } }, { text: "dazu (zu diesem Punkt) · auch (zusätzlich) · außerdem (noch etwas anderes) · deshalb (Folge / Grund)" }], { x: 0.6, y: y + 0.05, w: 12.1, h: 0.4, fontSize: 15 });
   txt(s, [{ text: "Achte auf: ", options: { bold: true, color: RED } }, { text: "Komma vor dass · Substantive groß · Name mit Doppelpunkt, keine Anführungszeichen · Fragezeichen · Präsens" }], { x: 0.6, y: y + 0.5, w: 12.1, h: 0.4, fontSize: 15 });
 });
-// 7 Pflicht-Bausteine (wie auf dem AB) – bleibt während des Schreibens stehen
+// 7 Darauf kommt es an: Reporterfragen (steuern den Inhalt) + Checkliste – bleibt während des Schreibens stehen
 {
-  const s = base("Verarbeiten · Schreiben", "Pflicht-Bausteine – in dieser Reihenfolge", "Wie auf dem AB bei „Mein Interview“. Nach dem Start auf diese Folie schalten und stehen lassen. Inhalte holen die Schüler selbst aus dem Text (Z. 12–43), in eigenen Worten.");
-  const rows = [[{ text: "Abschnitt", options: { bold: true, color: NAVY } }, { text: "Reporter fragt", options: { bold: true, color: NAVY } }, { text: "Experte – Pflicht-Bausteine ☐", options: { bold: true, color: GREEN } }]];
-  D.GERUEST.forEach(([a, q, xs, st]) => rows.push([{ text: (st ? "* " : "") + a, options: { bold: true, color: NAVY } }, q, xs.map((x) => "☐ " + x).join("\n")]));
-  s.addTable(rows, { x: 0.6, y: 1.45, w: 12.1, colW: [1.8, 3.6, 6.7], fontFace: BODY, fontSize: 16, color: "1A1A1A", border: { type: "solid", pt: 0.75, color: "B9C6E8" }, valign: "middle", margin: 0.05 });
-  txt(s, [{ text: "In eigenen Worten!  ", options: { bold: true, color: RED } }, { text: "Gedankliche Brücken: dazu · auch · außerdem · deshalb   ·   Komma vor dass", options: { color: MUTED } }], { x: 0.6, y: 6.45, w: 12.1, h: 0.4, fontSize: 15, align: "center" });
+  const s = base("Verarbeiten · Schreiben", "Darauf kommt es an", "Bleibt während des Schreibens stehen. Die Reporterfragen zeigen, was in jeder Antwort vorkommen muss; die Wendungen auf dem AB sind ein Angebot. Verbindlich ist die Checkliste.");
+  txt(s, "Die Fragen des Reporters – beantworte genau das:", { x: 0.6, y: 1.45, w: 7.4, h: 0.4, fontSize: 16, bold: true, color: NAVY });
+  D.INTERVIEW.forEach(([a, q, , st], i) => {
+    const y = 1.95 + i * 0.86;
+    txt(s, (st ? "* " : "") + a, { x: 0.6, y, w: 1.6, h: 0.75, fontSize: 16, bold: true, color: NAVY });
+    txt(s, q.replace("…", "______"), { x: 2.2, y, w: 5.9, h: 0.8, fontSize: 16 });
+  });
+  box(s, 8.3, 1.45, 4.4, 4.75, WHITE, { line: RED, lw: 2 });
+  txt(s, "Checkliste", { x: 8.5, y: 1.55, w: 4.0, h: 0.4, fontSize: 18, bold: true, color: RED, fontFace: HEAD });
+  txt(s, D.CHECKLISTE.map(([x]) => ({ text: "☐  " + x, options: { breakLine: true } })), { x: 8.5, y: 2.05, w: 4.05, h: 4.0, fontSize: 17, paraSpaceAfter: 10 });
+  txt(s, "Wendungen auf dem AB rechts: ein Angebot, kein Muss.", { x: 0.6, y: 6.4, w: 12.1, h: 0.4, fontSize: 15, italic: true, color: MUTED, align: "center" });
 }
 // 8 Zu zweit
 uebung("Verarbeiten · Partnerarbeit", "Zu zweit: vergleichen und spielen", [
   "Lest euch eure Interviews gegenseitig vor.",
   "Sucht abgeschriebene Sätze und formuliert sie gemeinsam um.",
-  "Prüft: Sind alle Pflicht-Bausteine abgehakt? Verbessert mit Grün.",
+  "Prüft mit der Checkliste und verbessert mit Grün.",
   "Lest ein Interview mit verteilten Rollen: Einer ist Reporter, einer Experte.",
 ], "6 Minuten · zu zweit · AB", "Zwei Paare für den Zielcheck auswählen.");
 // 9 Zielcheck

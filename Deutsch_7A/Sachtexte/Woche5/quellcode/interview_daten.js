@@ -1,17 +1,17 @@
 // Interview „Weltsprachen“ (LB S. 186): gemeinsame Daten für AB, Folien, Tafelskript, Handreichung.
-// Stand 5.12. (Rückmeldung): Theorien selbst herausarbeiten (keine Inhalts-Stichpunkte), verbindliches Gerüst mit Pflicht-Bausteinen,
+// Stand 5.12. (Rückmeldungen): Theorien selbst herausarbeiten (keine Inhalts-Stichpunkte); Inhalt über Reporterfragen steuern, Wendungen nur als Angebot, Checkliste;
 // „Was ist eine Theorie?“ mit Wortkasten (Fremdwörter erklären), Hinweis „eigene Worte statt abschreiben“ mit Beispielpaar.
 module.exports = {
   ZIEL: "Ich kann die Informationen aus dem Text „Weltsprachen“ in eigenen Worten als Interview wiedergeben: Der Reporter fragt, der Experte erklärt die drei Theorien und die Fremdwörter.",
   ZIEL_PL: "Potrafię własnymi słowami przedstawić informacje z tekstu „Weltsprachen“ jako wywiad: reporter pyta, ekspert wyjaśnia trzy teorie i trudne słowa obcego pochodzenia.",
   AUFTRAG: [
     "Lies das Muster. Gib deinem Experten bei „Mein Interview“ einen Namen – Experten haben meist einen Titel (Prof. Dr. …).",
-    "Schreibe das Interview bei „Mein Interview“ weiter. Jeder Pflicht-Baustein beginnt eine Zeile: Schreibe ihn in eigenen Worten zu Ende und hake ihn ab. Die Inhalte findest du im Text (Z. 12–43).",
+    "Schreibe das Interview auf Seite 2: Beantworte die Fragen des Reporters in eigenen Worten. Die Inhalte findest du im Text (Z. 12–43). Rechts stehen Wendungen, die du verwenden kannst. Prüfe am Ende mit der Checkliste.",
     "Zu zweit: Lest euch eure Interviews vor. Sucht abgeschriebene Sätze und formuliert sie um. Verbessert mit Grün und lest in Rollen.",
   ],
   AUFTRAG_PL: [
     "Przeczytaj wzór. W części „Mein Interview“ nadaj ekspertowi imię i nazwisko – eksperci mają zwykle tytuł (Prof. Dr. …).",
-    "Pisz wywiad dalej w części „Mein Interview“. Każdy obowiązkowy element (Pflicht-Baustein) zaczyna linijkę: dokończ go własnymi słowami i odhacz. Treść znajdziesz w tekście (wiersze 12–43).",
+    "Napisz wywiad na stronie 2: odpowiedz własnymi słowami na pytania reportera. Treść znajdziesz w tekście (wiersze 12–43). Po prawej są zwroty, których możesz użyć. Na końcu sprawdź listę kontrolną (Checkliste).",
     "W parach: przeczytajcie sobie wywiady. Szukajcie zdań przepisanych z tekstu i sformułujcie je inaczej. Poprawcie na zielono i przeczytajcie w rolach.",
   ],
   // Muster in eigenen Worten. {B:…} gedankliche Brücke · {K:…} Komma + dass
@@ -34,14 +34,21 @@ module.exports = {
     ["die Amtssprache", "die Sprache, die ein Staat offiziell benutzt – zum Beispiel für Gesetze, in Ämtern und in der Schule.", "język urzędowy – język, którego państwo oficjalnie używa"],
     ["die Verkehrssprache", "eine Sprache, mit der sich Menschen mit verschiedenen Muttersprachen verständigen.", "język, którym porozumiewają się ludzie o różnych językach ojczystych"],
   ],
-  // Gerüst: [Abschnitt, Reporter-Frage, [Pflicht-Bausteine Experte], stern]
-  GERUEST: [
-    ["Fremdwort", "Was ist eigentlich eine Theorie?", ["Eine Theorie ist …", "Man kann auch sagen: …"], false],
-    ["1. Theorie", "Was besagt die erste Theorie?", ["Die erste Theorie besagt, dass …", "Dazu zählt man …", "Auch …"], false],
-    ["2. Theorie", "Und außerdem? Was sagt die zweite Theorie?", ["Nach der zweiten Theorie ist … entscheidend.", "Das heißt, …", "Weiterhin …", "Mit Amtssprache meint man …"], false],
-    ["3. Theorie", "Heißt das, dass …?", ["Nein. Die dritte Theorie untersucht, …", "Mit Verkehrssprache meint man …", "Deshalb …"], true],
-    ["Abschluss", "Zum Schluss: …?", ["… (kurze Antwort)", "Reporter: Vielen Dank für …"], false],
+  // Interview S. 2 (Stand 5.12.): Reporterfragen steuern den Inhalt; freie Zeilen; 2–3 Wendungen als Angebot (Randspalte).
+  // [Abschnitt, Reporterfrage (… = selbst ergänzen), Wendungen, stern, Schreibzeilen]
+  INTERVIEW: [
+    ["Fremdwort", "Was ist eigentlich eine Theorie? Und warum gibt es mehrere davon?", ["Eine Theorie ist …", "Man kann auch sagen: …"], false, 4],
+    ["1. Theorie", "Was besagt die erste Theorie – und wer zählt alles zu den Sprechern einer Sprache?", ["Die erste Theorie besagt, dass …", "Dazu zählt man …", "Auch …"], false, 5],
+    ["2. Theorie", "Und außerdem? Worauf achtet die zweite Theorie – und was hat die Amtssprache damit zu tun?", ["Nach der zweiten Theorie …", "Das heißt, …", "Mit Amtssprache meint man …"], false, 5],
+    ["3. Theorie", "Heißt das, dass eine Sprache mit vielen Sprechern automatisch eine Weltsprache ist?", ["Nein. Die dritte Theorie …", "Mit Verkehrssprache meint man …", "Deshalb …"], true, 5],
+    ["Abschluss", "Zum Schluss: …?", ["Ich hoffe, dass …", "Vielen Dank für …"], true, 3],
+  ],
+  CHECKLISTE: [
+    ["Ich habe mindestens 2 gedankliche Brücken benutzt (dazu, auch, außerdem, deshalb).", "Użyłem/użyłam co najmniej 2 słów łączących."],
+    ["Ich habe die Fremdwörter erklärt: Theorie, Amtssprache, Verkehrssprache.", "Wyjaśniłem/wyjaśniłam wyrazy obce."],
+    ["Ich habe in eigenen Worten geschrieben – kein Satz ist abgeschrieben.", "Pisałem/pisałam własnymi słowami."],
+    ["Vor „dass“ steht immer ein Komma.", "Przed „dass“ zawsze przecinek."],
   ],
   BRUECKEN: [["dazu", "zu diesem Punkt"], ["auch", "zusätzlich"], ["außerdem", "noch etwas anderes"], ["deshalb", "Folge / Grund"]],
-  CHECK: [["Alle Pflicht-Bausteine?", "Ist jeder Baustein benutzt und abgehakt?"], ["In eigenen Worten?", "Kein Satz aus dem Text abgeschrieben?"], ["Nur aus dem Text?", "Nichts erfunden – außer dem Namen?"]],
+  CHECK: [["Fragen beantwortet?", "Steht in jeder Antwort, wonach der Reporter fragt?"], ["In eigenen Worten?", "Kein Satz aus dem Text abgeschrieben?"], ["Checkliste erfüllt?", "Brücken, Fremdwörter erklärt, Komma vor dass?"]],
 };
