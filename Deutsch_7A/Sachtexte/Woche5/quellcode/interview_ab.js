@@ -55,10 +55,6 @@ if (!PLM) {
     ], RED, 14),
     hd("Fremdwörter erklären"),
     ...D.WORT.map(([w, e]) => p([t(w + " – ", { bold: true, size: 22 }), t(e, { size: 22 })], { after: 25 })),
-    hd("Pflicht-Bausteine"),
-    p(t("Bei „Mein Interview“ beginnt jede Zeile mit einem Pflicht-Baustein. Benutze sie in dieser Reihenfolge, schreibe sie in eigenen Worten zu Ende und hake sie ab (☐ → ✓).", { size: 22 }), { after: 20 }),
-    p([t("Gedankliche Brücken: ", { bold: true, size: 21, color: BLUE }), t(D.BRUECKEN.map(([w, e]) => `${w} (${e})`).join(" · "), { size: 21 })], { before: 50, after: 15 }),
-    p([t("Achte auf: ", { bold: true, size: 21, color: RED }), t("Komma vor dass · Substantive groß · Name mit Doppelpunkt, keine Anführungszeichen · Fragezeichen · Präsens.", { size: 21 })], { after: 0 }),
     ...schreib,
   ];
 } else {

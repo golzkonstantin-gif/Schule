@@ -110,7 +110,10 @@ uebung("Verarbeiten · Schreiben", "Schreibe das Interview weiter", [
   "Schreibe direkt auf dem AB weiter: erst „Was ist eigentlich eine Theorie?“, dann die Theorien 1 und 2.",
   "Benutze alle Pflicht-Bausteine in der Reihenfolge und hake sie ab. Erkläre in eigenen Worten.",
   "* Schreibe Theorie 3 und den Abschluss.",
-], "20 Minuten · allein · auf dem AB", "Herumgehen. Die Inhalte holen die Schüler selbst aus dem Text (Z. 12–43). Häufige Fehler: Sätze aus dem Text abgeschrieben · Baustein vergessen · erfundene Fakten · fehlendes Komma vor dass. Der Name darf witzig sein (Prof. Spongebob ist erlaubt).");
+], "20 Minuten · allein · auf dem AB", "Herumgehen. Die Inhalte holen die Schüler selbst aus dem Text (Z. 12–43). Häufige Fehler: Sätze aus dem Text abgeschrieben · Baustein vergessen · erfundene Fakten · fehlendes Komma vor dass. Der Name darf witzig sein (Prof. Spongebob ist erlaubt).", (s, y) => {
+  txt(s, [{ text: "Gedankliche Brücken: ", options: { bold: true, color: BLUE } }, { text: "dazu (zu diesem Punkt) · auch (zusätzlich) · außerdem (noch etwas anderes) · deshalb (Folge / Grund)" }], { x: 0.6, y: y + 0.05, w: 12.1, h: 0.4, fontSize: 15 });
+  txt(s, [{ text: "Achte auf: ", options: { bold: true, color: RED } }, { text: "Komma vor dass · Substantive groß · Name mit Doppelpunkt, keine Anführungszeichen · Fragezeichen · Präsens" }], { x: 0.6, y: y + 0.5, w: 12.1, h: 0.4, fontSize: 15 });
+});
 // 7 Pflicht-Bausteine (wie auf dem AB) – bleibt während des Schreibens stehen
 {
   const s = base("Verarbeiten · Schreiben", "Pflicht-Bausteine – in dieser Reihenfolge", "Wie auf dem AB bei „Mein Interview“. Nach dem Start auf diese Folie schalten und stehen lassen. Inhalte holen die Schüler selbst aus dem Text (Z. 12–43), in eigenen Worten.");
