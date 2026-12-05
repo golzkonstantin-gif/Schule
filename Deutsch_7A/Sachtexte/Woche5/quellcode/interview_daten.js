@@ -5,13 +5,13 @@ module.exports = {
   ZIEL: "Ich kann die Informationen aus dem Text „Weltsprachen“ in eigenen Worten als Interview wiedergeben: Der Reporter fragt, der Experte erklärt die drei Theorien und die Fremdwörter.",
   ZIEL_PL: "Potrafię własnymi słowami przedstawić informacje z tekstu „Weltsprachen“ jako wywiad: reporter pyta, ekspert wyjaśnia trzy teorie i trudne słowa obcego pochodzenia.",
   AUFTRAG: [
-    "Lies das Muster. Gib deinem Experten einen Namen – Experten haben meist einen Titel (Prof. Dr. …).",
-    "Schreibe das Interview im Heft weiter. Benutze alle Pflicht-Bausteine in dieser Reihenfolge und hake sie ab. Die Inhalte findest du im Text (Z. 12–43).",
+    "Lies das Muster. Gib deinem Experten bei „Mein Interview“ einen Namen – Experten haben meist einen Titel (Prof. Dr. …).",
+    "Schreibe das Interview bei „Mein Interview“ weiter. Jeder Pflicht-Baustein beginnt eine Zeile: Schreibe ihn in eigenen Worten zu Ende und hake ihn ab. Die Inhalte findest du im Text (Z. 12–43).",
     "Zu zweit: Lest euch eure Interviews vor. Sucht abgeschriebene Sätze und formuliert sie um. Verbessert mit Grün und lest in Rollen.",
   ],
   AUFTRAG_PL: [
-    "Przeczytaj wzór. Nadaj ekspertowi imię i nazwisko – eksperci mają zwykle tytuł (Prof. Dr. …).",
-    "Pisz wywiad dalej w zeszycie. Użyj wszystkich obowiązkowych elementów (Pflicht-Bausteine) w tej kolejności i odhacz je. Treść znajdziesz w tekście (wiersze 12–43).",
+    "Przeczytaj wzór. W części „Mein Interview“ nadaj ekspertowi imię i nazwisko – eksperci mają zwykle tytuł (Prof. Dr. …).",
+    "Pisz wywiad dalej w części „Mein Interview“. Każdy obowiązkowy element (Pflicht-Baustein) zaczyna linijkę: dokończ go własnymi słowami i odhacz. Treść znajdziesz w tekście (wiersze 12–43).",
     "W parach: przeczytajcie sobie wywiady. Szukajcie zdań przepisanych z tekstu i sformułujcie je inaczej. Poprawcie na zielono i przeczytajcie w rolach.",
   ],
   // Muster in eigenen Worten. {B:…} gedankliche Brücke · {K:…} Komma + dass

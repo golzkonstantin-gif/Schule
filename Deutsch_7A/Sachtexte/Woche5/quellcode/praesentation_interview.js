@@ -102,20 +102,22 @@ FOOT = "Deutsch 7A · Sachtexte · Weltsprachen – ein Interview";
 // 5 Ausschnitt AB: Muster + „Nicht abschreiben“ (Bild aus AB_Interview_Weltsprachen, erzeugt mit ab_ausschnitte.sh)
 {
   const s = base("Informieren · Muster (Arbeitsblatt)", "So beginnt das Interview", "Ausschnitt vom AB. Zwei Schüler lesen das Muster in Rollen vor. Dann auf den roten Kasten zeigen: Beispielpaar abgeschrieben ✗ / eigene Worte ✓.");
-  s.addImage({ path: __dirname + "/../bilder/AB_Ausschnitt_Muster.png", x: 0.6, y: 1.55, w: 12.1, h: 12.1 * 626 / 1520 });
+  s.addImage({ path: __dirname + "/../bilder/AB_Ausschnitt_Muster.png", x: 0.6, y: 1.55, w: 12.1, h: 12.1 * 662 / 1520 });
 }
 // 6 Allein schreiben
 uebung("Verarbeiten · Schreiben", "Schreibe das Interview weiter", [
-  "Gib deinem Experten einen Namen (mit Titel). Schreibe den Anfang aus dem Muster ab.",
-  "Schreibe weiter: erst „Was ist eigentlich eine Theorie?“, dann die Theorien 1 und 2.",
+  "Gib deinem Experten bei „Mein Interview“ einen Namen (mit Titel).",
+  "Schreibe direkt auf dem AB weiter: erst „Was ist eigentlich eine Theorie?“, dann die Theorien 1 und 2.",
   "Benutze alle Pflicht-Bausteine in der Reihenfolge und hake sie ab. Erkläre in eigenen Worten.",
   "* Schreibe Theorie 3 und den Abschluss.",
-], "20 Minuten · allein · Heft", "Herumgehen. Die Inhalte holen die Schüler selbst aus dem Text (Z. 12–43). Häufige Fehler: Sätze aus dem Text abgeschrieben · Baustein vergessen · erfundene Fakten · fehlendes Komma vor dass. Der Name darf witzig sein (Prof. Spongebob ist erlaubt).");
-// 7 Ausschnitt AB: Fremdwörter + Pflicht-Bausteine – bleibt während des Schreibens stehen
+], "20 Minuten · allein · auf dem AB", "Herumgehen. Die Inhalte holen die Schüler selbst aus dem Text (Z. 12–43). Häufige Fehler: Sätze aus dem Text abgeschrieben · Baustein vergessen · erfundene Fakten · fehlendes Komma vor dass. Der Name darf witzig sein (Prof. Spongebob ist erlaubt).");
+// 7 Pflicht-Bausteine (wie auf dem AB) – bleibt während des Schreibens stehen
 {
-  const s = base("Verarbeiten · Schreiben (Arbeitsblatt)", "Pflicht-Bausteine – in dieser Reihenfolge", "Ausschnitt vom AB (Gerüst; die Fremdwörter stehen auf dem AB darüber). Nach dem Start auf diese Folie schalten und stehen lassen. Inhalte holen die Schüler selbst aus dem Text (Z. 12–43).");
-  const h = 5.4, w = h * 1520 / 790;
-  s.addImage({ path: __dirname + "/../bilder/AB_Ausschnitt_Bausteine.png", x: (13.333 - w) / 2, y: 1.45, w, h });
+  const s = base("Verarbeiten · Schreiben", "Pflicht-Bausteine – in dieser Reihenfolge", "Wie auf dem AB bei „Mein Interview“. Nach dem Start auf diese Folie schalten und stehen lassen. Inhalte holen die Schüler selbst aus dem Text (Z. 12–43), in eigenen Worten.");
+  const rows = [[{ text: "Abschnitt", options: { bold: true, color: NAVY } }, { text: "Reporter fragt", options: { bold: true, color: NAVY } }, { text: "Experte – Pflicht-Bausteine ☐", options: { bold: true, color: GREEN } }]];
+  D.GERUEST.forEach(([a, q, xs, st]) => rows.push([{ text: (st ? "* " : "") + a, options: { bold: true, color: NAVY } }, q, xs.map((x) => "☐ " + x).join("\n")]));
+  s.addTable(rows, { x: 0.6, y: 1.45, w: 12.1, colW: [1.8, 3.6, 6.7], fontFace: BODY, fontSize: 16, color: "1A1A1A", border: { type: "solid", pt: 0.75, color: "B9C6E8" }, valign: "middle", margin: 0.05 });
+  txt(s, [{ text: "In eigenen Worten!  ", options: { bold: true, color: RED } }, { text: "Gedankliche Brücken: dazu · auch · außerdem · deshalb   ·   Komma vor dass", options: { color: MUTED } }], { x: 0.6, y: 6.45, w: 12.1, h: 0.4, fontSize: 15, align: "center" });
 }
 // 8 Zu zweit
 uebung("Verarbeiten · Partnerarbeit", "Zu zweit: vergleichen und spielen", [
@@ -123,7 +125,7 @@ uebung("Verarbeiten · Partnerarbeit", "Zu zweit: vergleichen und spielen", [
   "Sucht abgeschriebene Sätze und formuliert sie gemeinsam um.",
   "Prüft: Sind alle Pflicht-Bausteine abgehakt? Verbessert mit Grün.",
   "Lest ein Interview mit verteilten Rollen: Einer ist Reporter, einer Experte.",
-], "6 Minuten · zu zweit · Heft", "Zwei Paare für den Zielcheck auswählen.");
+], "6 Minuten · zu zweit · AB", "Zwei Paare für den Zielcheck auswählen.");
 // 9 Zielcheck
 {
   const s = base("Auswerten · Zielcheck", "Zielcheck: Ziel erreicht?", "Ein bis zwei Paare lesen in Rollen vor. Die Klasse prüft mit den drei Fragen (✓/✗) und begründet. Notieren, wem etwas fehlt.");
