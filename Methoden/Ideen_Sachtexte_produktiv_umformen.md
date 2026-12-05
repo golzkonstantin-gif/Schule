@@ -6,7 +6,8 @@ Stand 5.12. · Gesammelt mit der Lehrkraft nach der Stunde „Weltsprachen als I
 
 **Bewährte Bausteine (Interview Weltsprachen):**
 - Muster am selben Text (nur den Anfang vorgeben)
-- verbindliche Pflicht-Bausteine zum Abhaken – sie steuern, was inhaltlich vorkommen muss
+- Inhalt über gezielte Fragen steuern (z. B. Reporterfragen, die nennen, was vorkommen muss); freie Schreibzeilen
+- 2–3 Wendungen pro Abschnitt als Angebot in einer Randspalte, verbindlich nur wenige Kriterien (Checkliste) – vorgedruckte Satzanfänge in jeder Zeile waren sprachlich zu eng (Rückmeldung 5.12.)
 - „Nicht abschreiben, eigene Worte“ mit Beispielpaar (abgeschrieben ✗ / eigene Worte ✓)
 - nur Informationen aus dem Text; erfinden dürfen die Schüler nur Namen und Rollen
 - Fremdwörter schülerfreundlich auf dem AB erklären und im neuen Format erklären lassen
