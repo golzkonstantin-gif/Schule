@@ -6,9 +6,14 @@ Dieses Repo enthält Unterrichtsmaterial (Deutsch). Die Lehrkraft plant hier gem
 
 1. Das Reflexionslog der Klasse lesen (z. B. `Deutsch_7A/Reflexion.md`, `Deutsch_11/Reflexion.md`): Lernstand, offene Baustellen, Rückmeldungen zu vergangenen Stunden, Hospitationsfeedback.
    - Den Literaturabgleich in `Methoden/Literatur_Unterrichtsqualitaet.md` kennen (AVIVA, Direkte Instruktion, Planungsstandard). Für Deutsch 11 steht die Übertragung auf die Klasse im Reflexionslog.
+   - **Immer `Methoden/Planungsgrundsaetze.md` lesen:** übertragbare Grundsätze aus allen Klassen und Fächern (Rückmeldungen, Hospitationsfeedback), nach Themen geordnet. Sie gelten für jede Planung, auch in neuen Klassen und Fächern.
 2. Die Planung ausdrücklich darauf beziehen („Letztes Mal hing die Klasse bei …, deshalb …“).
    - In Deutsch 7A gehört zu jeder Stunde auch die Handreichung auf Polnisch für S-PL (siehe Klassenspezifisch).
 3. Wenn die Lehrkraft Rückmeldung zu einer Stunde oder Hospitationsfeedback gibt: im Reflexionslog eintragen (Vorlage steht dort) und mitcommitten. Dauerhafte neue Vorlieben zusätzlich hier in `CLAUDE.md` ergänzen.
+4. **Übertragungsregel (Stand 6.12.):** Jede Rückmeldung und jedes Hospitationsfeedback wird eingeordnet:
+   - **klassenspezifisch** (Lernstand, Klassenprofil, „in dieser Klasse wird zu zweit gequatscht“) → nur ins Reflexionslog der Klasse;
+   - **übertragbar** (Moderation, Aufgabenformate, Material, Sicherung, Texte, Präsentation) → zusätzlich in `Methoden/Planungsgrundsaetze.md`, mit Herkunft (Klasse, Datum, Quelle) – Kernregeln, die immer gelten, außerdem hier in `CLAUDE.md`;
+   - **im Zweifel kurz nachfragen** („Gilt das nur für die 7A oder allgemein?“) und der Lehrkraft sagen, wo die Rückmeldung eingetragen wurde.
 
 ## Vorlieben der Lehrkraft (gelten für alle Klassen und Fächer)
 
@@ -148,5 +153,5 @@ Keine Klarnamen von Schülerinnen, Schülern oder Kolleginnen und Kollegen ins R
 - `Deutsch_7A/` – Material der Klasse 7A, ein Unterordner pro Stunde/Einheit
 - `Deutsch_7A/Reflexion.md` – Lernstand, Stundenlog, Hospitationsfeedback, offene Baustellen
 - `Deutsch_11/` – Material der Klasse 11 (Kommunikation, Kafka), `Deutsch_11/Reflexion.md` mit Literaturabgleich für die Klasse
-- `Methoden/` – Methodenmaterial der Schule, das für alle Klassen gilt (z. B. Methodenkarten Lesetraining, Kriterien für mündliche Noten, `Literatur_Unterrichtsqualitaet.md` mit Literaturabgleich und Planungsstandard)
+- `Methoden/` – Methodenmaterial der Schule, das für alle Klassen gilt (z. B. Methodenkarten Lesetraining, Kriterien für mündliche Noten, `Literatur_Unterrichtsqualitaet.md` mit Literaturabgleich und Planungsstandard, `Planungsgrundsaetze.md` mit den übertragbaren Grundsätzen aus allen Klassen)
 - Weitere Klassen und Fächer bekommen einen eigenen Ordner nach demselben Muster (`<Fach>_<Klasse>/`) mit eigenem `Reflexion.md`, z. B. Klassenprofil, Sportarten und Lernstand. Die Vorlieben oben gelten dort genauso.
