@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFont
 F = ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", 109)
 ICONS = {
   "richter": "⚖️", "buergermeister": "🏛️", "kaufleute": "📦", "besucher": "🧳", "lehrer": "📚",
-  "reich": "💎", "soldat": "⚔️", "wache": "🏰", "arzt": "🩺", "jung": "🎓", "schiffer": "⛵", "kompass": "🧭", "brille": "👓", "theater": "🎭", "brief": "✉️",
+  "reich": "💎", "soldat": "⚔️", "wache": "🏰", "arzt": "🩺", "jung": "🎓", "schiffer": "⛵", "kompass": "🧭", "brille": "👓", "theater": "🎭", "brief": "✉️", "buch": "📖", "laptop": "💻",
   "anker": "⚓", "spur": "👣", "fragen": "❓", "suche": "🔍", "auftrag": "📋", "zeit": "⏱️",
   "praes": "🎤", "tipp": "💡", "ki": "🤖", "check": "✅",
 }
