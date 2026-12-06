@@ -142,6 +142,7 @@ Ausführlich in `Deutsch_11/Reflexion.md` (Grundsätze, Lernstand, Literaturabgl
 - Farbcode Verbformen (Grammatik Deutsch; gilt für Tafel, Heft, Folien): Hilfsverb haben/sein/werden **rot** `D9534F`, Modalverb **grün** `2E9E6B`, Partizip II **gelb** `E8A33D`, Infinitiv **blau** `3F7CC4`, Verbesserungen im Heft grün.
 - **Texte immer im Blocksatz (Stand 6.12.):** Lesetexte auf Arbeitsblättern (Sachtexte, Auszüge, Briefe) werden im Blocksatz gesetzt. Bei Texten mit Zeilennummern bleiben die Zeilenumbrüche fest (gleiche Zeilen wie im Erwartungshorizont), die Zeilen werden trotzdem auf volle Breite ausgerichtet.
 - Schrift: Überschriften Cambria, Text Calibri. Folien 16:9 im Stil der bisherigen Präsentationen.
+- **Präsentationen in 27 pt und keine Hausaufgaben – für alle Klassen (Stand 6.12.).** Weitere übertragbare Grundsätze stehen in `Methoden/Planungsgrundsaetze.md`.
 - Die Dateien werden per Skript erzeugt; die Skripte liegen jeweils im Unterordner `quellcode/` (Node: `docx`, `pptxgenjs`). Änderungen am Material im Skript machen und neu erzeugen.
 
 ## Datenschutz

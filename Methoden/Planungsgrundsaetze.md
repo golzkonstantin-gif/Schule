@@ -2,20 +2,50 @@
 
 Hier sammeln sich Erkenntnisse aus Rückmeldungen der Lehrkraft und aus Hospitationsfeedback, die **nicht nur für eine Klasse** gelten. Sie werden bei jeder Planung gelesen (siehe `CLAUDE.md`, „Vor jeder neuen Planung“, und die Übertragungsregel). Klassenspezifisches bleibt im Reflexionslog der jeweiligen Klasse. Die Kernregeln (Schwerpunkt, AVIVA, Moderation der Übergänge, Aufgabenverständnis, Zielcheck, Bedenken ansprechen) stehen in `CLAUDE.md`.
 
-Jeder Eintrag nennt seine Herkunft (Klasse, Datum, Quelle). Hängt ein Grundsatz an einer Klasse, steht das dabei.
+Jeder Eintrag nennt seine Herkunft (Klasse, Datum, Quelle). **Von der Lehrkraft am 6.12. für alle Klassen und Fächer freigegeben.**
 
 ## Stundenaufbau und Moderation
 
+- **Vorwissen in jeder Stunde abprüfen:** Fragen auf der Folie, Antworten an die Tafel – aktiviert viele und zeigt, ob alles verstanden ist. *(D11, Okt.)*
+- **Neue Techniken Schritt für Schritt:** gemeinsam ansehen → allein anwenden → kurz prüfen → erst dann das Nächste. Aufgaben einzeln auf Folien zeigen, nicht alle auf einmal. *(D11, Okt.)*
+- **Modell vor dem Schreiben:** Vor jeder Schreibaufgabe einen Beispielsatz gemeinsam formulieren (Lehrkraft denkt laut, Klasse ergänzt). *(D11, Kafka 1)*
+- **Testrückgabe einplanen:** Sie kostet etwa 10 Minuten (Notenschlüssel an der Seitentafel, alle verbessern einen Fehler mit Grün). *(7A, 15.10.)*
+
 ## Aufgaben und Arbeitsaufträge
+
+- **Aufgaben ohne Dopplungen:** Jede Aufgabe hat eine eigene Denkleistung (finden – ordnen – bewerten – übertragen). Was schon gefragt wurde, wird weiterverarbeitet, nicht erneut abgefragt. *(D11, Kafka-Appell)*
+- **Keine Klammerzusätze hinter Aufgaben auf Arbeitsblättern** (Arbeitsform, Zeit) – das steht auf der Folie oder kommt als Ansage. *(D11, 11.11.)*
+- **Arbeitsblätter mit Aufträgen nur mit Schreiblinien;** sonst möglichst nur Text. *(D11)*
+- **Rollenspiele kriteriengeleitet:** klarer Auftrag, Kriterien für die Szene, dieselben Kriterien als Beobachtungsbogen. Ohne Unterbrechung spielen, danach auswerten. *(D11, Kommunikationsstörungen)*
+- **„Fragen an den Text“ gelenkt:** feste Anzahl, mindestens eine je Abschnitt, Muster mit Frageanfängen (Warum, Welche, Wodurch …). Überschriften im Text als Aussagen, nicht als Fragen – sonst werden sie abgeschrieben. *(D11, 6.12.)*
 
 ## Texte und Lektüre
 
+- **Muster für literarische Texte:** Kontext zuerst, kurzer Auszug, ein Schwerpunkt, erst die Kernbotschaft, dann die Analyse; Leitfragen zu einzelnen Wörtern; immer ein Transfer. *(Mentorin, D11)*
+- **Vor jeder Analyse das Textverständnis sichern** (z. B. markieren, wer was und wie sagt). *(D11, 17.11. – „Vor dem Gesetz“ scheiterte daran)*
+- **Erklärbeispiele nie aus dem Text, den die Klasse danach untersucht** – sonst steht die Lösung schon auf der Merkfolie. Beispiele aus Sport oder Alltag; nur das Vormachen (Modell) darf eine Textstelle sein, die dann aus der Aufgabe herausgenommen wird. *(D11, 5.11.)*
+- **Schwere Sachtexte vereinfachen:** eigene Fassung „nach …“ (inhaltlich zusammengefasst, nicht abgeschrieben), mit Wortleiste und Zeilennummern, im Blocksatz. *(D11, 6.12.)*
+- **Zitate aus fremdem Material immer mit dem Original abgleichen.** *(D11)*
+- **Kein Gruppenpuzzle bei schweren Texten,** weil Fehler einzelner Experten weitergegeben werden. Stattdessen stellen Gruppen an der Tafel vor, die anderen ergänzen, die Lehrkraft korrigiert direkt. *(D11)*
+
 ## Präsentation und Folien
+
+- **Auf jeder Aufgabenfolie Aufgabe und Muster:** oben der Auftrag, unten ein Muster – aus einem anderen Text oder als Satzgerüst, damit die Lösung nicht vorweggenommen wird. *(D11, 18.11.)*
+- **Schriftgröße 27 pt,** Überschriften größer; lieber eine Folie mehr. *(D11; für alle Klassen freigegeben 6.12.)*
+- **Lösungen zu Aussagen einzeln aufdecken:** je Aussage eine Folie – erst die Aussage, dann richtig/falsch, dann die Korrektur (falsch) bzw. der Beleg (richtig). *(D11, 29.11.)*
+- **Karten und Arbeitsblätter ansprechend gestalten:** Symbole (als eingebettete Bilder), klare Abschnitte, Platz ausnutzen. *(D11, Rollenkarten, 29.11.)*
 
 ## Sicherung, Lösungen und Zielcheck
 
+- **Lösungen erst im Unterrichtsgespräch, danach als Folie.** *(D11)*
+- **Belegpflicht:** Antworten immer mit Zeile bzw. Vers; erst sucht jeder die Stelle, dann antwortet einer. *(D11, 6.12.)*
+
 ## Recherche, Vorträge und Leistung
 
----
-
-*Stand 6.12.: Struktur angelegt. Die Einträge aus den Reflexionslogs (Deutsch 7A, Deutsch 11) werden nach Freigabe durch die Lehrkraft übernommen.*
+- **Rechercheaufträge mit Karte:** Anker als offene Frage (nicht als fertiger Fakt), Spur, Leitfragen, Suchwörter plus ein eigenes Suchwort; Mindestzahl eigener Funde mit Quelle und Kennzeichnung (z. B. F = gilt für den Ort, P = allgemein); gestufte Tipp-Karten (erst Suchwort, dann Link). *(D11, Internetrallye, 29.11.)*
+- **KI-Regel bei Recherchen:** KI darf helfen (Ideen, Suchwörter, Erklärungen), aber jede Information braucht eine selbst geöffnete Quelle; KI erfindet gern Namen, Zahlen und Ortsdetails. Nicht belegt = nicht in die Präsentation. *(D11, 29.11.)*
+- **Vorträge:** Nach jedem Vortrag an jeden Vortragenden einzeln eine Verständnis- und eine Quellenfrage. Wer eine davon nicht beantworten kann, bekommt im Inhalt höchstens die Hälfte der Punkte. *(D11, 3.12.)*
+- **Leistungsnachweise:** Anwendung am konkreten Fall statt Modellbeschreibung; Raster vorab; Auftrag und Kriterien zusätzlich als Whiteboard-PDF während der Bearbeitung. *(D11)*
+- **Gesamtnote aus Inhalt und Sprache** im Verhältnis 2 : 1 (bisher 20 + 10 Punkte); Sprache = Rechtschreibung, Grammatik, Zeichensetzung. *(D11; für alle freigegeben 6.12.)*
+- **Rechtschreibung:** Fehlertexte statt langer Diktate (Lehrkraft macht den ersten Satz laut denkend vor); bei Schreibaufgaben eine Schreibhilfe mit inhaltsunabhängigen Satzmustern zu den Fehlerquellen. *(D11)*
+- **Keine Hausaufgaben.** Was nicht fertig wird, wird in der nächsten Stunde nachgeholt. *(D11; für alle freigegeben 6.12.)*
