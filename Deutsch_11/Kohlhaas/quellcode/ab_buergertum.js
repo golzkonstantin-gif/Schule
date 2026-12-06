@@ -20,10 +20,13 @@ const NW = 600;
 const rows = [];
 D.BLOECKE.forEach((b, i) => {
   rows.push(new TableRow({ children: [cell([p(t(""), { after: 0 })], NW), cell([p(t(b.titel, { font: "Cambria", bold: true, size: 24, color: NAVY }), { before: i ? 80 : 20, after: 20 })], W - NW, { ml: 80 })] }));
-  b.zeilen.forEach((x) => rows.push(new TableRow({ children: [
-    cell([p(t(String(x.nr), { size: 18, color: MUTED }), { after: 0, align: AlignmentType.RIGHT, line: 312, exact: true })], NW, { mr: 160 }),
-    cell([p(t(x.z, { size: 23 }), { after: 0, line: 312, exact: true })], W - NW, { ml: 80 }),
-  ] })));
+  // Blocksatz: ein Absatz je Abschnitt, feste Zeilenumbrüche (Zeilennummern bleiben gültig), Zeilen auf volle Breite
+  const nums = b.zeilen.map((x, k) => new TextRun({ text: String(x.nr), font: "Calibri", size: 18, color: MUTED, break: k ? 1 : 0 }));
+  const zeilen = b.zeilen.map((x, k) => new TextRun({ text: x.z, font: "Calibri", size: 23, break: k ? 1 : 0 }));
+  rows.push(new TableRow({ children: [
+    cell([new Paragraph({ children: nums, alignment: AlignmentType.RIGHT, spacing: { before: 0, after: 0, line: 350, lineRule: LineRuleType.EXACT } })], NW, { mr: 160 }),
+    cell([new Paragraph({ children: zeilen, alignment: AlignmentType.BOTH, spacing: { before: 0, after: 0, line: 350, lineRule: LineRuleType.EXACT } })], W - NW, { ml: 80 }),
+  ] }));
 });
 const textTab = new Table({ width: { size: W, type: WidthType.DXA }, columnWidths: [NW, W - NW], rows });
 

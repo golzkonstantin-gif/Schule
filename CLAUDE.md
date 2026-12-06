@@ -135,6 +135,7 @@ Ausführlich in `Deutsch_11/Reflexion.md` (Grundsätze, Lernstand, Literaturabgl
 - Formate: Word (`.docx`) für Skripte/Arbeitsblätter, PowerPoint (`.pptx`) für Folien, jeweils zusätzlich als PDF.
 - Farben: Navy `1E2761` (Grundfarbe), Hellblau `F4F7FD`/`EAF0FA` (Flächen), Grau `5B6B8C` (Nebentext).
 - Farbcode Verbformen (Grammatik Deutsch; gilt für Tafel, Heft, Folien): Hilfsverb haben/sein/werden **rot** `D9534F`, Modalverb **grün** `2E9E6B`, Partizip II **gelb** `E8A33D`, Infinitiv **blau** `3F7CC4`, Verbesserungen im Heft grün.
+- **Texte immer im Blocksatz (Stand 6.12.):** Lesetexte auf Arbeitsblättern (Sachtexte, Auszüge, Briefe) werden im Blocksatz gesetzt. Bei Texten mit Zeilennummern bleiben die Zeilenumbrüche fest (gleiche Zeilen wie im Erwartungshorizont), die Zeilen werden trotzdem auf volle Breite ausgerichtet.
 - Schrift: Überschriften Cambria, Text Calibri. Folien 16:9 im Stil der bisherigen Präsentationen.
 - Die Dateien werden per Skript erzeugt; die Skripte liegen jeweils im Unterordner `quellcode/` (Node: `docx`, `pptxgenjs`). Änderungen am Material im Skript machen und neu erzeugen.
 

@@ -165,7 +165,7 @@ aufgabe("Zielcheck: meine Rolle und das Bürgertum", D.ZIELCHECK, "10 Min.", "al
   rect(s, 0.5, 1.25, 12.3, 1.55, GREENL, { line: GREEN, lw: 1.5 });
   txt(s, "Arzt: gehörte zum Bürgertum – Ärzte werden ausdrücklich genannt (" + D.Z("Man erkennt sie am besten") + "–" + D.zeile("Besitzer von Manufakturen") + "). Wichtig war Bildung (" + D.Z("Wichtig war außerdem die Idee") + ").", { x: 0.8, y: 1.25, w: 11.8, h: 1.55, valign: "middle" });
   rect(s, 0.5, 2.95, 12.3, 1.55, GREENL, { line: GREEN, lw: 1.5 });
-  txt(s, "Einfacher Soldat: nicht bürgerlich – er gehört zum einfachen Volk; genannt werden nur Offiziere (Z. 9), in Preußen meist Adlige.", { x: 0.8, y: 2.95, w: 11.8, h: 1.55, valign: "middle" });
+  txt(s, "Einfacher Soldat: nicht bürgerlich – er gehört zum einfachen Volk; genannt werden nur Offiziere (" + D.Z("Offiziere") + "), in Preußen meist Adlige.", { x: 0.8, y: 2.95, w: 11.8, h: 1.55, valign: "middle" });
   rect(s, 0.5, 4.65, 12.3, 1.8, LIGHT2, { line: NAVY, lw: 1.5 });
   txt(s, [{ text: "Abschlussfrage: ", options: { bold: true } }, { text: "Über Staat und Recht bestimmten Fürsten und Adel; Bürger hatten keine öffentlichen Ämter und keinen Anspruch auf Macht (" + D.Z("Politisch hatte das Bürgertum", "politische Macht") + ") – Geld änderte daran nichts." }], { x: 0.8, y: 4.65, w: 11.8, h: 1.8, valign: "middle" });
   txt(s, "Vergleicht und verbessert mit Grün.", { x: 0.5, y: 6.65, w: 12.3, h: 0.5, bold: true, color: GREEN });

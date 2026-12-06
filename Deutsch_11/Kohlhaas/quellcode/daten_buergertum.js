@@ -8,14 +8,12 @@ const ABSCHNITTE = [
   { titel: "3  Welche Macht hatte das Bürgertum?", text: "Politisch hatte das Bürgertum kaum Einfluss. Über Staat und Recht bestimmten die Fürsten und der Adel; die Bürger standen bis zum Ende des 18. Jahrhunderts abseits der öffentlichen Ämter und ohne Anspruch auf politische Macht. Die Idee, dass alle Menschen von Natur aus gleich sind, konnten sie im Staat nicht durchsetzen. Deshalb lebten sie diese Gleichheit vor allem moralisch aus: in ihrem Verhalten und in ihrem Selbstbewusstsein gegenüber dem Adel. Den Widerspruch zwischen Eigennutz im Geschäft und Verantwortung für die Gemeinschaft glichen sie durch Wohltätigkeit aus. Weil die Wirtschaft in Deutschland rückständiger war als in England, prägten nicht vor allem die Kaufleute das bürgerliche Selbstbewusstsein, sondern Gebildete: Gelehrte, Schriftsteller und Künstler. Sie wandten sich gegen eine starre Kirche und gegen die Willkür der Fürsten." },
 ];
 
-function umbrechen(text, breite) {
-  const w = text.split(" "), z = []; let a = "";
-  for (const x of w) { if ((a + " " + x).trim().length > breite) { z.push(a.trim()); a = x; } else a += " " + x; }
-  if (a.trim()) z.push(a.trim()); return z;
-}
+// Umbruch nach echter Schriftbreite (Calibri 11,5 pt, Textspalte des Arbeitsblatts ≈ 462 pt) – für Blocksatz
+const { umbrechen: umbr } = require("./umbruch");
+const umbrechen = (text) => umbr(text, 11.5, 462);
 // Zeilen fortlaufend über alle Abschnitte nummeriert
 let nr = 0;
-const BLOECKE = ABSCHNITTE.map((a) => ({ titel: a.titel, zeilen: umbrechen(a.text, 82).map((z) => ({ nr: ++nr, z })) }));
+const BLOECKE = ABSCHNITTE.map((a) => ({ titel: a.titel, zeilen: umbrechen(a.text).map((z) => ({ nr: ++nr, z })) }));
 const ALLE = BLOECKE.flatMap((b) => b.zeilen);
 function zeile(stelle) {
   const flat = ALLE.map((x) => x.z).join(" "); const i = flat.indexOf(stelle);
@@ -64,7 +62,7 @@ const ROLLEN = [
   ["Besucher und Reisende", "je nach Person", "abhängig vom Beruf; Bildungsreise als bürgerliches Ideal (Vervollkommnung)", "Wichtig war außerdem die Idee"],
   ["Lehrer", "Bürgertum", "Lehrer gehören dazu; Bildung als bürgerlicher Wert", "Man erkennt sie am besten"],
   ["Reiche Familie (Kaufleute/Unternehmer)", "Bürgertum", "Manufakturbesitzer; Glück im Privaten, Familienvater als Vorbild", "Sein Glück suchte er"],
-  ["Soldat (einfacher Soldat)", "nicht bürgerlich", "einfaches Volk; nur Offiziere werden genannt (in Preußen meist adlig)", "Zwischen dem privilegierten Adel"],
+  ["Soldat (einfacher Soldat)", "nicht bürgerlich", "einfaches Volk; nur Offiziere werden genannt (in Preußen meist adlig)", "Offiziere"],
   ["Stadtwache am Tor", "Grenzfall", "kleiner städtischer Bediensteter – zwischen Bürgertum und Volk", "Am Rand standen"],
   ["Arzt", "Bürgertum", "Ärzte gehören dazu; Bildung, Nützlichkeit", "Man erkennt sie am besten"],
   ["17-Jähriger", "je nach Weg", "Student: bürgerlich (Bildung); Lehrling/Handwerker: am Rand; Soldat: Volk", "Am Rand standen"],
