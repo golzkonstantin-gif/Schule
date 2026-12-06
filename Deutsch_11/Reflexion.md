@@ -222,7 +222,7 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 - **Aufgabenverständnis sichern:** Die Stationskarten sind übersichtlich und anleitend, trotzdem müssen die SuS genau wissen, was ihre Aufgabe ist – vor jeder Arbeitsphase ausdrücklich sichern. (Gesprächsangebot der Ausbilderin.)
 - **Zeitmanagement straff** – die Lehrkraft schätzt ein, ob die Klasse das leistet.
 - **Verschriftlichung:** Wiederholungen kürzen; dafür die Planungsentscheidungen schriftlich darlegen und dabei die Perspektive der SuS mitdenken.
-- Die Grundsätze gelten künftig für alle Planungen (übernommen in `CLAUDE.md`).
+- Die Grundsätze gelten künftig für alle Planungen (übernommen in `CLAUDE.md`). Rückmeldung der Lehrkraft dazu (6.12.): Der Schwerpunkt-Grundsatz (Wissen **oder** Kompetenz; Ziel, Aufgaben und Zielcheck nur dazu) ist **sehr wichtig und gilt übergreifend**; Verlaufsfolie bei jedem Phasenwechsel mit Gelenksatz ist „sehr transparent“; das Sichern des Aufgabenverständnisses („Was macht ihr als Erstes? Was steht am Ende im Heft?“, Rückfragen) fehlt im Unterricht manchmal – immer einplanen. Die Hinweise zur Verschriftlichung betreffen vor allem den Unterrichtsentwurf (an anderer Stelle).
 
 ---
 
