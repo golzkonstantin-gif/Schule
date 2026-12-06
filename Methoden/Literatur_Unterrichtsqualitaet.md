@@ -121,6 +121,6 @@ Falls bei einer Hospitation ein schriftlicher Entwurf verlangt wird, lässt sich
 
 ## Offen
 
-- Hospitationsfeedback steht noch aus. Dann die Lücken oben prüfen und aktualisieren.
+- Erstes schriftliches Feedback der Ausbilderin liegt vor (6.12., Deutsch 11, siehe `Deutsch_11/Reflexion.md` und `CLAUDE.md`). Es bestätigt die Lücke **Zeitmanagement** und ergänzt **Klarheit des Schwerpunkts**, **Moderation der Übergänge** und **Aufgabenverständnis** (Hospitationsbogen: Strukturierung, Phasenübergänge, Qualität der Arbeitsaufträge). Weiteres Hospitationsfeedback nach Unterrichtsbesuchen ergänzen.
 - Quellen teils nur auszugsweise gelesen: Handreichung Kompetenzraster (Kap. 1–6), Erprobung (ohne die zwei Unterrichtsbeispiele), Geschichtserzählungen (3 von 24 Seiten), AVIVA-Buch (nur Einführung, vermutlich Verlags-Leseprobe; die Phasenkapitel bleiben ungelesen, ein Scan ist nicht nötig), Artikel bei forumbd und Bildungsserver (nur das Schaubild bzw. gar nicht, Host war gesperrt).
 - Die Wirkung des Planungsstandards nach den ersten Stunden prüfen und im Reflexionslog festhalten.

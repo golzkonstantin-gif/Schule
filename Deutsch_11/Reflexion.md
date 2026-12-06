@@ -215,7 +215,14 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 
 ## Hospitationsfeedback (gesammelt)
 
-*(noch keine Einträge; die Planungsmuster der Mentorin stehen bei den Grundsätzen)*
+### Schriftliches Feedback der Ausbilderin zur Planung „Was ist das für ein Mensch?“ (Kleist-Einstieg, Stand 6.12.; Hospitation am 3.12. entfallen)
+- **Positiv:** Lernarrangement für eine 11. Klasse inhaltlich gut angelegt; heterogene Voraussetzungen berücksichtigt, Differenzierung mitgedacht und angebahnt; Aufgabenblätter anschaulich und motivierend gestaltet; inhaltliche Rahmengestaltung zielführend.
+- **Schwerpunkt klären:** Steht das inhaltlich-faktische Wissen (Biografie Kleists) oder die Schreibkompetenz (vgl. Zielcheck) im Fokus? Vermutung der Ausbilderin: Ersteres. → Ziel, Aufgaben und Zielcheck auf **einen** Schwerpunkt ausrichten.
+- **Übergänge deutlich moderieren:** Die SuS sollen den geplanten inhaltlichen Gang kennen und bei jedem Übergang erfahren, wo sie stehen und wozu der nächste Schritt dient.
+- **Aufgabenverständnis sichern:** Die Stationskarten sind übersichtlich und anleitend, trotzdem müssen die SuS genau wissen, was ihre Aufgabe ist – vor jeder Arbeitsphase ausdrücklich sichern. (Gesprächsangebot der Ausbilderin.)
+- **Zeitmanagement straff** – die Lehrkraft schätzt ein, ob die Klasse das leistet.
+- **Verschriftlichung:** Wiederholungen kürzen; dafür die Planungsentscheidungen schriftlich darlegen und dabei die Perspektive der SuS mitdenken.
+- Die Grundsätze gelten künftig für alle Planungen (übernommen in `CLAUDE.md`).
 
 ---
 
