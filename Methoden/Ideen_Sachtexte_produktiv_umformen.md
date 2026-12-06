@@ -12,6 +12,7 @@ Stand 5.12. · Gesammelt mit der Lehrkraft nach der Stunde „Weltsprachen als I
 - nur Informationen aus dem Text; erfinden dürfen die Schüler nur Namen und Rollen
 - Fremdwörter schülerfreundlich auf dem AB erklären und im neuen Format erklären lassen
 - erst allein, dann zu zweit (vergleichen, umformulieren, in Rollen lesen)
+- schlank halten (Rückmeldung 6.12.): Arbeitsauftrag mit den wichtigsten Schritten auf einer Folie, geschrieben wird ins Heft – kein eigenes AB
 
 ## Formate
 

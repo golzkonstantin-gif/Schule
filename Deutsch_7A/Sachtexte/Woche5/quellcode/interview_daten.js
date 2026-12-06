@@ -4,6 +4,19 @@
 module.exports = {
   ZIEL: "Ich kann die Informationen aus dem Text „Weltsprachen“ in eigenen Worten als Interview wiedergeben: Der Reporter fragt, der Experte erklärt die drei Theorien und die Fremdwörter.",
   ZIEL_PL: "Potrafię własnymi słowami przedstawić informacje z tekstu „Weltsprachen“ jako wywiad: reporter pyta, ekspert wyjaśnia trzy teorie i trudne słowa obcego pochodzenia.",
+  // Stand 6.12.: kein AB mehr – Arbeitsauftrag auf einer Folie, geschrieben wird ins Heft.
+  AUFTRAG_FOLIE: [
+    "Gib deinem Experten einen Namen mit Titel (Prof. Dr. …).",
+    "Lass den Reporter diese Fragen stellen: Was ist eine Theorie? · Was besagt Theorie 1? · Theorie 2? · * Theorie 3? · * Zum Schluss: Was ist das Wichtigste?",
+    "Antworte als Experte in eigenen Worten – nur mit Informationen aus dem Text. Erkläre die Fremdwörter (Theorie, Amtssprache, Verkehrssprache).",
+    "Prüfe: mindestens 2 gedankliche Brücken (dazu, außerdem, deshalb) · Komma vor dass.",
+  ],
+  AUFTRAG_FOLIE_PL: [
+    "Nadaj ekspertowi imię i nazwisko z tytułem (Prof. Dr. …).",
+    "Reporter zadaje te pytania: Czym jest teoria? · Co mówi teoria 1? · teoria 2? · * teoria 3? · * Na koniec: co jest najważniejsze?",
+    "Jako ekspert odpowiadasz własnymi słowami – tylko informacjami z tekstu. Wyjaśnij wyrazy obce (Theorie, Amtssprache, Verkehrssprache).",
+    "Sprawdź: co najmniej 2 słowa łączące (dazu, außerdem, deshalb) · przecinek przed „dass“.",
+  ],
   AUFTRAG: [
     "Lies das Muster. Gib deinem Experten bei „Mein Interview“ einen Namen – Experten haben meist einen Titel (Prof. Dr. …).",
     "Schreibe das Interview auf Seite 2: Beantworte die Fragen des Reporters in eigenen Worten. Die Inhalte findest du im Text (Z. 12–43). Rechts stehen Wendungen, die du verwenden kannst. Prüfe am Ende mit der Checkliste.",
@@ -30,11 +43,13 @@ module.exports = {
     pl: "Nie przepisuj! Ekspert wyjaśnia własnymi słowami – tak, jak tłumaczysz komuś, kto nie zna tekstu. Słowa fachowe możesz przejąć, całych zdań nie.",
   },
   WORT: [
+    // kurz für die Folie: KURZ
     ["die Theorie", "eine gut begründete Erklärung, die sich Wissenschaftler überlegen, um etwas zu verstehen. Zum selben Thema kann es mehrere Theorien geben. Im Text heißt es auch: ein Denkansatz.", "teoria – dobrze uzasadnione wyjaśnienie naukowców; może być kilka teorii na ten sam temat"],
     ["die Amtssprache", "die Sprache, die ein Staat offiziell benutzt – zum Beispiel für Gesetze, in Ämtern und in der Schule.", "język urzędowy – język, którego państwo oficjalnie używa"],
     ["die Verkehrssprache", "eine Sprache, mit der sich Menschen mit verschiedenen Muttersprachen verständigen.", "język, którym porozumiewają się ludzie o różnych językach ojczystych"],
   ],
-  // Interview S. 2 (Stand 5.12.): Reporterfragen steuern den Inhalt; freie Zeilen; 2–3 Wendungen als Angebot (Randspalte).
+  WORT_KURZ: [["Theorie", "begründete Erklärung von Wissenschaftlern (= Denkansatz)"], ["Amtssprache", "offizielle Sprache eines Staates – für Gesetze, Ämter, Schule"], ["Verkehrssprache", "Sprache, mit der sich Menschen mit verschiedenen Muttersprachen verständigen"]],
+  // (bis 5.12. für das AB genutzt) Interview S. 2 (Stand 5.12.): Reporterfragen steuern den Inhalt; freie Zeilen; 2–3 Wendungen als Angebot (Randspalte).
   // [Abschnitt, Reporterfrage (… = selbst ergänzen), Wendungen, stern, Schreibzeilen, (gedruckter Schlusssatz des Reporters)]
   // Abschluss (Rückmeldung 5.12.): feste Schlussfrage, die eine kurze Zusammenfassung verlangt (Bezug KA 3).
   INTERVIEW: [
@@ -51,5 +66,5 @@ module.exports = {
     ["Vor „dass“ steht immer ein Komma.", "Przed „dass“ zawsze przecinek."],
   ],
   BRUECKEN: [["dazu", "zu diesem Punkt"], ["auch", "zusätzlich"], ["außerdem", "noch etwas anderes"], ["deshalb", "Folge / Grund"]],
-  CHECK: [["Fragen beantwortet?", "Steht in jeder Antwort, wonach der Reporter fragt?"], ["In eigenen Worten?", "Kein Satz aus dem Text abgeschrieben?"], ["Checkliste erfüllt?", "Brücken, Fremdwörter erklärt, Komma vor dass?"]],
+  CHECK: [["Alle Fragen beantwortet?", "Theorie, Theorie 1 und 2 (* 3, * Schluss)"], ["In eigenen Worten?", "Kein Satz abgeschrieben, nur Infos aus dem Text"], ["Brücken und Komma?", "mind. 2 gedankliche Brücken · Komma vor dass"]],
 };
