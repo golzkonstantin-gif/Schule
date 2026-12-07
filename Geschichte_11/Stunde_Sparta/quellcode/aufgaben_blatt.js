@@ -23,7 +23,7 @@ const hinten = [
     P([R("Aufgabe " + (i + 1), { font: "Cambria", bold: true, size: 28, color: C.terra })], { after: 60 }),
     P([R(a, { size: 28, bold: true })], { after: 360 }),
   ]),
-  P("Bearbeiten Sie die Aufgaben im Heft in ganzen Sätzen und belegen Sie mit Zeilenangaben.", { size: 22, italics: true, color: C.muted, after: 240 }),
+  P("Bearbeite die Aufgaben im Heft in ganzen Sätzen und belege mit Zeilenangaben.", { size: 22, italics: true, color: C.muted, after: 240 }),
   P([R("Operatoren", { font: "Cambria", bold: true, size: 24 })], { after: 80, border: { bottom: { style: BorderStyle.SINGLE, size: 8, color: C.terra, space: 2 } } }),
   new Table({ columnWidths: [2200, 7900], width: { size: 10100, type: WidthType.DXA }, rows: OP.map(([o, d]) => new TableRow({ children: [
     new TableCell({ width: { size: 2200, type: WidthType.DXA }, borders: { top: none, bottom: line, left: none, right: none }, margins: { top: 60, bottom: 60, left: 0, right: 80 }, children: [P([R(o, { bold: true, size: 22, color: C.terra })])] }),

@@ -92,6 +92,7 @@ Vorbild: Stunde „Bürgeramt Athen“ (`Geschichte_11/Stunde_Buergeramt_Athen/`
 - **Wenig Unterrichtsgespräch.** Aktivierung über Arbeitsaufträge, Kontrolle über Lösungsfolien, Lösungskarten, Stichproben oder die Schüler selbst.
 - **Aha-Moment einplanen:** Schüler legen sich vorher fest (Abstimmung, Vermutung), die Auflösung überrascht. In Geschichte 11 ist die Daumenabfrage dafür erlaubt (Stand 28.10.): Sie ist eine Vermutung zum Sachverhalt, keine Selbsteinschätzung. Gegenwartsbezüge nur, wenn sie wirklich zum Thema passen.
 - **Keine Rollenspiele** (szenisch, historische Personen spielen), keine „albernen“ Formate (z. B. Zeugnisse für historische Personen).
+- **Die Lehrkraft duzt die Schüler (Stand 7.12.):** Aufträge, Folien und Arbeitsblätter in der Du-/Ihr-Form, auch mit Operatoren („Beschreibe …“, „Erläutere …“, „Beurteile …“). Wörtlich übernommene Klausuraufgaben aus Vorlagen bleiben im Original.
 - **Konkrete Arbeitsaufträge** auf den Folien: nummerierte Schritte, Satzbausteine, Zeitangabe.
 - **Nach jeder Aufgabe eine Lösungsfolie.**
 - **Lösungen nicht auf Schülerkarten** (sonst wird umgedreht); Lösungskarten bleiben am Pult.
