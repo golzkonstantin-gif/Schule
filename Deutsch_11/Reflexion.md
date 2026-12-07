@@ -52,7 +52,7 @@ Diese Punkte ergänzen die allgemeinen Vorlieben in `CLAUDE.md`. Sie stammen aus
 
 **Material**
 - **Präsentationen: Schriftgröße 27 pt**, Überschriften größer. Lieber eine Folie mehr.
-- **Auf jeder Aufgabenfolie Aufgabe und Muster** (Stand 18.11.): oben der Auftrag, unten ein Muster (aus einem anderen Text oder als Satzgerüst, damit die Lösung nicht vorweggenommen wird).
+- **Auf jeder Aufgabenfolie Aufgabe und Muster** (Stand 18.11.; **seit 7.12. nur noch bei neuen Textsorten/Operatoren**): oben der Auftrag, unten ein Muster (aus einem anderen Text oder als Satzgerüst, damit die Lösung nicht vorweggenommen wird).
 - Präsentationen beginnen mit **Verlauf und Lernzielen** (Ich-Sätze), beim Übergang zu einem neuen Teil den Verlauf noch einmal zeigen.
 - Drucke sparen: Arbeitsblätter enthalten möglichst nur den Text. Bei der Kafka-Appell-Stunde wurde ein Arbeitsblatt mit Aufträgen nach dem Muster der Mentorin erprobt (mit Schreiblinien, auch im Kommunikationsquadrat).
 
@@ -218,7 +218,8 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 
 ### Bürgertum im 18. Jahrhundert + Vorträge (Mo 7.12., Doppelstunde) – Rückmeldung
 - **Material:** `Kohlhaas/Buergertum/` (vereinfachter Text nach Scherpe, 5 Fragen formulieren, Partnertausch, Sicherung mit Zeilenbeleg, Zielcheck an der eigenen Rolle).
-- **Rückmeldung (7.12.):** zu **unterfordernd** und zu **zäh**; zu viel Zeit, mehr Tempo und mehr Stoff.
+- **Positiv:** Die SuS wissen jetzt, was der Begriff Bürgertum umfasst.
+- **Rückmeldung der Mentorin (7.12.):** zu **unterfordernd** und zu **zäh**; zu viel Zeit, mehr Tempo und mehr Stoff.
   - Fragen der SuS: W-Fragen und Ja/Nein-Fragen – zu einfach; zu lange bearbeitet.
   - „Fertig? …“-Hinweise streichen – zu einfach für die Oberstufe.
   - **Texte komplexer** (Original statt Vereinfachung), dann **gemeinsam lesen**, **in Teilen aufteilen** (z. B. nach Wand-, Mittel- und Fensterreihe).
@@ -228,7 +229,7 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
   - **Schreibanteil erhöhen** – Schreibzeit ist wertvolle Unterrichtszeit.
   - **Didaktische Vielfalt.**
   - „Beleidige nicht die Intelligenz der Schlauen.“
-- **Einordnung:** Die Planung war zu stark gestützt (vereinfachter Text, Wortleiste, Frageanfänge, Muster, kurze Teilschritte, „Fertig?“) – Muster aus der 7A und die Lehre aus „Vor dem Gesetz“ wurden auf die Oberstufe übertragen. Für Deutsch 11 gilt künftig: Anspruch und Tempo der Oberstufe, Originaltexte gemeinsam erschließen, Operatoren, mehr Schreiben. Übertragung auf andere Klassen: in Klärung mit der Lehrkraft.
+- **Einordnung:** Die Planung war zu stark gestützt (vereinfachter Text, Wortleiste, Frageanfänge, Muster, kurze Teilschritte, „Fertig?“) – Muster aus der 7A und die Lehre aus „Vor dem Gesetz“ wurden auf die Oberstufe übertragen. Für Deutsch 11 gilt künftig: Anspruch und Tempo der Oberstufe, Originaltexte gemeinsam erschließen, Operatoren, mehr Schreiben. Entscheidungen der Lehrkraft (7.12.): schwere Sachtexte in der Oberstufe nicht mehr vereinfachen (gefordert werden; Hilfe = verstehen, was zu tun ist); „Fertig?“-Hinweise, Muster auf jeder Folie und Kleinschrittigkeit in der Oberstufe streichen; Verlaufsfolien bei Phasenwechsel behalten; Arbeit in Reihengruppen erproben. Übertragen auf alle Oberstufenklassen (`Methoden/Planungsgrundsaetze.md`).
 
 ## Hospitationsfeedback (gesammelt)
 

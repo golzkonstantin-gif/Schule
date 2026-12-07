@@ -4,10 +4,23 @@ Hier sammeln sich Erkenntnisse aus Rückmeldungen der Lehrkraft und aus Hospitat
 
 Jeder Eintrag nennt seine Herkunft (Klasse, Datum, Quelle). **Von der Lehrkraft am 6.12. für alle Klassen und Fächer freigegeben.**
 
+## Oberstufe: Anspruch und Tempo (Rückmeldung der Mentorin, D11, 7.12.)
+
+Gilt für alle Oberstufenklassen.
+
+- **Nicht unterfordern** („Beleidige nicht die Intelligenz der Schlauen“): Differenzierung auch nach oben (Zusatzaufgabe im Anforderungsbereich III).
+- **Komplexe Originaltexte**, gemeinsam gelesen und **in Teile aufgeteilt** (z. B. je Sitzreihe ein Abschnitt).
+- **Aufgaben mit Operatoren** aus allen Anforderungsbereichen (zusammenfassen – erläutern – erörtern/beurteilen) statt W- oder Ja/Nein-Fragen; das Ziel vorab klären.
+- **Thema beim Text erfragen,** inhaltliche Punkte von den SuS nennen lassen statt vorgeben.
+- **Schreibanteil erhöhen:** Schreibzeit ist wertvolle Unterrichtszeit. Zusammenfassungen schreiben lassen, auch schrittweise gemeinsam (Teilzusammenfassungen → Gesamtzusammenfassung).
+- **Tempo:** mehr Stoff, knappe Bearbeitungszeiten, weniger und dichtere Phasen.
+- **Didaktische Vielfalt** (Plenum, Reihengruppen, Einzelschreiben, Diskussion).
+- **Keine „Fertig?“-Hinweise** auf Folien und Karten.
+
 ## Stundenaufbau und Moderation
 
 - **Vorwissen in jeder Stunde abprüfen:** Fragen auf der Folie, Antworten an die Tafel – aktiviert viele und zeigt, ob alles verstanden ist. *(D11, Okt.)*
-- **Neue Techniken Schritt für Schritt:** gemeinsam ansehen → allein anwenden → kurz prüfen → erst dann das Nächste. Aufgaben einzeln auf Folien zeigen, nicht alle auf einmal. *(D11, Okt.)*
+- **Neue Techniken Schritt für Schritt:** gemeinsam ansehen → allein anwenden → kurz prüfen → erst dann das Nächste. Aufgaben einzeln auf Folien zeigen, nicht alle auf einmal. *(D11, Okt.)* – **In der Oberstufe nur bei wirklich neuen Techniken; sonst dichter und schneller (7.12.).**
 - **Modell vor dem Schreiben:** Vor jeder Schreibaufgabe einen Beispielsatz gemeinsam formulieren (Lehrkraft denkt laut, Klasse ergänzt). *(D11, Kafka 1)*
 - **Testrückgabe einplanen:** Sie kostet etwa 10 Minuten (Notenschlüssel an der Seitentafel, alle verbessern einen Fehler mit Grün). *(7A, 15.10.)*
 
@@ -24,13 +37,13 @@ Jeder Eintrag nennt seine Herkunft (Klasse, Datum, Quelle). **Von der Lehrkraft 
 - **Muster für literarische Texte:** Kontext zuerst, kurzer Auszug, ein Schwerpunkt, erst die Kernbotschaft, dann die Analyse; Leitfragen zu einzelnen Wörtern; immer ein Transfer. *(Mentorin, D11)*
 - **Vor jeder Analyse das Textverständnis sichern** (z. B. markieren, wer was und wie sagt). *(D11, 17.11. – „Vor dem Gesetz“ scheiterte daran)*
 - **Erklärbeispiele nie aus dem Text, den die Klasse danach untersucht** – sonst steht die Lösung schon auf der Merkfolie. Beispiele aus Sport oder Alltag; nur das Vormachen (Modell) darf eine Textstelle sein, die dann aus der Aufgabe herausgenommen wird. *(D11, 5.11.)*
-- **Schwere Sachtexte vereinfachen:** eigene Fassung „nach …“ (inhaltlich zusammengefasst, nicht abgeschrieben), mit Wortleiste und Zeilennummern, im Blocksatz. *(D11, 6.12.)*
+- **Schwere Sachtexte – Unter- und Mittelstufe:** bei Bedarf eigene, vereinfachte Fassung „nach …“ mit Wortleiste und Zeilennummern, im Blocksatz. **Oberstufe: nicht vereinfachen** – Originaltext, die SuS sollen gefordert werden; die Hilfe liegt darin, dass sie genau verstehen, was sie tun sollen (Aufgabenverständnis, gemeinsames Lesen, Aufteilen in Teile). *(D11, 6.12.; korrigiert nach Rückmeldung der Mentorin 7.12.)*
 - **Zitate aus fremdem Material immer mit dem Original abgleichen.** *(D11)*
 - **Kein Gruppenpuzzle bei schweren Texten,** weil Fehler einzelner Experten weitergegeben werden. Stattdessen stellen Gruppen an der Tafel vor, die anderen ergänzen, die Lehrkraft korrigiert direkt. *(D11)*
 
 ## Präsentation und Folien
 
-- **Auf jeder Aufgabenfolie Aufgabe und Muster:** oben der Auftrag, unten ein Muster – aus einem anderen Text oder als Satzgerüst, damit die Lösung nicht vorweggenommen wird. *(D11, 18.11.)*
+- **Aufgabe und Muster:** oben der Auftrag, unten ein Muster – aus einem anderen Text oder als Satzgerüst, damit die Lösung nicht vorweggenommen wird. *(D11, 18.11.)* – **Oberstufe: Muster nur bei neuen Textsorten oder Operatoren (z. B. erste Erörterung), nicht auf jeder Folie (7.12.).**
 - **Schriftgröße 27 pt,** Überschriften größer; lieber eine Folie mehr. *(D11; für alle Klassen freigegeben 6.12.)*
 - **Lösungen zu Aussagen einzeln aufdecken:** je Aussage eine Folie – erst die Aussage, dann richtig/falsch, dann die Korrektur (falsch) bzw. der Beleg (richtig). *(D11, 29.11.)*
 - **Karten und Arbeitsblätter ansprechend gestalten:** Symbole (als eingebettete Bilder), klare Abschnitte, Platz ausnutzen. *(D11, Rollenkarten, 29.11.)*
