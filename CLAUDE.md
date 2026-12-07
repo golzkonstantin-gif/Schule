@@ -12,6 +12,13 @@ Die übergreifenden Standards unten gelten **für alle Klassen und Fächer** (En
 
 ## Übergreifende Standards (alle Klassen und Fächer)
 
+### Übergreifende Grundsätze aus dem Feedback der Ausbilderin (Stand 6.12., aus Deutsch 11 übernommen 7.12.)
+
+- **Wichtigster Grundsatz – ein Schwerpunkt pro Stunde:** Im Planungskopf ausdrücklich nennen, ob **Wissen** (Inhalt, Fakten, Textverständnis) oder eine **Kompetenz** (Schreiben, Analysieren, Urteilen) im Fokus steht. Ziel, Aufgaben und Zielcheck richten sich nur darauf.
+- **Übergänge moderieren:** Bei jedem Phasenwechsel die Verlaufsfolie mit markiertem Schritt und einem inhaltlichen Gelenksatz (was erreicht ist, wozu der nächste Schritt dient, was am Ende im Heft steht).
+- **Aufgabenverständnis vor jeder Arbeitsphase sichern:** „Was macht ihr als Erstes? Was steht am Ende im Heft?“ – eine Schülerin oder ein Schüler antwortet in eigenen Worten, dann Start.
+- **Bedenken offen ansprechen:** Eigene Bedenken (Zeit, Schwerpunkt, Textschwierigkeit, Sozialform) als Frage an die Lehrkraft stellen, statt sie still selbst zu lösen.
+
 ### Planungsmodell AVIVA und Direkte Instruktion
 
 - **Jede Stunde wird nach AVIVA geplant:** **A**nkommen – **V**orwissen aktivieren – **I**nformieren – **V**erarbeiten – **A**uswerten. Verlauf, Folien (Phasenanzeige) und Handreichung sind danach gegliedert. Alle fünf Phasen kommen in jeder Stunde vor.
@@ -67,6 +74,7 @@ Vorbild: Stunde „Bürgeramt Athen“ (`Geschichte_11/Stunde_Buergeramt_Athen/`
 
 ## Feste Planungsschritte Geschichte 11
 
+- **Anspruch der Oberstufe (Entscheidung der Lehrkraft 7.12., nach der Rückmeldung aus Deutsch 11 „unterfordernd, zu zäh“):** nicht unterfordern. Texte sprachlich auf Oberstufenniveau (Originale oder Darstellungen, keine Unterstufen-Vereinfachung); Aufgaben mit **Operatoren** über die Anforderungsbereiche (beschreiben – erläutern – beurteilen) statt vieler W-Fragen; **schriftlich in ganzen Sätzen** (hoher Schreibanteil, Klausurtraining); mehr Tempo, kürzere Arbeitsphasen; keine „Fertig?“-Zusätze; didaktische Vielfalt (nicht zweimal hintereinander dasselbe Format). Stützen (Satzanfänge, Teillösungen) nur gezielt, wo die Klasse sie nachweislich braucht.
 - **Wissens-Check bei Anwendungsstunden (Rückmeldung 17.11.):** Braucht eine Stunde Wissen aus früheren Stunden (z. B. Urteil über die Kleisthenes-Reformen), wird dieses Wissen zu Beginn aktiv abgerufen und mit Stichproben geprüft. Sitzt es nicht, wird es erst neu aufgebaut, bevor angewendet wird. Eine Zusammenfassung zum Nachlesen oder Satzanfänge ersetzen das Sachwissen nicht.
 - **Begriffs-Check bei jeder Planung:** „Kennen die Schüler die Begriffe und Konzepte, die der Auftrag voraussetzt?“ Jeder noch nicht gesicherte Begriff bekommt eine Begriffsfolie **vor** der Aufgabe, die ihn braucht (Phase Informieren). In der Handreichung die vorausgesetzten Begriffe nennen.
 - **Vormachen (= Modellieren der DI):** Bevor die Gruppen arbeiten, macht die Lehrkraft einen Fall vor der Klasse vor – laut denkend, Schritt für Schritt. Eigene Folie „So geht's – ein Beispiel“, Fall in der Handreichung als Musterlösung.
