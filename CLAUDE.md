@@ -134,6 +134,7 @@ Ausführlich in `Deutsch_11/Reflexion.md` (Grundsätze, Lernstand, Literaturabgl
 - **Rechtschreibung:** Fehlertexte statt langer Diktate; bei Schreibaufgaben eine Schreibhilfe mit **inhaltsunabhängigen** Satzmustern zu den Fehlerquellen (Komma auch ohne „dass“, Großschreibung, das/dass).
 - **Präsentationen in 27 pt**, mit Verlauf und Lernzielen zu Beginn. Arbeitsblätter möglichst nur mit Text; mit Aufträgen nur mit Schreiblinien.
 - **Keine Hausaufgaben.**
+- **Anspruch der Oberstufe (Rückmeldung 7.12.):** nicht unterfordern – komplexe Originaltexte, gemeinsam gelesen und in Teilen (z. B. nach Sitzreihen) erschlossen; Aufgaben mit Operatoren (zusammenfassen, erläutern, erörtern) statt W- oder Ja/Nein-Fragen; mehr Tempo und Stoff, kürzere Bearbeitungszeiten; hoher Schreibanteil (Zusammenfassungen, auch schrittweise gemeinsam); Thema und inhaltliche Punkte von den SuS nennen lassen; didaktische Vielfalt; keine „Fertig?“-Hinweise. Details im Reflexionslog.
 
 ## Gestaltung
 

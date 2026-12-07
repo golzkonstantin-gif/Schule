@@ -216,6 +216,20 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 - **Material Neustart:** `Kafka_Vor_dem_Gesetz/Macht_Ohnmacht/` (Arbeitsblatt leer und Lösung, Präsentation, Spielvorlage, Tafelskript; Quellcode `quellcode/*_macht.js`).
 - **Entscheidungen (17.11.):** Von vorne anfangen (45 Min.). Keine Sinnabschnitte und kein Vorlesen: Die Klasse kennt den Text und wird direkt aktiviert, indem sie die Kommunikation markiert (wer sagt was, wie) – so wird auch die Handlung reaktiviert. Kein eigener Einstieg, direkt in den Text. Nach dem Markieren spielen **zwei Schüler** die Szene vor, damit Macht und Ohnmacht sichtbar werden (Spielvorlage nur mit den Sätzen der beiden Figuren). Markierauftrag: **markieren, wer was sagt; einkreisen, wie sie es sagen.** Beobachtung des Spiels mündlich (kein Bogen auf dem AB, 18.11.); **Korrektur 18.11.: „Warum scheitert die Kommunikation?“ entfällt, stattdessen Bild- und Sachebene** (Figuren: Rolle auf der Bildebene → wofür sie auf der Sachebene stehen); **Stilmittel (18.11.): Wirkung beschreiben und Bezug zur Deutungshypothese (Macht/Ohnmacht) herstellen; keine Parataxe, stattdessen Metapher.** auf dem AB nach der Einleitung erst die Stilmittel, dann „Warum scheitert die Kommunikation?“. Kommunikationsanalyse (Warum scheitert sie? widersprüchliche Aussagen des Türhüters, der Mann fragt nicht, Machtgefälle) schon in dieser Stunde; Erklärbeispiel Trainer/Sportler mit widersprüchlicher Botschaft. Deutungshypothese ohne „weil er sich unterwirft“. Für die Stilmittel **vier bekannte** auswählen.
 
+### Bürgertum im 18. Jahrhundert + Vorträge (Mo 7.12., Doppelstunde) – Rückmeldung
+- **Material:** `Kohlhaas/Buergertum/` (vereinfachter Text nach Scherpe, 5 Fragen formulieren, Partnertausch, Sicherung mit Zeilenbeleg, Zielcheck an der eigenen Rolle).
+- **Rückmeldung (7.12.):** zu **unterfordernd** und zu **zäh**; zu viel Zeit, mehr Tempo und mehr Stoff.
+  - Fragen der SuS: W-Fragen und Ja/Nein-Fragen – zu einfach; zu lange bearbeitet.
+  - „Fertig? …“-Hinweise streichen – zu einfach für die Oberstufe.
+  - **Texte komplexer** (Original statt Vereinfachung), dann **gemeinsam lesen**, **in Teilen aufteilen** (z. B. nach Wand-, Mittel- und Fensterreihe).
+  - **Operatoren** verwenden, Aufgabenformate wie **erläutern, erörtern**; Ziel klären.
+  - **Zusammenfassungen erstellen lassen**; Zusammenfassung nach Schritten **gemeinsam** erstellen.
+  - **Thema beim Text erfragen**, inhaltliche Punkte von den SuS nennen lassen.
+  - **Schreibanteil erhöhen** – Schreibzeit ist wertvolle Unterrichtszeit.
+  - **Didaktische Vielfalt.**
+  - „Beleidige nicht die Intelligenz der Schlauen.“
+- **Einordnung:** Die Planung war zu stark gestützt (vereinfachter Text, Wortleiste, Frageanfänge, Muster, kurze Teilschritte, „Fertig?“) – Muster aus der 7A und die Lehre aus „Vor dem Gesetz“ wurden auf die Oberstufe übertragen. Für Deutsch 11 gilt künftig: Anspruch und Tempo der Oberstufe, Originaltexte gemeinsam erschließen, Operatoren, mehr Schreiben. Übertragung auf andere Klassen: in Klärung mit der Lehrkraft.
+
 ## Hospitationsfeedback (gesammelt)
 
 ### Schriftliches Feedback der Ausbilderin zur Planung „Was ist das für ein Mensch?“ (Kleist-Einstieg, Stand 6.12.; Hospitation am 3.12. entfallen)
