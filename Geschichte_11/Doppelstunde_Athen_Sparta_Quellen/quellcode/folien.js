@@ -74,15 +74,15 @@ verlauf(1, "„Ihr wisst wieder, wie Sparta und Athen aufgebaut waren. Aber wohe
   txt(s, "Tatsache = überprüfbare Angabe (Zahl, Ereignis, Einrichtung)", { x: 0.45, y: 2.65, w: 9.1, h: 0.9 });
   txt(s, "Wertung = Lob, Kritik, Meinung des Verfassers", { x: 0.45, y: 3.55, w: 9.1, h: 0.9 });
   panel(s, "Glaubwürdig ist nicht die ganze Quelle, sondern einzelne Aussagen.", 0.45, 4.45, 9.1, 0.9, { fill: C.sand, line: C.sand, bold: true });
-  num(s); s.addNotes("14–16 Min. Begriffsfolie. „Glaubwürdigkeit ist kein Ja oder Nein für die ganze Quelle. Wir trennen: Tatsachen prüfen wir mit unserem Wissen, Wertungen erklären wir aus der Haltung des Verfassers.“\nPrüffrage: „‚Sparta ist die mächtigste Stadt‘ – Tatsache oder Wertung?“ (eher Wertung/Behauptung; überprüfbar wäre: Sparta führte den Peloponnesischen Bund)."); }
+  num(s); s.addNotes("14–16 Min. Begriffsfolie. „Glaubwürdigkeit ist kein Ja oder Nein für die ganze Quelle. Wir trennen: Tatsachen prüfen wir am Sparta- bzw. Athen-Text der letzten Stunden, Wertungen erklären wir aus der Haltung des Verfassers.“\nPrüffrage: „‚Sparta ist die mächtigste Stadt‘ – Tatsache oder Wertung?“ (eher Wertung/Behauptung; überprüfbar wäre: Sparta führte den Peloponnesischen Bund)."); }
 // 10 TATTEA als Werkzeug
 { const s = slide(); title(s, "TATTEA ist das Werkzeug", 2); tag(s, "Werkzeug");
-  [["Autor", "→ Haltung?"], ["Entstehungszeit", "→ Abstand?"], ["Textsorte, Adressat", "→ Absicht?"], ["Tatsache oder Wertung?", "→ mit Wissen prüfen"]].forEach(([a, b], i) => {
+  [["Autor", "→ Haltung?"], ["Entstehungszeit", "→ Abstand?"], ["Textsorte, Adressat", "→ Absicht?"], ["Tatsache oder Wertung?", "→ im Text belegt?"]].forEach(([a, b], i) => {
     const y = 1.3 + i * 0.98;
     s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 0.45, y, w: 9.1, h: 0.85, rectRadius: 0.06, fill: { color: i === 3 ? C.dark : C.sand }, line: { color: i === 3 ? C.dark : C.sand } });
     txt(s, a, { x: 0.65, y, w: 4.9, h: 0.85, bold: true, valign: "middle", color: i === 3 ? C.gold : C.terra });
     txt(s, b, { x: 5.55, y, w: 3.9, h: 0.85, valign: "middle", bold: true, color: i === 3 ? C.white : C.dark }); });
-  num(s); s.addNotes("16–18 Min. „TATTEA kennt ihr aus der Einleitung. Heute seht ihr: Es ist auch das Werkzeug für das Sachurteil.“\nAutor → Bewunderer, Gegner oder Prüfer? · Entstehungszeit → Augenzeuge oder aus zweiter Hand? · Textsorte/Adressat → loben, abwerten oder erklären? · Dann: Tatsachen mit unserem Wissen prüfen, Wertungen aus der Haltung erklären.\nMerksatz: „TATTEA ist nicht nur die Einleitung – es ist das Werkzeug für das Sachurteil.“"); }
+  num(s); s.addNotes("16–18 Min. „TATTEA kennt ihr aus der Einleitung. Heute seht ihr: Es ist auch das Werkzeug für das Sachurteil.“\nAutor → Bewunderer, Gegner oder Prüfer? · Entstehungszeit → Augenzeuge oder aus zweiter Hand? · Textsorte/Adressat → loben, abwerten oder erklären? · Dann: Tatsachen im Sparta- bzw. Athen-Text nachprüfen, Wertungen aus der Haltung erklären.\nMerksatz: „TATTEA ist nicht nur die Einleitung – es ist das Werkzeug für das Sachurteil.“"); }
 // 11–12 Modell: Stellen
 [["stelle1", "Stelle 1"], ["stelle2", "Stelle 2"]].forEach(([key, lab]) => {
   const [z, t] = D.modell[key];

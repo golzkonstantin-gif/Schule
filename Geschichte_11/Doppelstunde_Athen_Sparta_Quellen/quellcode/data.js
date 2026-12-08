@@ -63,7 +63,7 @@ const QUELLEN = {
       "(1271a) Auch die Speisegemeinschaften sind nicht gut geregelt. […] Viele sind ganz arm und können den Beitrag nicht aufbringen. Nach altem Brauch aber gilt: Wer ihn nicht zahlen kann, hat keinen Anteil am Bürgerrecht. […]",
       "(1271b) Die ganze Ordnung der Gesetze ist auf einen Teil der Tugend ausgerichtet, die kriegerische, denn sie ist nützlich, um zu herrschen. Deshalb blieben die Spartaner stark, solange sie Krieg führten. Sie gingen aber zugrunde, als sie die Herrschaft gewonnen hatten, weil sie nicht verstanden, Muße zu haben, und keine andere Übung kannten, die wichtiger wäre als der Krieg.",
     ],
-    leitfrage: "Warum ging Sparta nach Aristoteles zugrunde – und passt das zu unserem Wissen?",
+    leitfrage: "Warum ging Sparta nach Aristoteles zugrunde – und welche seiner Angaben bestätigt unser Sparta-Text?",
     bild: "von Sparta",
   },
 };
@@ -85,22 +85,22 @@ const loesung = {
   A: [
     `Sparta ist trotz weniger Einwohner die mächtigste Stadt Griechenlands (${Z("A", "Als ich einmal", "nicht mehr")}); Grund sind die Gesetze des „überaus weisen“ Lykurg. Staatliche Erziehung mit Aufseher, Strafen und Peitschenträgern erzeugt Gehorsam (${Z("A", "Lykurg dagegen", "großem Gehorsam")}); Abhärtung durch Barfußgehen, ein Gewand, Hunger und erlaubtes Stehlen (${Z("A", "Statt die Füße", "schlecht gestohlen")}) – positiv, als Gegenbild zu den „verweichlichten“ übrigen Griechen. Aber: Heute verfallen die Gesetze, manche brüsten sich mit Gold (${Z("A", "Wenn mich aber", "Lykurg gehorchen")}).`,
     "Autor: Athener, aber Bewunderer und Nutznießer Spartas (Landgut, Söhne in Sparta erzogen, gegen Athen gekämpft) → parteiisch für Sparta. Entstehungszeit: um 380 v. Chr., Zeitgenosse, kannte Sparta aus eigener Anschauung → geringer Abstand. Textsorte/Adressat: Lobschrift auf die spartanische Verfassung für griechische Leser → will Lykurgs Ordnung als Vorbild zeigen.",
-    `Glaubwürdig sind die Tatsachen zur Erziehung (Aufsicht, Strafen, Abhärtung): Er war Augenzeuge, und sie passen zu unserem Wissen über die agoge. Nicht glaubwürdig sind die Wertungen („glücklich“, „überaus weise“, „verweichlichen“ – ${Z("A", "bewundere ich")}). Für ihn spricht, dass er den Verfall selbst zugibt (Kap. 14). Gegen ihn spricht, was er verschweigt: Die Heloten, auf deren Arbeit alles beruht, kommen nicht vor. → Für Sachinformationen brauchbar, als Bewertung parteiisch.`,
+    `Glaubwürdig sind die Tatsachen zur Erziehung (Aufsicht, Strafen, Abhärtung): Er war Augenzeuge, und der Sparta-Text bestätigt sie (agoge, Z. 33f.). Nicht glaubwürdig sind die Wertungen („glücklich“, „überaus weise“, „verweichlichen“ – ${Z("A", "bewundere ich")}). Für ihn spricht, dass er den Verfall selbst zugibt (Kap. 14). Gegen ihn spricht, was er verschweigt: Die Heloten, auf deren Arbeit alles beruht, kommen nicht vor. → Für Sachinformationen brauchbar, als Bewertung parteiisch.`,
   ],
   B: [
     `Über Lykurg ist nichts sicher (${Z("B", "Über den Gesetzgeber", "in der er lebte")}). Sparta erscheint als harter Staat: Neugeborene werden von den Ältesten geprüft, schwache ausgesetzt (${Z("B", "Ein neugeborenes Kind", "noch der Stadt")}); Erziehung zu Gehorsam, Ausdauer und Kampf, kaum Bildung (${Z("B", "Lesen und Schreiben", "im Kampf zu siegen")}); Krypteia: junge Männer töten nachts Heloten (${Z("B", "Sie war von folgender Art", "den sie ergriffen")}); „der Freie am freiesten, der Sklave am meisten Sklave“ (${Z("B", "Deshalb sagen manche")}). Lykurg selbst erscheint gerecht.`,
     `Autor: Grieche der Römerzeit, Priester in Delphi, Bewunderer Lykurgs. Entstehungszeit: um 100 n. Chr., rund 500 Jahre nach Spartas Blütezeit → großer Abstand, nur aus zweiter Hand (beruft sich auf Aristoteles, ${Z("B", "wie Aristoteles berichtet")}; gibt Unsicherheit selbst zu). Textsorte: Lebensbeschreibung eines berühmten Mannes → will Lykurg als großen, gerechten Gesetzgeber zeigen und Grausamkeit von ihm fernhalten (${Z("B", "Ich aber glaube nicht", "gegen sie erhoben")}).`,
-    "Glaubwürdig ist, was er aus älteren Quellen übernimmt: Krypteia und harte Erziehung (gestützt auf Aristoteles; passt zur jährlichen Kriegserklärung der Ephoren an die Heloten aus der Sparta-Stunde). Nicht glaubwürdig ist seine eigene Wertung, Lykurg sei nicht verantwortlich und die Spartiaten seien „erst später“ grausam geworden: eine Vermutung ohne Beleg, mit der Absicht, Lykurg zu entlasten. → Großer Abstand und Bewunderung: nur mit Vorsicht, am besten im Abgleich mit älteren Quellen nutzen.",
+    "Glaubwürdig ist, was er aus älteren Quellen übernimmt: Krypteia und harte Erziehung (gestützt auf Aristoteles; der Sparta-Text bestätigt die jährliche Kriegserklärung der Ephoren an die Heloten, Z. 17f.). Nicht glaubwürdig ist seine eigene Wertung, Lykurg sei nicht verantwortlich und die Spartiaten seien „erst später“ grausam geworden: eine Vermutung ohne Beleg, mit der Absicht, Lykurg zu entlasten. → Großer Abstand und Bewunderung: nur mit Vorsicht, am besten im Abgleich mit älteren Quellen nutzen.",
   ],
   C: [
     `Athen: Demokratie als Vorbild für andere, Gleichheit vor dem Gesetz, Ämter nach Tüchtigkeit statt Herkunft, auch Arme können mitwirken (${Z("C", "Wir leben unter", "daran gehindert")}); Freiheit und Toleranz im Alltag (${Z("C", "Frei leben wir", "was ihm gefällt")}); offene Stadt, „Schule Griechenlands“ (${Z("C", "Zusammenfassend")}). Sparta (indirekt, „jene“): weist Fremde aus, erzieht durch mühsamen Drill, braucht für Angriffe alle Verbündeten (${Z("C", "Auch in der Vorbereitung", "Land der anderen ein")}).`,
     `Autor: Thukydides, Athener und Feldherr, Zeitgenosse; Redner Perikles, führender Politiker Athens. Entstehungszeit: 431/30 v. Chr., im ersten Kriegsjahr gegen Sparta; den Wortlaut hat Thukydides selbst gestaltet (${Z("C", "Thukydides über die Reden", "tatsächlich Gesagten gehalten")}). Textsorte/Adressat: Trauer- und Lobrede vor athenischen Bürgern → Mut machen, Athen überhöhen, Sparta als Gegenbild abwerten.`,
-    "Glaubwürdig sind die Tatsachen über Sparta (Fremdenausweisung, harte Erziehung) – sie passen zu unserem Wissen aus der Sparta-Stunde – und über Athen (auch Arme in Ämtern, Diäten). Nicht glaubwürdig als Beschreibung sind die Wertungen („Vorbild“, „Schule Griechenlands“, „ungezwungen und doch mutig“): Selbstlob im Krieg. Verschwiegen wird, dass Frauen, Sklaven und Metöken ausgeschlossen waren. Zudem ist der Wortlaut nicht gesichert. → Aufschlussreich für das Selbstbild Athens, als Bild Spartas einseitig.",
+    "Glaubwürdig sind die Tatsachen über Sparta (Fremdenausweisung, harte Erziehung) – der Sparta-Text bestätigt sie (Z. 22f., 33f.) – und über Athen (auch Arme in Ämtern; der Athen-Text bestätigt die Diäten, Z. 15f., 25f.). Nicht glaubwürdig als Beschreibung sind die Wertungen („Vorbild“, „Schule Griechenlands“, „ungezwungen und doch mutig“): Selbstlob im Krieg. Verschwiegen wird, dass Frauen, Sklaven und Metöken ausgeschlossen waren (Athen-Text, Z. 4f.). Zudem ist der Wortlaut nicht gesichert. → Aufschlussreich für das Selbstbild Athens, als Bild Spartas einseitig.",
   ],
   D: [
     `Sparta mit schweren Mängeln: Heloten als ständige Gefahr (${Z("D", "Denn die Heloten", "deren Unglück")}); Besitz sehr ungleich, Land in den Händen weniger, zwei Fünftel gehören Frauen, nicht einmal 1000 Spartiaten → Untergang durch Männermangel (${Z("D", "Die einen besitzen", "zugrunde gegangen")}); Ephoren oft arm und bestechlich (${Z("D", "Schlecht geregelt", "bestechlich sind")}); wer den Beitrag zur Speisegemeinschaft nicht zahlt, verliert das Bürgerrecht (${Z("D", "Viele sind ganz arm", "am Bürgerrecht")}); einseitig auf Krieg ausgerichtet (${Z("D", "Die ganze Ordnung", "als der Krieg")}).`,
     "Autor: Philosoph, kein athenischer Bürger, weder Partei Athens noch Spartas; sammelte über 150 Verfassungen. Entstehungszeit: um 330 v. Chr., nach Spartas Niederlage 371 → Rückblick, kennt den Ausgang. Textsorte/Adressat: wissenschaftliche Abhandlung über die beste Verfassung für Schüler und Gelehrte → prüfen und Ursachen erklären, nicht loben.",
-    "Glaubwürdig: konkrete Zahlen und Tatsachen (Heloten-Aufstände, wenige Spartiaten, Verlust des Bürgerrechts bei fehlendem Beitrag, Land im Besitz von Frauen) – sie passen zu unserem Wissen aus der Sparta-Stunde. Die Wertungen („schlecht geregelt“, „nicht verstanden, Muße zu haben“) sind begründet, aber Urteile eines Kritikers aus der Rückschau, die den Niedergang kennt. → Vergleichsweise die glaubwürdigste Quelle, aber nicht neutral: Er sucht Fehler, um die beste Verfassung zu finden.",
+    "Glaubwürdig: konkrete Zahlen und Tatsachen (Heloten-Aufstände, wenige Spartiaten, Verlust des Bürgerrechts bei fehlendem Beitrag, Land im Besitz von Frauen) – der Sparta-Text bestätigt sie (Heloten als Bedrohung Z. 16–18, Verlust des Bürgerrechts Z. 36f., Frauen mit Landbesitz Z. 41). Die Wertungen („schlecht geregelt“, „nicht verstanden, Muße zu haben“) sind begründet, aber Urteile eines Kritikers aus der Rückschau, die den Niedergang kennt. → Vergleichsweise die glaubwürdigste Quelle, aber nicht neutral: Er sucht Fehler, um die beste Verfassung zu finden.",
   ],
 };
 
@@ -121,15 +121,15 @@ module.exports = {
     ["Autor", "Haltung?", "Bewunderer, Gegner oder Prüfer?"],
     ["Entstehungszeit und -ort", "Abstand?", "Augenzeuge oder aus zweiter Hand?"],
     ["Textsorte und Adressat", "Absicht?", "loben, abwerten oder erklären?"],
-    ["+ Tatsache oder Wertung?", "", "Tatsache prüfen mit unserem Wissen"],
+    ["+ Tatsache oder Wertung?", "", "Tatsache im Sparta- bzw. Athen-Text nachprüfen"],
   ],
   aufgaben: [
     ["beschreiben", "wiedergeben, was im Text steht – geordnet, mit Zeilen, noch ohne eigene Meinung",
       k => `Beschreibe, welches Bild der Verfasser ${QUELLEN[k].bild} zeichnet.`],
     ["erläutern", "Zusammenhänge erklären: Warum schreibt er so? Nutze die Einleitung.",
       () => "Erläutere, wie Haltung, Abstand und Absicht des Verfassers dieses Bild prägen (TATTEA: Autor – Entstehungszeit – Textsorte und Adressat)."],
-    ["beurteilen", "begründet entscheiden – mit Beleg aus dem Text und aus deinem Sachwissen",
-      () => "Beurteile die Glaubwürdigkeit der Quelle (Sachurteil, Schritt 4a): Was ist Tatsache, was Wertung? Prüfe mit deinem Wissen über Sparta und Athen."],
+    ["beurteilen", "begründet entscheiden – mit Beleg aus der Quelle und aus dem Sparta- bzw. Athen-Text",
+      () => "Beurteile die Glaubwürdigkeit der Quelle (Sachurteil, Schritt 4a): Trenne Tatsachen und Wertungen. Prüfe jede Tatsache: Steht sie auch im Sparta-Text der letzten Stunde (bei Athen: im Athen-Text)?"],
   ],
   // Modell an Pseudo-Xenophon (bekannt aus der Probeklausur; Zeilen wie auf dem Quellenblatt dort)
   modell: {
@@ -140,12 +140,12 @@ module.exports = {
       ["Autor", "ein Adliger und Gegner der Demokratie – kein neutraler Zeuge."],
       ["Entstehungszeit", "zur Zeit des Perikles in Athen – er kennt die Demokratie aus eigener Anschauung."],
       ["Textsorte", "politische Streitschrift – er will die Demokratie schlechtmachen."],
-      ["Tatsache", "Das Volk rudert die Schiffe (Z. 5–8). Das gibt er gegen seine eigene Absicht zu, und es passt zu unserem Wissen über die Theten. Das glaube ich ihm."],
-      ["Wertung", "„Das Volk ist ungebildet und gemein“ (Z. 21–25) – seine Meinung, die zu seiner Absicht passt. Das glaube ich ihm nicht."],
+      ["Tatsache", "Das Volk rudert die Schiffe (Z. 5–8): gegen seine Absicht zugegeben, und die Theten waren Ruderer. → glaubwürdig"],
+      ["Wertung", "„Das Volk ist ungebildet und gemein“ (Z. 21–25): passt zu seiner Absicht. → nicht glaubwürdig"],
     ],
     urteil: [
       "Der Verfasser ist ein adliger Gegner der Demokratie, der zur Zeit des Perikles in Athen schreibt. Er kennt die Demokratie also aus eigener Anschauung, ist aber parteiisch.",
-      "Glaubwürdig ist, was er gegen seine eigene Absicht zugibt: Das Volk rudert die Schiffe und verschafft Athen seine Macht (Z. 5–8). Das passt zu unserem Wissen über die Theten in der Flotte.",
+      "Glaubwürdig ist, was er gegen seine eigene Absicht zugibt: Das Volk rudert die Schiffe und verschafft Athen seine Macht (Z. 5–8). Das stimmt mit dem überein, was wir über die Theten wissen: Sie dienten als Ruderer in der Flotte.",
       "Nicht glaubwürdig sind seine Wertungen, das Volk sei ungebildet und gemein (Z. 21–25), denn er will die Demokratie schlechtmachen. Für Tatsachen ist die Quelle also brauchbar, für Bewertungen nicht.",
     ],
     warnung: "Parteiisch heißt nicht wertlos: Auch ein Gegner liefert brauchbare Tatsachen.",
@@ -157,10 +157,10 @@ module.exports = {
   ],
   // Tafelbild / Lösung der Stammgruppen-Tabelle (kurz)
   tafel: {
-    A: ["Athener, Bewunderer Spartas · Augenzeuge · Lobschrift", "streng, gehorsam, abgehärtet – Vorbild; heute Verfall", "Erziehung ✓ (Augenzeuge, passt zur agoge) · Lob ✗ · Heloten fehlen"],
-    B: ["Grieche der Römerzeit · 500 Jahre später, zweite Hand · Biografie", "Aussetzung, Drill, Krypteia – Lykurg aber gerecht", "Krypteia ✓ (nach Aristoteles, passt zur Kriegserklärung) · Entlastung Lykurgs ✗ (Vermutung)"],
+    A: ["Athener, Bewunderer Spartas · Augenzeuge · Lobschrift", "streng, gehorsam, abgehärtet – Vorbild; heute Verfall", "Erziehung ✓ (Augenzeuge, Sparta-Text Z. 33f.) · Lob ✗ · Heloten fehlen"],
+    B: ["Grieche der Römerzeit · 500 Jahre später, zweite Hand · Biografie", "Aussetzung, Drill, Krypteia – Lykurg aber gerecht", "Krypteia ✓ (nach Aristoteles; Kriegserklärung im Sparta-Text Z. 17f.) · Entlastung Lykurgs ✗ (Vermutung)"],
     C: ["Athener im Krieg · Rede, Wortlaut von Thukydides · Lobrede", "Athen offen, frei, gleich; Sparta abgeschottet, Drill", "Fakten zu Sparta ✓ · Selbstlob ✗ · Ausgeschlossene verschwiegen"],
-    D: ["Philosoph, kein Athener · Rückblick nach 371 · Abhandlung", "ungleich, Männermangel, Heloten-Gefahr, nur Krieg", "Zahlen, Gründe ✓ (passt zu „keine Gleichheit“) · Kritiker aus Rückschau"],
+    D: ["Philosoph, kein Athener · Rückblick nach 371 · Abhandlung", "ungleich, Männermangel, Heloten-Gefahr, nur Krieg", "Zahlen, Gründe ✓ (Sparta-Text Z. 16–18, 36f., 41) · Kritiker aus Rückschau"],
   },
   stolpersteine: {
     A: ["„Er war dabei, also stimmt alles.“ → Augenzeuge heißt nicht neutral: Er ist Nutznießer Spartas.", "„Ein Athener ist gegen Sparta.“ → Einleitung lesen: verbannt, Landgut von Sparta.", "Übersehen, was fehlt: Die Heloten kommen nicht vor."],
@@ -171,8 +171,8 @@ module.exports = {
   hilfen: {
     A: [`Lies ${Z("A", "Wenn mich aber", "Lykurg gehorchen")}: Was gibt er hier zu?`, "Wem hat Xenophon sein Landgut zu verdanken – und was folgt daraus für sein Lob?", "„Glaubwürdig ist …, weil er Augenzeuge war; nicht glaubwürdig ist …, weil …“"],
     B: [`Lies ${Z("B", "Über den Gesetzgeber", "in der er lebte")} und ${Z("B", "Ich aber glaube nicht", "gegen sie erhoben")}.`, "Was weiß Plutarch sicher – und was vermutet er nur? Woran erkennst du das?", "„Plutarch übernimmt …; seine eigene Vermutung, dass …, ist nicht belegt, weil …“"],
-    C: [`Lies ${Z("C", "Thukydides über die Reden", "tatsächlich Gesagten gehalten")} und ${Z("C", "Auch in der Vorbereitung", "Land der anderen ein")}.`, "Vor wem spricht Perikles – und was will er bei den Trauernden erreichen?", "„Über Sparta glaubwürdig ist …, weil es zu unserem Wissen passt; als Wertung zu sehen ist …, weil …“"],
-    D: [`Lies ${Z("D", "Die einen besitzen", "zugrunde gegangen")}.`, "Welche seiner Aussagen kannst du mit deinem Wissen aus der Sparta-Stunde bestätigen?", "„Glaubwürdig sind seine Angaben zu …, weil …; dennoch ist er nicht neutral, weil …“"],
+    C: [`Lies ${Z("C", "Thukydides über die Reden", "tatsächlich Gesagten gehalten")} und ${Z("C", "Auch in der Vorbereitung", "Land der anderen ein")}.`, "Vor wem spricht Perikles – und was will er bei den Trauernden erreichen?", "„Über Sparta glaubwürdig ist …, weil es auch im Sparta-Text steht (Z. …); als Wertung zu sehen ist …, weil …“"],
+    D: [`Lies ${Z("D", "Die einen besitzen", "zugrunde gegangen")}.`, "Lege den Sparta-Text daneben: Welche Angaben findest du dort wieder (Heloten, Speisegemeinschaft, Frauen)?", "„Glaubwürdig sind seine Angaben zu …, weil …; dennoch ist er nicht neutral, weil …“"],
   },
   check: "Was an deiner Quelle ist glaubwürdig, was nicht – und warum?",
   aha: [

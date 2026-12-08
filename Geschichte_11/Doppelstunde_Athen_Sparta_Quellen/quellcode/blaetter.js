@@ -20,7 +20,7 @@ function karte(k, W) {
     P([R("Leitfrage: ", { bold: true, size: 21, color: C.terra }), R(q.leitfrage, { bold: true, size: 21 })], { fill: C.sand, after: 100 }),
     P([R("1  Lies die Quelle allein und markiere (7 Min.): ", { bold: true, size: 19 }), R("unterstreichen", { size: 19, underline: {} }), R(" = Aussage " + q.bild + "  ·  ", { size: 19 }),
       R("Wellenlinie", { size: 19, underline: { type: "wave" } }), R(" = Wertung des Verfassers.", { size: 19 })], { after: 40 }),
-    P([R("2  Füllt die Karte zu viert aus: Stichworte mit Zeilenangaben (9 Min.).", { bold: true, size: 19 })], { after: 100 }),
+    P([R("2  Füllt die Karte zu viert aus: Stichworte mit Zeilenangaben (9 Min.). Legt dazu " + (k === "C" ? "den Sparta-Text und den Athen-Text" : "den Sparta-Text") + " der letzten Stunden daneben.", { bold: true, size: 19 })], { after: 100 }),
   ];
   D.aufgaben.forEach(([op, , f], i) => {
     out.push(P([R(String.fromCharCode(97 + i) + ")  ", { bold: true, size: 19, color: C.terra }), R(f(k), { size: 19, bold: true })], { after: 20, before: 40 }));
