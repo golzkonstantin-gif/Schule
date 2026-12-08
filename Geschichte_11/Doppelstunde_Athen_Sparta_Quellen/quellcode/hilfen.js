@@ -8,7 +8,7 @@ const W = 9638;
 const children = [
   p("GESCHICHTE · KLASSE 11 · HILFEBLATT – NUR FÜR DIE LEHRKRAFT", { size: 16, bold: true, color: C.terra }),
   new Paragraph({ children: [new TextRun({ text: D.titel, font: "Cambria", bold: true, size: 32, color: C.dark })], spacing: { after: 80 } }),
-  p("**Expertencheck (nach 18 Min., je Gruppe ca. 1 Min.):** „" + D.check + "“ – eine Person fragen, nicht die stärkste; bei B und D die Person, die später allein in Stammgruppe 3 geht. Erst wechseln, wenn die Antwort Tatsache und Wertung trennt und einen Grund nennt.", { size: 19, after: 60 }),
+  p("**Check in der Einzelarbeit (beim Umhergehen, zuerst B und D):** „" + D.check + "“ – jeden B- und D-Leser einmal fragen, A und C stichprobenartig. Gut ist die Antwort, wenn sie Tatsache und Wertung trennt und einen Grund nennt; sonst gestufte Hilfe.", { size: 19, after: 60 }),
   p("**Gestufte Hilfen** (beim Umhergehen, nur bei Bedarf, von oben nach unten): 1 Fundstelle → 2 Impuls → 3 Satzanfang.", { size: 19, after: 60 }),
 ];
 Object.entries(D.QUELLEN).forEach(([k, q], idx) => {

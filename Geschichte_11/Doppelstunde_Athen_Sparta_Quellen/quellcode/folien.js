@@ -41,13 +41,13 @@ function phase(nr, name, k, zeit, schritte, amEnde, danach, notes) {
   txt(s, [{ text: "Am Ende: ", options: { bold: true, color: C.terra } }, { text: amEnde }], { x: 0.45, y: 3.85, w: 9.1, h: 0.5, valign: "middle" });
   panel(s, "Danach: " + danach, 0.45, 4.45, 9.1, 0.8, { fill: C.dark, line: C.dark, color: C.gold, bold: true });
   num(s); s.addNotes(notes); return s; }
-const PHASEN = ["Wissen prüfen", "Werkzeug", "Experten", "Stammgruppe", "Auswerten"];
+const PHASEN = ["Wissen prüfen", "Werkzeug", "Allein", "Gruppe", "Auswerten"];
 
 // 1 Ziel und Ablauf
 { const s = slide(); aviva(s, 0);
   txt(s, D.titel, { x: 0.45, y: 0.15, w: 6.6, h: 1.05, fontSize: TITLE, bold: true, fontFace: H, valign: "middle" });
   txt(s, D.ziel, { x: 0.45, y: 1.3, w: 9.1, h: 0.95, bold: true, color: C.terra, valign: "middle" });
-  [["Wissen prüfen", "7"], ["Werkzeug: TATTEA", "9"], ["Experten: eine Quelle", "22"], ["Stammgruppe: Urteil", "22"], ["Auswerten: dein Rat", "27"]].forEach(([t, m], i) => {
+  [["Wissen prüfen", "7"], ["Werkzeug: TATTEA", "9"], ["Allein: eine Quelle prüfen", "18"], ["Gruppe: gemeinsames Urteil", "25"], ["Auswerten: dein Rat", "28"]].forEach(([t, m], i) => {
     const y = 2.4 + i * 0.58;
     s.addText(String(i + 1), { isTextBox: true, shape: pres.shapes.OVAL, x: 0.45, y: y + 0.02, w: 0.5, h: 0.5, fill: { color: C.terra }, color: C.white, fontFace: H, fontSize: MIN, bold: true, align: "center", valign: "middle", margin: 0 });
     txt(s, t, { x: 1.1, y, w: 6.5, h: 0.55, valign: "middle" });
@@ -66,7 +66,7 @@ phase(1, PHASEN[0], 1, "allein · 7 Min.",
 // 4 Phase 2
 phase(2, PHASEN[1], 2, "alle · 9 Min.",
   ["Stimme ab: Wer lobt Sparta wohl am meisten?", "Hör zu: So prüft TATTEA die Glaubwürdigkeit.", "Beantworte die Prüffragen."],
-  "Musterurteil zu Pseudo-Xenophon", "Expertengruppen A–D prüfen je eine Quelle",
+  "Musterurteil zu Pseudo-Xenophon", "Jeder prüft allein eine Quelle",
   "10–11 Min. Daumenabfrage mit drei Möglichkeiten: ein Athener – ein Philosoph – ein Grieche 500 Jahre später. Strichliste an der Tafel, nicht auflösen.");
 // 5 TATTEA
 { const s = slide(); title(s, "TATTEA ist das Werkzeug", 2); tag(s, "Werkzeug");
@@ -89,10 +89,10 @@ phase(2, PHASEN[1], 2, "alle · 9 Min.",
   num(s); s.addNotes("15–18 Min. „Genau so – in zwei bis drei ganzen Sätzen – schreibt ihr Aufgabe c auf eurer Expertenkarte.“\nPrüffragen mit Stichproben (je zwei Schüler, neutral reagieren):\n" + D.pruef.map((x, i) => (i + 1) + ") " + x[0] + " → " + x[1]).join("\n") + "\nDann Gruppen nennen (Handreichung) – Gelenksatz: „Jetzt prüft jede Gruppe selbst eine Quelle über Sparta oder Athen.“"); }
 
 // 8 Phase 3
-{ const s = phase(3, PHASEN[2], 3, "Gruppe · 22 Min.",
-  ["Setz dich an den Tisch deiner Gruppe A–D.", "Lies allein und markiere. (7 Min.)", "Füllt zu viert die Expertenkarte aus. (11 Min.)", "Expertencheck: Ich frage eine Person. (4 Min.)"],
-  "Expertenkarte, c) in ganzen Sätzen", "Stammgruppe – du stellst deine Quelle vor",
-  "19–41 Min. Quellenblätter und Expertenkarten liegen auf den Tischen. Aufgabenverständnis: „Was macht ihr als Erstes? Was habt ihr am Ende?“ – eine Person antwortet.\nMarkieren: unterstreichen = Aussage über Sparta/Athen, Wellenlinie = Wertung (steht auf der Karte).\nDann die nächste Folie (Operatoren) – je Operator ein Satz.\nUmhergehen mit dem Hilfeblatt. Nach 18 Min. Expertencheck: „" + D.check + "“ – bei B und D die Person, die allein in Stammgruppe 3 geht."); }
+{ const s = phase(3, PHASEN[2], 3, "allein · 18 Min.",
+  ["Lies deine Quelle allein und markiere. (7 Min.)", "Fülle allein die Expertenkarte aus. (11 Min.)"],
+  "Expertenkarte, c) in ganzen Sätzen", "In deiner Gruppe stellst du deine Quelle vor",
+  "19–37 Min. Die Schüler sitzen von Anfang an an den drei Gruppentischen; jeder hat seine eigene Quelle (Verteilung: Handreichung). Aufgabenverständnis: „Was macht ihr als Erstes? Was habt ihr am Ende?“ – eine Person antwortet.\nMarkieren: unterstreichen = Aussage über Sparta/Athen, Wellenlinie = Wertung (steht auf der Karte).\nDann die nächste Folie (Operatoren) – je Operator ein Satz.\nEinzelarbeit: Es wird nicht gesprochen. Die Doppelbesetzungen (B bzw. D am selben Tisch) dürfen sich ab Aufgabe c kurz flüsternd abstimmen.\nUmhergehen mit dem Hilfeblatt – zuerst zu B und D (schwerste Texte). Kurzer Check bei jedem B- und D-Leser: „" + D.check + "“"); }
 // 9 Operatoren
 { const s = slide(); title(s, "Die drei Aufgaben", 3); tag(s, "Operatoren", C.sand, C.dark);
   [["a) beschreiben", "wiedergeben, was im Text steht"], ["b) erläutern", "erklären, warum er so schreibt"], ["c) beurteilen", "begründet entscheiden: glaubwürdig?"]].forEach(([a, b], i) => {
@@ -103,16 +103,16 @@ phase(2, PHASEN[1], 2, "alle · 9 Min.",
   num(s); s.addNotes("„a) Beschreiben: Was steht im Text? Noch keine Meinung – Stichworte mit Zeilen.“ Warnung: nicht nacherzählen, sondern das Bild ordnen.\n„b) Erläutern: Warum schreibt er so? Die Antwort steckt in der Einleitung – Autor, Zeit, Textsorte.“ Warnung: Lebensdaten mit dem Bild verbinden (‚weil er … ist, …‘).\n„c) Beurteilen: Ihr entscheidet – mit Grund, in ganzen Sätzen, wie im Muster.“ Warnung: nicht die ganze Quelle, sondern einzelne Aussagen beurteilen."); }
 
 // 10 Phase 4
-phase(4, PHASEN[3], 3, "Gruppe · 22 Min.",
-  ["Wechsle in deine Stammgruppe 1, 2 oder 3.", "Stellt eure Quellen vor (je 2 Min.).", "Füllt dabei alle die Tabelle aus.", "Beurteilt die Aussage auf der nächsten Folie."],
+phase(4, PHASEN[3], 3, "Gruppe · 25 Min.",
+  ["Stellt eure Quellen vor, A bis D (je 2 Min.).", "Füllt dabei alle die Tabelle aus.", "Beurteilt die Aussage auf der nächsten Folie. (15 Min.)"],
   "Tabelle und euer Urteil in ganzen Sätzen", "Puzzle an der Tafel und Auflösung",
-  "41–50 Min. Gelenksatz: „Jeder von euch ist Experte für eine Quelle. Erst alle vier zusammen zeigen, was über Sparta gesichert ist.“ Tabelle_Stammgruppe austeilen. Aufgabenverständnis sichern.\nVorstellen streng 2 Min. (Bild + Urteil); Doppelexperten teilen sich die Zeit; die Zuhörer fragen je Quelle einmal: „Tatsache oder Wertung?“");
+  "37–47 Min. Kein Umsetzen nötig. Gelenksatz: „Jeder von euch ist Experte für eine Quelle. Erst alle vier zusammen zeigen, was über Sparta gesichert ist.“ Tabelle_Stammgruppe austeilen. Aufgabenverständnis sichern.\nVorstellen streng 2 Min. (Bild + Urteil); Doppelbesetzungen (B bzw. D) teilen sich die Zeit; die Zuhörer fragen je Quelle einmal: „Tatsache oder Wertung?“");
 // 11 Urteil
-{ const s = slide(); title(s, "Euer Urteil", 3); tag(s, "Gruppe · 12 Min.");
+{ const s = slide(); title(s, "Euer Urteil", 3); tag(s, "Gruppe · 15 Min.");
   panel(s, "beurteilen = Position beziehen und mit Belegen aus den Quellen begründen", 0.45, 1.3, 9.1, 1.1, { fill: C.sand, line: C.sand });
   txt(s, "Beurteilt die Aussage: „" + D.urteil + "“", { x: 0.45, y: 2.55, w: 9.1, h: 1.6, bold: true, valign: "middle" });
   panel(s, "Jeder schreibt das Urteil in ganzen Sätzen ins Heft.", 0.45, 4.35, 9.1, 0.9, { fill: C.dark, line: C.dark, color: C.gold, bold: true });
-  num(s); s.addNotes("50–62 Min. Pflicht, nicht kürzen. Impulse beim Umhergehen: „Woher hat Plutarch die Krypteia?“ – „Gibt es eine Quelle von einem Spartaner?“\nErwartung: teilweise richtig – gesichert ist, was unabhängige Quellen mit unterschiedlicher Haltung als Tatsache berichten (Argumente: Handreichung)."); }
+  num(s); s.addNotes("47–62 Min. Pflicht, nicht kürzen. Impulse beim Umhergehen: „Woher hat Plutarch die Krypteia?“ – „Gibt es eine Quelle von einem Spartaner?“\nErwartung: teilweise richtig – gesichert ist, was unabhängige Quellen mit unterschiedlicher Haltung als Tatsache berichten (Argumente: Handreichung)."); }
 
 // 12 Phase 5
 phase(5, PHASEN[4], 4, "alle · 27 Min.",
@@ -137,7 +137,7 @@ const kurz = {
 // 15 Urteil – Muster
 { const s = slide(); title(s, "Euer Urteil – Muster", 4); loesung(s);
   txt(s, D.urteilMuster.join(" "), { x: 0.45, y: 1.3, w: 9.1, h: 4.0 });
-  num(s); s.addNotes("68–71 Min. Erst eine Stammgruppe ihr Urteil vorlesen lassen, dann Muster. Prüfen: Position? Beleg? Unabhängigkeit bedacht?"); }
+  num(s); s.addNotes("68–71 Min. Erst eine Gruppe ihr Urteil vorlesen lassen, dann Muster. Prüfen: Position? Beleg? Unabhängigkeit bedacht?"); }
 // 16 Aha
 { const s = slide(); title(s, "Auflösung", 4); tag(s, "Aha");
   D.aha.forEach((t, i) => panel(s, t, 0.45, 1.3 + i * 1.36, 9.1, 1.26, { fill: i ? C.white : C.dark, line: i ? C.terra : C.dark, color: i ? C.dark : C.gold, bold: !i }));

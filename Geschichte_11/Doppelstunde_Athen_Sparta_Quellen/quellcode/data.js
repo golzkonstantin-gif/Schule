@@ -111,7 +111,7 @@ module.exports = {
   leitfrage: "Sparta und Athen – wem können wir trauen?",
   schwerpunkt: "Kompetenz: die Glaubwürdigkeit einer Quelle beurteilen (Sachurteil, Schritt 4a)",
   ziel: "Ich kann beurteilen, wie glaubwürdig eine antike Quelle über Sparta oder Athen ist.",
-  verlauf: ["Wissen prüfen: Sparta und Athen", "Werkzeug: TATTEA prüft Glaubwürdigkeit", "Experten: eine Quelle prüfen", "Stammgruppe: Puzzle zusammensetzen", "Urteil: Wem können wir trauen?"],
+  verlauf: ["Wissen prüfen: Sparta und Athen", "Werkzeug: TATTEA prüft Glaubwürdigkeit", "Allein: eine Quelle prüfen", "Gruppe: gemeinsames Urteil", "Urteil: Wem können wir trauen?"],
   falsch: [
     ["In der Volksversammlung Athens durften alle Einwohner abstimmen.", "Nur männliche Bürger ab 18 – nicht Frauen, Sklaven, Metöken."],
     ["Die wichtigsten Ämter Athens wurden gewählt.", "Die meisten Ämter wurden gelost, auch die Archonten; gewählt nur Strategen und Finanzverwalter."],
