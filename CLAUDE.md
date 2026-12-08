@@ -94,6 +94,7 @@ Vorbild: Stunde „Bürgeramt Athen“ (`Geschichte_11/Stunde_Buergeramt_Athen/`
 - **Keine Rollenspiele** (szenisch, historische Personen spielen), keine „albernen“ Formate (z. B. Zeugnisse für historische Personen).
 - **Die Lehrkraft duzt die Schüler (Stand 7.12.):** Aufträge, Folien und Arbeitsblätter in der Du-/Ihr-Form, auch mit Operatoren („Beschreibe …“, „Erläutere …“, „Beurteile …“). Wörtlich übernommene Klausuraufgaben aus Vorlagen bleiben im Original.
 - **Konkrete Arbeitsaufträge** auf den Folien: nummerierte Schritte, Satzbausteine, Zeitangabe.
+- **Schlanke Folien, phasenweise (Lehrkraft 8.12.: „die PPP ist mir zu viel“):** je Phase **eine** Folie „Phase x: … – Jetzt (nummerierte Schritte mit Zeit) – Am Ende (was im Heft steht) – Danach (was folgt)“. Sie ersetzt Verlaufsfolie, Auftragsfolie und Aufgabenverständnis-Panel; Gelenksatz und Ansagen in die Notizen. Zusätzlich nur Folien mit Inhalt, den die Klasse sehen muss (Material, Modell, Lösungen). Erste Folie: Ziel + Phasen mit Minuten, am Ende wieder zeigen.
 - **Nach jeder Aufgabe eine Lösungsfolie.**
 - **Lösungen nicht auf Schülerkarten** (sonst wird umgedreht); Lösungskarten bleiben am Pult.
 - **Gestufte Hilfen individuell durch die Lehrkraft** (Stand 8.11.): keine Hilfekarten zum Abholen am Pult (sonst holen sich alle die Karten), sondern ein Hilfeblatt nur für die Lehrkraft (Fundstelle → Impuls → Satzanfang, dazu die Lösung) zum Einsatz beim Umhergehen.

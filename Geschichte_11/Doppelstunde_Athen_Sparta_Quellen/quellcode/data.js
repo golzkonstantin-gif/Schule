@@ -134,19 +134,19 @@ module.exports = {
   // Modell an Pseudo-Xenophon (bekannt aus der Probeklausur; Zeilen wie auf dem Quellenblatt dort)
   modell: {
     quelle: "Pseudo-Xenophon: Über den Staat der Athener (430–424 v. Chr.)",
-    stelle1: ["Z. 5–8", "„… dass die Armen und das Volk mit einigem Recht beanspruchen können, den Vorzug vor den Reichen und den Adligen zu haben, und zwar deshalb, weil nur das Volk es ist, das die Schiffe treibt und dadurch der Stadt ihre Machtstellung verschafft …“"],
-    stelle2: ["Z. 21–25", "„… beim Volke aber Mangel an Bildung und Selbstzucht am größten und Gemeinheit; denn sowohl die Armut verleitet sie viel eher zur Schlechtigkeit als auch der Mangel an Erziehung und Bildung.“"],
+    stelle1: ["Z. 6f.", "„… weil nur das Volk es ist, das die Schiffe treibt und dadurch der Stadt ihre Machtstellung verschafft …“"],
+    stelle2: ["Z. 23f.", "„… beim Volke aber Mangel an Bildung und Selbstzucht am größten und Gemeinheit …“"],
     denken: [
       ["Autor", "ein Adliger und Gegner der Demokratie – kein neutraler Zeuge."],
       ["Entstehungszeit", "zur Zeit des Perikles in Athen – er kennt die Demokratie aus eigener Anschauung."],
       ["Textsorte", "politische Streitschrift – er will die Demokratie schlechtmachen."],
-      ["Tatsache", "Das Volk rudert die Schiffe (Z. 5–8): gegen seine Absicht zugegeben, und die Theten waren Ruderer. → glaubwürdig"],
-      ["Wertung", "„Das Volk ist ungebildet und gemein“ (Z. 21–25): passt zu seiner Absicht. → nicht glaubwürdig"],
+      ["Tatsache", "Das Volk rudert die Schiffe (Z. 6f.): gegen seine Absicht zugegeben, und die Theten waren Ruderer. → glaubwürdig"],
+      ["Wertung", "„Das Volk ist ungebildet und gemein“ (Z. 23f.): passt zu seiner Absicht. → nicht glaubwürdig"],
     ],
     urteil: [
-      "Der Verfasser ist ein adliger Gegner der Demokratie, der zur Zeit des Perikles in Athen schreibt. Er kennt die Demokratie also aus eigener Anschauung, ist aber parteiisch.",
-      "Glaubwürdig ist, was er gegen seine eigene Absicht zugibt: Das Volk rudert die Schiffe und verschafft Athen seine Macht (Z. 5–8). Das stimmt mit dem überein, was wir über die Theten wissen: Sie dienten als Ruderer in der Flotte.",
-      "Nicht glaubwürdig sind seine Wertungen, das Volk sei ungebildet und gemein (Z. 21–25), denn er will die Demokratie schlechtmachen. Für Tatsachen ist die Quelle also brauchbar, für Bewertungen nicht.",
+      "Der Verfasser ist ein adliger Gegner der Demokratie und schreibt zur Zeit des Perikles: Er kennt Athen, ist aber parteiisch.",
+      "Glaubwürdig ist, was er gegen seine Absicht zugibt: Das Volk rudert die Flotte (Z. 6f.).",
+      "Nicht glaubwürdig ist seine Wertung, das Volk sei gemein (Z. 23f.).",
     ],
     warnung: "Parteiisch heißt nicht wertlos: Auch ein Gegner liefert brauchbare Tatsachen.",
   },
@@ -181,9 +181,9 @@ module.exports = {
   ],
   urteil: "Was mehrere antike Autoren übereinstimmend über Sparta berichten, ist gesichert.",
   urteilMuster: [
-    "Die Aussage trifft nur teilweise zu. Gut gestützt ist die harte staatliche Erziehung: Xenophon als Augenzeuge und die Perikles-Rede als zeitgenössischer Text berichten sie unabhängig voneinander.",
-    "Die Krypteia dagegen kennt Plutarch nur von Aristoteles – zwei Autoren, aber nur ein Beleg.",
-    "Zudem schreiben alle als Nicht-Spartaner; Übereinstimmung kann also auch ein gemeinsames Außenbild sein. Gesichert ist nur, was unabhängige Quellen mit unterschiedlicher Haltung berichten.",
+    "Die Aussage trifft nur teilweise zu. Die harte Erziehung berichten Xenophon und die Perikles-Rede unabhängig voneinander – das ist gut gestützt.",
+    "Die Krypteia kennt Plutarch aber nur von Aristoteles: zwei Autoren, ein Beleg.",
+    "Und alle schreiben von außen, keiner als Spartaner.",
   ],
   urteilArgumente: [
     "Pro: Die harte staatliche Erziehung berichten Xenophon (Augenzeuge, Bewunderer), die Perikles-Rede (Gegner) und Plutarch – Quellen mit ganz unterschiedlicher Haltung.",
