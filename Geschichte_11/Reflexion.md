@@ -3,7 +3,7 @@
 ## Klassenprofil
 
 - Klasse 11, Geschichte (Rahmenlehrplan E1 Antike, BM 2 „Demokratie am Beispiel der attischen Polis“).
-- Eher träge, wenn viel Unterrichtsgespräch oder Wartezeit entsteht; gut aktiviert durch konkrete Fälle in Paaren (8 Paare).
+- Eher träge, wenn viel Unterrichtsgespräch oder Wartezeit entsteht; gut aktiviert durch konkrete Fälle in Paaren (seit Dezember 14 Schüler = 7 Paare; vorher 8 Paare).
 - Einzelstunde = Inhalt, Doppelstunde = Methode (Quellenanalyse am Inhalt der Einzelstunde).
 - Klausur am 25.11.: Peisistratos – Kleisthenes – Perikles (plus Grundlagen Polis bis Solon).
 
