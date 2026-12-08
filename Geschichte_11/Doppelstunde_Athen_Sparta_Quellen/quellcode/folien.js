@@ -32,7 +32,16 @@ function verlauf(k, gelenk, phase) {
   num(s); s.addNotes("Gelenksatz: " + gelenk); }
 const bild = (s, path, notes) => { s.addImage({ path, x: 0.95, y: 1.25, w: 8.1, h: 4.25 }); num(s); s.addNotes(notes); };
 
-// Phasenfolie: Jetzt (Schritte) – Am Ende – Danach. Gelenksatz und Ansage in den Notizen.
+// Moderation in den Notizen, immer gleich gegliedert: ZEIT – SAGEN (wörtlich) – TUN – FRAGEN (Stichproben) – WARNUNG – ÜBERGANG (Gelenksatz).
+const notiz = o => [
+  o.zeit && "ZEIT: " + o.zeit,
+  o.sagen && "SAGEN: " + o.sagen,
+  o.tun && "TUN: " + o.tun,
+  o.fragen && "FRAGEN (Stichproben, neutral reagieren): " + o.fragen,
+  o.warnung && "WARNUNG VOR DEM FEHLER: " + o.warnung,
+  o.uebergang && "ÜBERGANG: " + o.uebergang,
+].filter(Boolean).join("\n\n");
+// Phasenfolie: Jetzt (Schritte) – Am Ende – Danach.
 function phase(nr, name, k, zeit, schritte, amEnde, danach, notes) {
   const s = slide(); title(s, "Phase " + nr + ": " + name, k); tag(s, zeit);
   schritte.forEach((t, i) => { const y = 1.3 + i * 0.62;
@@ -40,34 +49,44 @@ function phase(nr, name, k, zeit, schritte, amEnde, danach, notes) {
     txt(s, t, { x: 1.1, y, w: 8.45, h: 0.56, valign: "middle" }); });
   txt(s, [{ text: "Am Ende: ", options: { bold: true, color: C.terra } }, { text: amEnde }], { x: 0.45, y: 3.85, w: 9.1, h: 0.5, valign: "middle" });
   panel(s, "Danach: " + danach, 0.45, 4.45, 9.1, 0.8, { fill: C.dark, line: C.dark, color: C.gold, bold: true });
-  num(s); s.addNotes(notes); return s; }
+  num(s); s.addNotes(notiz(notes)); return s; }
 const PHASEN = ["Wissen prüfen", "Werkzeug", "Allein", "Gruppe", "Auswerten"];
 
 // 1 Ziel und Ablauf
 { const s = slide(); aviva(s, 0);
   txt(s, D.titel, { x: 0.45, y: 0.15, w: 6.6, h: 1.05, fontSize: TITLE, bold: true, fontFace: H, valign: "middle" });
   txt(s, D.ziel, { x: 0.45, y: 1.3, w: 9.1, h: 0.95, bold: true, color: C.terra, valign: "middle" });
-  [["Wissen prüfen", "7"], ["Werkzeug: TATTEA", "9"], ["Allein: eine Quelle prüfen", "18"], ["Gruppe: gemeinsames Urteil", "25"], ["Auswerten: dein Rat", "28"]].forEach(([t, m], i) => {
+  [["Wissen prüfen", "7"], ["Werkzeug: TATTEA", "9"], ["Allein: eine Quelle prüfen", "21"], ["Gruppe: gemeinsames Urteil", "23"], ["Auswerten: dein Rat", "25"]].forEach(([t, m], i) => {
     const y = 2.4 + i * 0.58;
     s.addText(String(i + 1), { isTextBox: true, shape: pres.shapes.OVAL, x: 0.45, y: y + 0.02, w: 0.5, h: 0.5, fill: { color: C.terra }, color: C.white, fontFace: H, fontSize: MIN, bold: true, align: "center", valign: "middle", margin: 0 });
     txt(s, t, { x: 1.1, y, w: 6.5, h: 0.55, valign: "middle" });
     txt(s, m + " Min.", { x: 7.6, y, w: 1.95, h: 0.55, valign: "middle", align: "right", color: C.muted }); });
-  num(s); s.addNotes("0–3 Min. Ziel vorlesen, Leitfrage: „" + D.leitfrage + "“ – „Heute übt ihr einen Klausurteil: das Sachurteil zur Glaubwürdigkeit, Schritt 4a. Jede Phase hat eine Folie: was ihr jetzt tut, was ihr am Ende habt, was danach kommt.“\nVorher: Tische A–D stellen; Gruppeneinteilung siehe Handreichung. Diese Folie am Ende wieder zeigen: Ziel erreicht?"); }
+  num(s); s.addNotes(notiz({ zeit: "0–3 Min. · Ankommen (A)",
+    tun: "Vor der Stunde: drei Gruppentische stellen (5 – 5 – 4), auf jeden Platz Quellenblatt und Expertenkarte (Verteilung: Handreichung), Schaubild_Sparta_stumm bereitlegen.",
+    sagen: "„Unsere Leitfrage heute: " + D.leitfrage + " Euer Ziel steht hier: " + D.ziel + " Das ist ein Klausurteil – das Sachurteil zur Glaubwürdigkeit, Schritt 4a. Für jede Phase gibt es eine Folie: was ihr jetzt tut, was ihr am Ende habt und was danach kommt.“",
+    uebergang: "„Bevor wir Quellen prüfen, brauchen wir unser Wissen über Sparta – ohne das merkt ihr nicht, was eine Quelle weglässt oder übertreibt.“" })); }
 
 // 2 Phase 1
 phase(1, PHASEN[0], 1, "allein · 7 Min.",
   ["Fülle das Schaubild aus dem Gedächtnis aus. (5 Min.)", "Vergleiche mit der Lösung und korrigiere. (2 Min.)"],
   "korrigiertes Schaubild Sparta", "ein Werkzeug, mit dem ihr Quellen prüft",
-  "3–10 Min. Blatt Schaubild_Sparta_stumm austeilen, Heft und Hefter zu. Nach 5 Min. Lösungsfolie; Stichproben: „Wer hatte politische Rechte?“ – „Wer kontrollierte die Könige?“ – „Wie viele Heloten auf einen Spartiaten?“\nWarum: Ohne Sachwissen kein Blick dafür, was eine Quelle verschweigt oder überzeichnet.");
+  { zeit: "3–10 Min. · Vorwissen (V), Wissens-Check",
+    tun: "Schaubild_Sparta_stumm austeilen. Hefte und Hefter zu.",
+    sagen: "„Füllt das Schaubild allein aus dem Gedächtnis aus: Gruppen, Ämter, Pfeile. Fünf Minuten, ohne Hefter.“",
+    fragen: "nach der Lösungsfolie: „Wer hatte politische Rechte?“ – „Wer kontrollierte die Könige?“ – „Wie viele Heloten kamen auf einen Spartiaten?“" });
 // 3 Lösung
 { const s = slide(); title(s, "Sparta – Lösung", 1); loesung(s);
-  bild(s, SP + "Schaubild_Sparta_Loesung.png", "Selbst korrigieren (andere Farbe).\nGelenksatz zu Phase 2: „Ihr wisst wieder, wie Sparta aufgebaut war. Aber woher wissen wir das – und stimmt es? Jetzt bekommt ihr ein Werkzeug, mit dem ihr Quellen prüft.“"); }
+  bild(s, SP + "Schaubild_Sparta_Loesung.png", notiz({ zeit: "8–10 Min.",
+    sagen: "„Korrigiert mit einer anderen Farbe.“",
+    uebergang: "„Ihr wisst wieder, wie Sparta aufgebaut war. Aber woher wissen wir das eigentlich – und stimmt es? Jetzt bekommt ihr ein Werkzeug, mit dem ihr Quellen prüft. Am Ende dieser Phase habt ihr ein Musterurteil gesehen, wie ihr es gleich selbst schreibt.“" })); }
 
 // 4 Phase 2
 phase(2, PHASEN[1], 2, "alle · 9 Min.",
   ["Stimme ab: Wer lobt Sparta wohl am meisten?", "Hör zu: So prüft TATTEA die Glaubwürdigkeit.", "Beantworte die Prüffragen."],
   "Musterurteil zu Pseudo-Xenophon", "Jeder prüft allein eine Quelle",
-  "10–11 Min. Daumenabfrage mit drei Möglichkeiten: ein Athener – ein Philosoph – ein Grieche 500 Jahre später. Strichliste an der Tafel, nicht auflösen.");
+  { zeit: "10–11 Min. · Informieren (I), direkt",
+    sagen: "„Gleich lest ihr Texte von vier antiken Autoren über Sparta: einem Athener, einem Philosophen und einem Griechen, der 500 Jahre später schreibt – dazu eine Rede aus Athen. Wer von ihnen lobt Sparta wohl am meisten? Daumen hoch: der Athener – der Philosoph – der Grieche 500 Jahre später.“",
+    tun: "Strichliste an die Tafel. Nicht auflösen – die Auflösung kommt am Ende." });
 // 5 TATTEA
 { const s = slide(); title(s, "TATTEA ist das Werkzeug", 2); tag(s, "Werkzeug");
   [["Autor", "→ Haltung?"], ["Entstehungszeit", "→ Abstand?"], ["Textsorte, Adressat", "→ Absicht?"], ["Tatsache oder Wertung?", "→ Was fehlt?"]].forEach(([a, b], i) => {
@@ -75,24 +94,35 @@ phase(2, PHASEN[1], 2, "alle · 9 Min.",
     s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 0.45, y, w: 9.1, h: 0.85, rectRadius: 0.06, fill: { color: i === 3 ? C.dark : C.sand }, line: { color: i === 3 ? C.dark : C.sand } });
     txt(s, a, { x: 0.65, y, w: 4.9, h: 0.85, bold: true, valign: "middle", color: i === 3 ? C.gold : C.terra });
     txt(s, b, { x: 5.55, y, w: 3.9, h: 0.85, valign: "middle", bold: true, color: i === 3 ? C.white : C.dark }); });
-  num(s); s.addNotes("11–13 Min. „TATTEA kennt ihr aus der Einleitung. Heute ist es das Werkzeug für das Sachurteil, Schritt 4a – wie weit kann ich dem Verfasser trauen?“\nAutor → Bewunderer, Gegner oder Prüfer? · Entstehungszeit → Augenzeuge oder aus zweiter Hand? · Textsorte/Adressat → loben, abwerten oder erklären?\nTatsache = überprüfbare Angabe; Wertung = Lob, Kritik, Meinung. Glaubwürdig ist nicht die ganze Quelle, sondern einzelne Aussagen. Und: Was lässt der Verfasser weg?"); }
+  num(s); s.addNotes(notiz({ zeit: "11–13 Min.",
+    sagen: "„TATTEA kennt ihr aus der Einleitung. Heute ist es euer Werkzeug für das Sachurteil: Wie weit kann ich dem Verfasser trauen? Autor: Ist er Bewunderer, Gegner oder Prüfer? Entstehungszeit: War er dabei, oder weiß er es aus zweiter Hand? Textsorte und Adressat: Will er loben, abwerten oder erklären? Und dann trennt ihr: Tatsache – also überprüfbare Angaben – oder Wertung – Lob, Kritik, Meinung. Und ihr fragt: Was lässt er weg?“",
+    warnung: "Glaubwürdig ist nie die ganze Quelle, sondern einzelne Aussagen.",
+    fragen: "„Was ist eine Wertung?“ – „Was bedeutet ‚Abstand‘?“" })); }
 // 6 Modell
 { const s = slide(); title(s, "So geht's – ein Beispiel", 2); tag(s, "Pseudo-Xenophon", C.sand, C.dark);
   [["stelle1", "Stelle 1"], ["stelle2", "Stelle 2"]].forEach(([key, lab], i) => { const [z, t] = D.modell[key]; const y = 1.3 + i * 2.05;
     txt(s, lab + " · " + z, { x: 0.45, y, w: 9.1, h: 0.5, bold: true, color: C.terra });
     panel(s, t, 0.45, y + 0.5, 9.1, 1.4, { fill: C.sand, line: C.sand, italic: true }); });
-  num(s); s.addNotes("13–15 Min. Laut denken – die Klasse hört zu (Quelle aus der Probeklausur im Hefter):\n" + D.modell.denken.map(([a, b]) => a + ": " + b).join("\n") + "\nStelle 1: „Ein Gegner gibt etwas zu, das gegen seine Absicht spricht – glaubwürdig.“ Stelle 2: „Hier wertet er – Wellenlinie! Passt zu seiner Absicht – nicht glaubwürdig.“"); }
+  num(s); s.addNotes(notiz({ zeit: "13–15 Min. · Modell, laut gedacht (die Klasse hört zu; Quelle aus der Probeklausur im Hefter)",
+    sagen: "„Ich zeige euch an einem Text, den ihr kennt, wie ich denke. " + D.modell.denken.map(([a, b]) => a + ": " + b).join(" – ") + "“",
+    warnung: "Ein Gegner kann trotzdem Wahres berichten – gerade dann, wenn er etwas gegen seine Absicht zugibt." })); }
 // 7 Musterurteil
 { const s = slide(); title(s, "So sieht das Sachurteil aus", 2); loesung(s);
   txt(s, D.modell.urteil.join(" "), { x: 0.45, y: 1.3, w: 9.1, h: 3.0 });
   panel(s, "Parteiisch heißt nicht wertlos.", 0.45, 4.45, 9.1, 0.8, { fill: C.dark, line: C.dark, color: C.gold, bold: true });
-  num(s); s.addNotes("15–18 Min. „Genau so – in zwei bis drei ganzen Sätzen – schreibt ihr Aufgabe c auf eurer Expertenkarte.“\nPrüffragen mit Stichproben (je zwei Schüler, neutral reagieren):\n" + D.pruef.map((x, i) => (i + 1) + ") " + x[0] + " → " + x[1]).join("\n") + "\nDann Gruppen nennen (Handreichung) – Gelenksatz: „Jetzt prüft jede Gruppe selbst eine Quelle über Sparta oder Athen.“"); }
+  num(s); s.addNotes(notiz({ zeit: "15–19 Min.",
+    sagen: "„So sieht das Ergebnis aus: drei Sätze – wer, was glaubwürdig ist, was nicht. Genau so schreibt ihr gleich Aufgabe c auf eurer Expertenkarte.“",
+    fragen: D.pruef.map((x, i) => (i + 1) + ") „" + x[0] + "“ → " + x[1]).join("  "),
+    uebergang: "„Ihr habt gesehen, wie man mit TATTEA eine Quelle prüft. Jetzt prüft jeder von euch allein eine Quelle über Sparta oder Athen – sie liegt schon an eurem Platz. Am Ende habt ihr eine Expertenkarte mit einem Urteil in ganzen Sätzen.“" })); }
 
 // 8 Phase 3
-{ const s = phase(3, PHASEN[2], 3, "allein · 18 Min.",
-  ["Lies deine Quelle allein und markiere. (7 Min.)", "Fülle allein die Expertenkarte aus. (11 Min.)"],
+phase(3, PHASEN[2], 3, "allein · 21 Min.",
+  ["Lies deine Quelle allein und markiere. (7 Min.)", "Fülle allein die Expertenkarte aus. (11 Min.)", "Vergleiche c) mit den anderen Lesern. (3 Min.)"],
   "Expertenkarte, c) in ganzen Sätzen", "In deiner Gruppe stellst du deine Quelle vor",
-  "19–37 Min. Die Schüler sitzen von Anfang an an den drei Gruppentischen; jeder hat seine eigene Quelle (Verteilung: Handreichung). Aufgabenverständnis: „Was macht ihr als Erstes? Was habt ihr am Ende?“ – eine Person antwortet.\nMarkieren: unterstreichen = Aussage über Sparta/Athen, Wellenlinie = Wertung (steht auf der Karte).\nDann die nächste Folie (Operatoren) – je Operator ein Satz.\nEinzelarbeit: Es wird nicht gesprochen. Die Doppelbesetzungen (B bzw. D am selben Tisch) dürfen sich ab Aufgabe c kurz flüsternd abstimmen.\nUmhergehen mit dem Hilfeblatt – zuerst zu B und D (schwerste Texte). Kurzer Check bei jedem B- und D-Leser: „" + D.check + "“"); }
+  { zeit: "19–42 Min. · Verarbeiten (V), indirekt – Einzelarbeit, dann kurzer Expertenabgleich",
+    sagen: "„Jeder hat eine eigene Quelle. Lest allein und markiert: unterstreichen heißt Aussage über Sparta, Wellenlinie heißt Wertung des Verfassers. Dann füllt ihr allein die Expertenkarte aus – a und b in Stichworten, c in ganzen Sätzen. Zum Schluss trefft ihr euch drei Minuten im Stehen mit allen, die dieselbe Quelle haben, und vergleicht euer Urteil zu c.“",
+    tun: "Aufgabenverständnis: „Was macht ihr als Erstes? Was habt ihr am Ende?“ – eine Person antwortet. Dann Folie 9 (Operatoren). In der Einzelarbeit wird nicht gesprochen. Herumgehen mit dem Hilfeblatt – zuerst zu den B- und D-Lesern, jedem die Check-Frage: „" + D.check + "“. Expertenabgleich (Min. 39–42): A am Fenster, B an der Tür, C an der Tafel, D hinten – Ecken vorher festlegen; du stehst bei B oder D.",
+    warnung: "Beim Abgleich wird nur c) verglichen und ergänzt – nicht neu angefangen." });
 // 9 Operatoren
 { const s = slide(); title(s, "Die drei Aufgaben", 3); tag(s, "Operatoren", C.sand, C.dark);
   [["a) beschreiben", "wiedergeben, was im Text steht"], ["b) erläutern", "erklären, warum er so schreibt"], ["c) beurteilen", "begründet entscheiden: glaubwürdig?"]].forEach(([a, b], i) => {
@@ -100,25 +130,35 @@ phase(2, PHASEN[1], 2, "alle · 9 Min.",
     s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 0.45, y, w: 9.1, h: 1.15, rectRadius: 0.06, fill: { color: C.sand }, line: { color: C.sand } });
     txt(s, a, { x: 0.65, y, w: 3.2, h: 1.15, bold: true, valign: "middle", color: C.terra });
     txt(s, b, { x: 3.85, y, w: 5.55, h: 1.15, valign: "middle" }); });
-  num(s); s.addNotes("„a) Beschreiben: Was steht im Text? Noch keine Meinung – Stichworte mit Zeilen.“ Warnung: nicht nacherzählen, sondern das Bild ordnen.\n„b) Erläutern: Warum schreibt er so? Die Antwort steckt in der Einleitung – Autor, Zeit, Textsorte.“ Warnung: Lebensdaten mit dem Bild verbinden (‚weil er … ist, …‘).\n„c) Beurteilen: Ihr entscheidet – mit Grund, in ganzen Sätzen, wie im Muster.“ Warnung: nicht die ganze Quelle, sondern einzelne Aussagen beurteilen."); }
+  num(s); s.addNotes(notiz({ zeit: "ca. 2 Min., vor dem Start der Einzelarbeit",
+    sagen: "„a) Beschreiben: Was steht im Text? Noch keine Meinung – Stichworte mit Zeilen. b) Erläutern: Warum schreibt er so? Die Antwort steckt in der Einleitung: Wer ist er, wann schreibt er, woher weiß er es? c) Beurteilen: Ihr entscheidet mit Grund, in ganzen Sätzen – wie im Muster.“",
+    warnung: "a) nicht nacherzählen, sondern das Bild ordnen. b) Lebensdaten mit dem Bild verbinden („weil er … ist, …“). c) nicht die ganze Quelle beurteilen, sondern einzelne Aussagen." })); }
 
 // 10 Phase 4
-phase(4, PHASEN[3], 3, "Gruppe · 25 Min.",
-  ["Stellt eure Quellen vor, A bis D (je 2 Min.).", "Füllt dabei alle die Tabelle aus.", "Beurteilt die Aussage auf der nächsten Folie. (15 Min.)"],
+phase(4, PHASEN[3], 3, "Gruppe · 23 Min.",
+  ["Stellt eure Quellen vor, A bis D (je 2 Min.).", "Füllt dabei alle die Tabelle aus.", "Beurteilt die Aussage auf der nächsten Folie. (14 Min.)"],
   "Tabelle und euer Urteil in ganzen Sätzen", "Puzzle an der Tafel und Auflösung",
-  "37–47 Min. Kein Umsetzen nötig. Gelenksatz: „Jeder von euch ist Experte für eine Quelle. Erst alle vier zusammen zeigen, was über Sparta gesichert ist.“ Tabelle_Stammgruppe austeilen. Aufgabenverständnis sichern.\nVorstellen streng 2 Min. (Bild + Urteil); Doppelbesetzungen (B bzw. D) teilen sich die Zeit; die Zuhörer fragen je Quelle einmal: „Tatsache oder Wertung?“");
+  { zeit: "42–51 Min. · Verarbeiten (V), Gruppe",
+    sagen: "„Jeder von euch ist jetzt Experte für eine Quelle. Aber erst alle vier zusammen zeigen, was über Sparta wirklich gesichert ist. Stellt eure Quelle in zwei Minuten vor: Bild und Urteil. Die anderen tragen ein und fragen einmal nach: Tatsache oder Wertung?“",
+    tun: "Tabelle_Stammgruppe austeilen. Zeit streng halten (2 Min. je Quelle, Doppelbesetzungen teilen sich die Zeit).",
+    uebergang: "„Jetzt habt ihr alle vier Quellen. Damit beurteilt ihr eine Aussage – das ist euer gemeinsames Urteil.“ → Folie 11" });
 // 11 Urteil
-{ const s = slide(); title(s, "Euer Urteil", 3); tag(s, "Gruppe · 15 Min.");
-  panel(s, "beurteilen = Position beziehen und mit Belegen aus den Quellen begründen", 0.45, 1.3, 9.1, 1.1, { fill: C.sand, line: C.sand });
-  txt(s, "Beurteilt die Aussage: „" + D.urteil + "“", { x: 0.45, y: 2.55, w: 9.1, h: 1.6, bold: true, valign: "middle" });
-  panel(s, "Jeder schreibt das Urteil in ganzen Sätzen ins Heft.", 0.45, 4.35, 9.1, 0.9, { fill: C.dark, line: C.dark, color: C.gold, bold: true });
-  num(s); s.addNotes("47–62 Min. Pflicht, nicht kürzen. Impulse beim Umhergehen: „Woher hat Plutarch die Krypteia?“ – „Gibt es eine Quelle von einem Spartaner?“\nErwartung: teilweise richtig – gesichert ist, was unabhängige Quellen mit unterschiedlicher Haltung als Tatsache berichten (Argumente: Handreichung)."); }
+{ const s = slide(); title(s, "Euer Urteil", 3); tag(s, "Gruppe · 14 Min.");
+  panel(s, "Merke: " + D.merksatz, 0.45, 1.3, 9.1, 1.15, { fill: C.sand, line: C.sand, bold: true });
+  txt(s, "Beurteilt die Aussage: „" + D.urteil + "“", { x: 0.45, y: 2.6, w: 9.1, h: 1.4, bold: true, valign: "middle" });
+  panel(s, "Bezieht Position, belegt mit den Quellen – jeder schreibt in ganzen Sätzen ins Heft.", 0.45, 4.1, 9.1, 1.15, { fill: C.dark, line: C.dark, color: C.gold, bold: true });
+  num(s); s.addNotes(notiz({ zeit: "51–65 Min. · Pflicht, nicht kürzen",
+    sagen: "„Merkt euch: Zwei Zeugen, von denen einer beim anderen abschreibt, sind nur ein Zeuge. Beurteilen heißt: Position beziehen und mit Belegen aus den Quellen begründen. Besprecht es gemeinsam – aber jeder schreibt.“",
+    tun: "Herumgehen. Impulse bei Bedarf: „Woher hat Plutarch die Krypteia?“ – „Woher kennt Plutarch die Erziehung?“ (Einleitung: Xenophon) – „Gibt es eine Quelle von einem Spartaner?“",
+    fragen: "Erwartung: teilweise richtig – gesichert ist, was unabhängige Quellen mit unterschiedlicher Haltung als Tatsache berichten (Argumente: Handreichung)." })); }
 
 // 12 Phase 5
-phase(5, PHASEN[4], 4, "alle · 27 Min.",
+phase(5, PHASEN[4], 4, "alle · 25 Min.",
   ["Nennt eure Zeile – ich trage sie an der Tafel ein.", "Prüft euer Urteil am Muster.", "Auflösung: Wer lobt Sparta am meisten?", "Schreibe allein deinen Rat. (7 Min.)"],
   "dein Rat im Heft", "Präsentationen zum Peloponnesischen Krieg",
-  "62–68 Min. Gelenksatz: „Jede Gruppe hat das ganze Puzzle und ein Urteil. Jetzt setzen wir es zusammen und lösen eure Vermutung auf. Am Ende schreibt jeder allein – das ist unser Zielcheck.“\nJede Stammgruppe nennt vom Platz aus eine Zeile, du trägst ein (Tafelskizze in der Handreichung), alle prüfen ihre Tabelle.");
+  { zeit: "65–70 Min. · Auswerten (A) – nie streichen",
+    sagen: "„Jede Gruppe hat das ganze Puzzle und ein Urteil. Jetzt setzen wir es an der Tafel zusammen und lösen eure Vermutung vom Anfang auf. Am Ende schreibt jeder allein – das ist unser Zielcheck.“",
+    tun: "Jede Gruppe nennt vom Platz aus eine Zeile (Gruppe 1: A und B). Du trägst ins Tafelbild ein (Tafelskizze: Handreichung), alle prüfen ihre Tabelle. Danach Folien 13–14 zum Abgleich." });
 // 13–14 Puzzle
 const kurz = {
   A: ["Xenophon: Athener, Bewunderer, Augenzeuge", "✓ Erziehung   ✗ Lob   – Heloten fehlen"],
@@ -133,19 +173,26 @@ const kurz = {
     txt(s, k, { x: 0.6, y, w: 0.6, h: 1.9, bold: true, color: C.terra, fontFace: H, fontSize: 40, valign: "middle" });
     txt(s, kurz[k][0], { x: 1.25, y: y + 0.12, w: 8.15, h: 0.85, bold: true, valign: "middle" });
     txt(s, kurz[k][1], { x: 1.25, y: y + 0.95, w: 8.15, h: 0.85, valign: "middle", color: C.muted }); });
-  num(s); s.addNotes("Nach dem Eintragen an der Tafel zum Abgleich zeigen."); });
+  num(s); s.addNotes(notiz({ sagen: "„Vergleicht mit eurer Tabelle und ergänzt, was fehlt.“" })); });
 // 15 Urteil – Muster
 { const s = slide(); title(s, "Euer Urteil – Muster", 4); loesung(s);
   txt(s, D.urteilMuster.join(" "), { x: 0.45, y: 1.3, w: 9.1, h: 4.0 });
-  num(s); s.addNotes("68–71 Min. Erst eine Gruppe ihr Urteil vorlesen lassen, dann Muster. Prüfen: Position? Beleg? Unabhängigkeit bedacht?"); }
+  num(s); s.addNotes(notiz({ zeit: "70–73 Min.",
+    tun: "Erst eine Gruppe ihr Urteil vorlesen lassen, dann das Muster zeigen.",
+    fragen: "„Hat die Gruppe Position bezogen? Belegt? An die Unabhängigkeit gedacht?“",
+    sagen: "Nur wenn nach der Krypteia gefragt wird: „Platon beschreibt die Krypteia nur als Abhärtung – ohne Tötungen. Ob regelmäßig getötet wurde, ist in der Forschung umstritten.“" })); }
 // 16 Aha
 { const s = slide(); title(s, "Auflösung", 4); tag(s, "Aha");
   D.aha.forEach((t, i) => panel(s, t, 0.45, 1.3 + i * 1.36, 9.1, 1.26, { fill: i ? C.white : C.dark, line: i ? C.terra : C.dark, color: i ? C.dark : C.gold, bold: !i }));
-  num(s); s.addNotes("71–75 Min. Zurück zur Strichliste. „Ausgerechnet der Athener lobt Sparta am meisten – er war Nutznießer Spartas. Kein Spartaner schreibt; die Forschung spricht vom ‚spartanischen Trugbild‘.“\n„Unser Sparta-Text aus der letzten Stunde ist kein zusätzlicher Beweis: Er beruht selbst auf diesen Quellen. Die Forschung gleicht unabhängige Quellen ab – genau wie ihr.“"); }
+  num(s); s.addNotes(notiz({ zeit: "73–76 Min.",
+    tun: "Zurück zur Strichliste der Daumenabfrage.",
+    sagen: "„Ausgerechnet der Athener lobt Sparta am meisten – er war Nutznießer Spartas. Kein Spartaner schreibt; die Forschung spricht vom ‚spartanischen Trugbild‘. Und unser Sparta-Text aus der letzten Stunde ist kein zusätzlicher Beweis: Er beruht selbst auf diesen Quellen. Die Forschung gleicht unabhängige Quellen ab – genau wie ihr heute.“" })); }
 // 17 Dein Rat
 { const s = slide(); title(s, "Dein Rat", 4); tag(s, "allein · 7 Min.");
   txt(s, D.abschluss, { x: 0.45, y: 1.3, w: 9.1, h: 2.6, bold: true, valign: "middle" });
   panel(s, "„Ich rate dir, …, weil …“ – im Heft, in ganzen Sätzen.", 0.45, 4.1, 9.1, 1.1, { fill: C.sand, line: C.sand });
-  num(s); s.addNotes("75–86 Min. Zielcheck: Position – Sachargument (Abstand, Absicht, Tatsache/Wertung, unabhängige Quellen) – „weil“. Zwei vorlesen lassen, kurz würdigen. Argumente: Handreichung.\n86–90 Min. Folie 1 zeigen: Ziel erreicht? Ausblick: Präsentationen – Hauptquelle Thukydides, ein Athener. Jede Quelle mit TATTEA prüfen und mit einer zweiten, unabhängigen vergleichen."); }
+  num(s); s.addNotes(notiz({ zeit: "76–83 Min. schreiben · 83–86 zwei vorlesen · 86–88 Folie 1: Ziel erreicht? · 2 Min. Puffer",
+    sagen: "„Jetzt allein: Berate deinen Mitschüler. Schreib, was du ihm rätst und warum.“ – Am Ende, Folie 1: „Habt ihr das Ziel erreicht? Für eure Präsentationen gilt: Jede Quelle mit TATTEA prüfen und mit einer zweiten, unabhängigen vergleichen – eure Hauptquelle Thukydides ist ein Athener.“",
+    fragen: "Prüfkriterien beim Vorlesen: Position (Rat) – Sachargument (Abstand, Absicht, Tatsache/Wertung, unabhängige Quellen) – „weil“. Argumente: Handreichung." })); }
 
 pres.writeFile({ fileName: OUT }).then(() => console.log("done"));

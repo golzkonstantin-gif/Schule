@@ -20,7 +20,8 @@ function karte(k, W) {
     P([R("Leitfrage: ", { bold: true, size: 21, color: C.terra }), R(q.leitfrage, { bold: true, size: 21 })], { fill: C.sand, after: 100 }),
     P([R("1  Lies die Quelle allein und markiere (7 Min.): ", { bold: true, size: 19 }), R("unterstreichen", { size: 19, underline: {} }), R(" = Aussage über " + (k === "C" ? "Athen oder Sparta" : "Sparta") + "  ·  ", { size: 19 }),
       R("Wellenlinie", { size: 19, underline: { type: "wave" } }), R(" = Wertung des Verfassers.", { size: 19 })], { after: 40 }),
-    P([R("2  Fülle die Karte allein aus (11 Min.): a) und b) in Stichworten mit Zeilenangaben, c) in ganzen Sätzen.", { bold: true, size: 19 })], { after: 100 }),
+    P([R("2  Fülle die Karte allein aus (11 Min.): a) und b) in Stichworten mit Zeilenangaben, c) in ganzen Sätzen.", { bold: true, size: 19 })], { after: 40 }),
+    P([R("3  Vergleiche c) im Stehen mit den anderen Lesern deiner Quelle und ergänze (3 Min.).", { bold: true, size: 19 })], { after: 100 }),
   ];
   D.aufgaben.forEach(([op, , f], i) => {
     out.push(P([R(String.fromCharCode(97 + i) + ")  ", { bold: true, size: 19, color: C.terra }), R(f(k), { size: 19, bold: true })], { after: 20, before: 40 }));
@@ -38,7 +39,7 @@ function kartenSeite(k1, k2) {
 
 function tabelle() {
   const cw = [2100, 4300, 4200, 5118], W = cw.reduce((a, b) => a + b);
-  const head = ["Quelle", "Verfasser (TATTEA): Haltung · Abstand · Absicht", "Bild von Sparta bzw. Athen", "Glaubwürdig? Tatsache ✓ / Wertung ✗ – weil …"];
+  const head = ["Quelle", "Verfasser (TATTEA): Haltung · Abstand · Absicht · woher sein Wissen?", "Bild von Sparta bzw. Athen", "Glaubwürdig? Tatsache ✓ / Wertung ✗ – weil …"];
   const c = (t, w, o = {}) => new TableCell({ width: { size: w, type: WidthType.DXA }, verticalAlign: o.v, shading: o.fill ? { type: ShadingType.CLEAR, color: "auto", fill: o.fill } : undefined,
     borders: { top: thin, bottom: thin, left: thin, right: thin }, margins: { top: 60, bottom: 60, left: 100, right: 100 }, children: Array.isArray(t) ? t : [P(t, { size: o.size || 19, bold: o.bold, color: o.color, after: 0 })] });
   const rows = [new TableRow({ tableHeader: true, children: head.map((t, i) => c(t, cw[i], { fill: C.dark, bold: true, color: C.white, size: 19 })) })];
@@ -50,7 +51,7 @@ function tabelle() {
     P([R(D.titel, { font: "Cambria", bold: true, size: 30 })], { after: 60 }),
     P([R("1  Stellt eure Quellen nacheinander vor (je 2 Min.). Die anderen füllen dabei die Zeile in Stichworten aus und fragen einmal nach: „Tatsache oder Wertung?“", { size: 20, bold: true })], { after: 100 }),
     new Table({ layout: TableLayoutType.FIXED, columnWidths: cw, width: { size: W, type: WidthType.DXA }, rows }),
-    P([R("2  Beurteilt gemeinsam die Aussage: „" + D.urteil + "“ Jeder schreibt das Urteil in ganzen Sätzen ins Heft (15 Min.).", { size: 20, bold: true })], { before: 140, after: 0 }),
+    P([R("2  Beurteilt gemeinsam die Aussage: „" + D.urteil + "“ Jeder schreibt das Urteil in ganzen Sätzen ins Heft (14 Min.).", { size: 20, bold: true })], { before: 140, after: 0 }),
   ];
 }
 
