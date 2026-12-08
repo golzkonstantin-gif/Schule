@@ -20,13 +20,13 @@ function karte(k, W) {
     P([R("Leitfrage: ", { bold: true, size: 21, color: C.terra }), R(q.leitfrage, { bold: true, size: 21 })], { fill: C.sand, after: 100 }),
     P([R("1  Lies die Quelle allein und markiere (7 Min.): ", { bold: true, size: 19 }), R("unterstreichen", { size: 19, underline: {} }), R(" = Aussage " + q.bild + "  ·  ", { size: 19 }),
       R("Wellenlinie", { size: 19, underline: { type: "wave" } }), R(" = Wertung des Verfassers.", { size: 19 })], { after: 40 }),
-    P([R("2  Füllt die Karte zu viert aus: Stichworte mit Zeilenangaben (9 Min.). Legt dazu " + (k === "C" ? "den Sparta-Text und den Athen-Text" : "den Sparta-Text") + " der letzten Stunden daneben.", { bold: true, size: 19 })], { after: 100 }),
+    P([R("2  Füllt die Karte zu viert aus (11 Min.): a) und b) in Stichworten mit Zeilenangaben, c) in ganzen Sätzen.", { bold: true, size: 19 })], { after: 100 }),
   ];
   D.aufgaben.forEach(([op, , f], i) => {
     out.push(P([R(String.fromCharCode(97 + i) + ")  ", { bold: true, size: 19, color: C.terra }), R(f(k), { size: 19, bold: true })], { after: 20, before: 40 }));
-    out.push(lines(W - 200, i === 2 ? 6 : 5, 360));
+    out.push(lines(W - 200, i === 2 ? 7 : 4, 360));
   });
-  out.push(P([R("In der Stammgruppe stellst du deine Quelle mit dieser Karte in 3 Minuten vor.", { italics: true, size: 17, color: C.muted })], { before: 80, after: 0 }));
+  out.push(P([R("In der Stammgruppe stellst du deine Quelle mit dieser Karte in 2 Minuten vor.", { italics: true, size: 17, color: C.muted })], { before: 80, after: 0 }));
   return out;
 }
 function kartenSeite(k1, k2) {
@@ -48,9 +48,9 @@ function tabelle() {
   return [
     P([R("GESCHICHTE · KLASSE 11 · STAMMGRUPPE", { bold: true, size: 16, color: C.terra })], { after: 30 }),
     P([R(D.titel, { font: "Cambria", bold: true, size: 30 })], { after: 60 }),
-    P([R("1  Stellt eure Quellen nacheinander vor (je 3 Min.). Die anderen füllen dabei die Zeile in Stichworten aus.", { size: 20, bold: true })], { after: 100 }),
+    P([R("1  Stellt eure Quellen nacheinander vor (je 2 Min.). Die anderen füllen dabei die Zeile in Stichworten aus und fragen einmal nach: „Tatsache oder Wertung?“", { size: 20, bold: true })], { after: 100 }),
     new Table({ layout: TableLayoutType.FIXED, columnWidths: cw, width: { size: W, type: WidthType.DXA }, rows }),
-    P([R("2*  Beurteilt gemeinsam: Welche Quelle ist für das Bild Spartas am glaubwürdigsten, welche am wenigsten? Begründet in zwei Sätzen im Heft (8 Min.).", { size: 20, bold: true })], { before: 140, after: 0 }),
+    P([R("2  Beurteilt gemeinsam die Aussage: „" + D.urteil + "“ Jeder schreibt das Urteil in ganzen Sätzen ins Heft (12 Min.).", { size: 20, bold: true })], { before: 140, after: 0 }),
   ];
 }
 
