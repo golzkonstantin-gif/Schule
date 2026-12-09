@@ -98,20 +98,34 @@ phase(2, PHASEN[1], 2, "alle · 9 Min.",
     sagen: "„TATTEA kennt ihr aus der Einleitung. Heute ist es euer Werkzeug für das Sachurteil: Wie weit kann ich dem Verfasser trauen? Autor: Ist er Bewunderer, Gegner oder Prüfer? Entstehungszeit: War er dabei, oder weiß er es aus zweiter Hand? Textsorte und Adressat: Will er loben, abwerten oder erklären? Und dann trennt ihr: Tatsache – also überprüfbare Angaben – oder Wertung – Lob, Kritik, Meinung. Und ihr fragt: Was lässt er weg?“",
     warnung: "Glaubwürdig ist nie die ganze Quelle, sondern einzelne Aussagen.",
     fragen: "„Was ist eine Wertung?“ – „Was bedeutet ‚Abstand‘?“" })); }
-// 6 Modell
-{ const s = slide(); title(s, "So geht's – ein Beispiel", 2); tag(s, "Pseudo-Xenophon", C.sand, C.dark);
-  [["stelle1", "Stelle 1"], ["stelle2", "Stelle 2"]].forEach(([key, lab], i) => { const [z, t] = D.modell[key]; const y = 1.3 + i * 2.05;
-    txt(s, lab + " · " + z, { x: 0.45, y, w: 9.1, h: 0.5, bold: true, color: C.terra });
-    panel(s, t, 0.45, y + 0.5, 9.1, 1.4, { fill: C.sand, line: C.sand, italic: true }); });
-  num(s); s.addNotes(notiz({ zeit: "13–15 Min. · Modell, laut gedacht (die Klasse hört zu; Quelle aus der Probeklausur im Hefter)",
-    sagen: "„Ich zeige euch an einem Text, den ihr kennt, wie ich denke. " + D.modell.denken.map(([a, b]) => a + ": " + b).join(" – ") + "“",
+// 6–7 Modell in zwei Schritten (wie Aufgabe b und c der Expertenkarte), Markierung sichtbar
+{ const s = slide(); title(s, "Beispiel 1: Wer schreibt?", 2); tag(s, "wie Aufgabe b)", C.sand, C.dark);
+  txt(s, "Pseudo-Xenophon (aus der Probeklausur)", { x: 0.45, y: 1.25, w: 9.1, h: 0.5, color: C.muted, bold: true });
+  [["Autor", "Gegner der Demokratie", "→ parteiisch"], ["Entstehungszeit", "Perikles-Zeit, Athen", "→ Augenzeuge"], ["Textsorte", "Streitschrift", "→ abwerten"]].forEach(([a, b, c], i) => {
+    const y = 1.9 + i * 1.1;
+    s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 0.45, y, w: 9.1, h: 0.95, rectRadius: 0.06, fill: { color: C.sand }, line: { color: C.sand } });
+    txt(s, a, { x: 0.65, y, w: 2.75, h: 0.95, bold: true, valign: "middle", color: C.terra });
+    txt(s, b, { x: 3.35, y, w: 3.35, h: 0.95, valign: "middle" });
+    txt(s, c, { x: 6.75, y, w: 2.75, h: 0.95, valign: "middle", bold: true }); });
+  num(s); s.addNotes(notiz({ zeit: "13–15 Min. · Modell, laut gedacht – Schritt 1 (die Klasse hört zu; Quelle aus der Probeklausur im Hefter)",
+    sagen: "„Ich zeige euch an einem Text, den ihr kennt, genau das, was ihr gleich auf der Expertenkarte macht. Zuerst Aufgabe b: Wer schreibt? Der Autor ist ein Adliger und Gegner der Demokratie – also parteiisch. Er schreibt zur Zeit des Perikles in Athen – er hat die Demokratie selbst erlebt. Und es ist eine Streitschrift – er will die Demokratie schlechtmachen. Das heißt: Bei allem, was er sagt, frage ich mich, ob es zu dieser Absicht passt.“" })); }
+{ const s = slide(); title(s, "Beispiel 2: Was glaube ich?", 2); tag(s, "wie Aufgabe c)", C.sand, C.dark);
+  [["stelle1", "Tatsache ✓ – gegen seine Absicht zugegeben", "sng", "1F4E79"], ["stelle2", "Wertung ✗ – passt zu seiner Absicht", "wavy", C.terra]].forEach(([key, lab, u, col], i) => {
+    const [z, t] = D.modell[key]; const y = 1.3 + i * 1.95;
+    txt(s, lab + " (" + z + ")", { x: 0.45, y, w: 9.1, h: 0.5, bold: true, color: col });
+    s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 0.45, y: y + 0.55, w: 9.1, h: 1.2, rectRadius: 0.06, fill: { color: C.sand }, line: { color: C.sand } });
+    txt(s, [{ text: t, options: { underline: { style: u, color: col }, italic: true } }], { x: 0.65, y: y + 0.55, w: 8.7, h: 1.2, valign: "middle" }); });
+  txt(s, [{ text: "unterstreichen", options: { underline: { style: "sng" } } }, { text: " = Aussage   ·   " }, { text: "Wellenlinie", options: { underline: { style: "wavy" } } }, { text: " = Wertung" }],
+    { x: 0.45, y: 5.0, w: 9.1, h: 0.45, color: C.muted, bold: true });
+  num(s); s.addNotes(notiz({ zeit: "15–16 Min. · Modell – Schritt 2",
+    sagen: "„Jetzt Aufgabe c: Was glaube ich ihm? Stelle 1: Das Volk rudert die Schiffe und macht Athen mächtig. Das gibt ein Gegner der Demokratie zu – gegen seine eigene Absicht. Und wir wissen: Die Theten waren Ruderer. Das unterstreiche ich – eine Tatsache, die glaube ich. Stelle 2: Das Volk sei ungebildet und gemein. Das passt genau zu seiner Absicht – eine Wertung, Wellenlinie, die glaube ich ihm nicht.“",
     warnung: "Ein Gegner kann trotzdem Wahres berichten – gerade dann, wenn er etwas gegen seine Absicht zugibt." })); }
-// 7 Musterurteil
-{ const s = slide(); title(s, "So sieht das Sachurteil aus", 2); loesung(s);
+// 8 Musterurteil
+{ const s = slide(); title(s, "Beispiel 3: das Urteil", 2); loesung(s);
   txt(s, D.modell.urteil.join(" "), { x: 0.45, y: 1.3, w: 9.1, h: 3.0 });
   panel(s, "Parteiisch heißt nicht wertlos.", 0.45, 4.45, 9.1, 0.8, { fill: C.dark, line: C.dark, color: C.gold, bold: true });
-  num(s); s.addNotes(notiz({ zeit: "15–19 Min.",
-    sagen: "„So sieht das Ergebnis aus: drei Sätze – wer, was glaubwürdig ist, was nicht. Genau so schreibt ihr gleich Aufgabe c auf eurer Expertenkarte.“",
+  num(s); s.addNotes(notiz({ zeit: "16–19 Min.",
+    sagen: "„Und so sieht das Ergebnis aus: drei Sätze – wer, was glaubwürdig ist, was nicht. Genau so schreibt ihr gleich Aufgabe c auf eurer Expertenkarte.“",
     fragen: D.pruef.map((x, i) => (i + 1) + ") „" + x[0] + "“ → " + x[1]).join("  "),
     uebergang: "„Ihr habt gesehen, wie man mit TATTEA eine Quelle prüft. Jetzt prüft jeder von euch allein eine Quelle über Sparta oder Athen – sie liegt schon an eurem Platz. Am Ende habt ihr eine Expertenkarte mit einem Urteil in ganzen Sätzen.“" })); }
 
@@ -121,7 +135,7 @@ phase(3, PHASEN[2], 3, "allein · 18 Min.",
   "Expertenkarte, c) in ganzen Sätzen", "In deiner Gruppe stellst du deine Quelle vor",
   { zeit: "19–39 Min. · Verarbeiten (V), indirekt – Einzelarbeit",
     sagen: "„Jeder hat eine eigene Quelle. Lest allein und markiert: unterstreichen heißt Aussage über Sparta, Wellenlinie heißt Wertung des Verfassers. Dann füllt ihr allein die Expertenkarte aus – a und b in Stichworten, c in ganzen Sätzen.“",
-    tun: "Aufgabenverständnis: „Was macht ihr als Erstes? Was habt ihr am Ende?“ – eine Person antwortet. Dann Folie 9 (Operatoren). In der Einzelarbeit wird nicht gesprochen. Herumgehen mit dem Hilfeblatt – zuerst zu den B- und D-Lesern, jedem die Check-Frage: „" + D.check + "“." });
+    tun: "Aufgabenverständnis: „Was macht ihr als Erstes? Was habt ihr am Ende?“ – eine Person antwortet. Dann Folie 10 (Operatoren). In der Einzelarbeit wird nicht gesprochen. Herumgehen mit dem Hilfeblatt – zuerst zu den B- und D-Lesern, jedem die Check-Frage: „" + D.check + "“." });
 // 9 Operatoren
 { const s = slide(); title(s, "Die drei Aufgaben", 3); tag(s, "Operatoren", C.sand, C.dark);
   [["a) beschreiben", "wiedergeben, was im Text steht"], ["b) erläutern", "erklären, warum er so schreibt"], ["c) beurteilen", "begründet entscheiden: glaubwürdig?"]].forEach(([a, b], i) => {
@@ -140,7 +154,7 @@ phase(4, PHASEN[3], 3, "Gruppe · 23 Min.",
   { zeit: "39–48 Min. · Verarbeiten (V), Gruppe",
     sagen: "„Jeder von euch ist jetzt Experte für eine Quelle. Aber erst alle vier zusammen zeigen, was über Sparta wirklich gesichert ist. Stellt eure Quelle in zwei Minuten vor: Bild und Urteil. Die anderen tragen ein und fragen einmal nach: Tatsache oder Wertung?“",
     tun: "Tabelle_Stammgruppe austeilen. Zeit streng halten (2 Min. je Quelle, Doppelbesetzungen teilen sich die Zeit).",
-    uebergang: "„Jetzt habt ihr alle vier Quellen. Damit beurteilt ihr eine Aussage – das ist euer gemeinsames Urteil.“ → Folie 11" });
+    uebergang: "„Jetzt habt ihr alle vier Quellen. Damit beurteilt ihr eine Aussage – das ist euer gemeinsames Urteil.“ → Folie 12" });
 // 11 Urteil
 { const s = slide(); title(s, "Euer Urteil", 3); tag(s, "Gruppe · 14 Min.");
   panel(s, "Merke: " + D.merksatz, 0.45, 1.3, 9.1, 1.15, { fill: C.sand, line: C.sand, bold: true });
@@ -157,7 +171,7 @@ phase(5, PHASEN[4], 4, "alle · 25 Min.",
   "dein Rat im Heft", "Präsentationen zum Peloponnesischen Krieg",
   { zeit: "62–67 Min. · Auswerten (A) – nie streichen",
     sagen: "„Jede Gruppe hat das ganze Puzzle und ein Urteil. Jetzt setzen wir es an der Tafel zusammen und lösen eure Vermutung vom Anfang auf. Am Ende schreibt jeder allein – das ist unser Zielcheck.“",
-    tun: "Jede Gruppe nennt vom Platz aus eine Zeile (Gruppe 1: A und B). Du trägst ins Tafelbild ein (Tafelskizze: Handreichung), alle prüfen ihre Tabelle. Danach Folien 13–14 zum Abgleich." });
+    tun: "Jede Gruppe nennt vom Platz aus eine Zeile (Gruppe 1: A und B). Du trägst ins Tafelbild ein (Tafelskizze: Handreichung), alle prüfen ihre Tabelle. Danach Folien 14–15 zum Abgleich." });
 // 13–14 Puzzle
 const kurz = {
   A: ["Xenophon: Athener, Bewunderer, Augenzeuge", "✓ Erziehung   ✗ Lob   – Heloten fehlen"],
