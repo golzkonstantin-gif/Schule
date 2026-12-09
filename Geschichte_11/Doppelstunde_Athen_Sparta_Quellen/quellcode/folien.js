@@ -56,7 +56,7 @@ const PHASEN = ["Wissen prüfen", "Werkzeug", "Allein", "Gruppe", "Auswerten"];
 { const s = slide(); aviva(s, 0);
   txt(s, D.titel, { x: 0.45, y: 0.15, w: 6.6, h: 1.05, fontSize: TITLE, bold: true, fontFace: H, valign: "middle" });
   txt(s, D.ziel, { x: 0.45, y: 1.3, w: 9.1, h: 0.95, bold: true, color: C.terra, valign: "middle" });
-  [["Wissen prüfen", "7"], ["Werkzeug: TATTEA", "9"], ["Allein: eine Quelle prüfen", "21"], ["Gruppe: gemeinsames Urteil", "23"], ["Auswerten: dein Rat", "25"]].forEach(([t, m], i) => {
+  [["Wissen prüfen", "7"], ["Werkzeug: TATTEA", "9"], ["Allein: eine Quelle prüfen", "18"], ["Gruppe: gemeinsames Urteil", "23"], ["Auswerten: dein Rat", "28"]].forEach(([t, m], i) => {
     const y = 2.4 + i * 0.58;
     s.addText(String(i + 1), { isTextBox: true, shape: pres.shapes.OVAL, x: 0.45, y: y + 0.02, w: 0.5, h: 0.5, fill: { color: C.terra }, color: C.white, fontFace: H, fontSize: MIN, bold: true, align: "center", valign: "middle", margin: 0 });
     txt(s, t, { x: 1.1, y, w: 6.5, h: 0.55, valign: "middle" });
@@ -116,13 +116,12 @@ phase(2, PHASEN[1], 2, "alle · 9 Min.",
     uebergang: "„Ihr habt gesehen, wie man mit TATTEA eine Quelle prüft. Jetzt prüft jeder von euch allein eine Quelle über Sparta oder Athen – sie liegt schon an eurem Platz. Am Ende habt ihr eine Expertenkarte mit einem Urteil in ganzen Sätzen.“" })); }
 
 // 8 Phase 3
-phase(3, PHASEN[2], 3, "allein · 21 Min.",
-  ["Lies deine Quelle allein und markiere. (7 Min.)", "Fülle allein die Expertenkarte aus. (11 Min.)", "Vergleiche c) mit den anderen Lesern. (3 Min.)"],
+phase(3, PHASEN[2], 3, "allein · 18 Min.",
+  ["Lies deine Quelle allein und markiere. (7 Min.)", "Fülle allein die Expertenkarte aus. (11 Min.)"],
   "Expertenkarte, c) in ganzen Sätzen", "In deiner Gruppe stellst du deine Quelle vor",
-  { zeit: "19–42 Min. · Verarbeiten (V), indirekt – Einzelarbeit, dann kurzer Expertenabgleich",
-    sagen: "„Jeder hat eine eigene Quelle. Lest allein und markiert: unterstreichen heißt Aussage über Sparta, Wellenlinie heißt Wertung des Verfassers. Dann füllt ihr allein die Expertenkarte aus – a und b in Stichworten, c in ganzen Sätzen. Zum Schluss trefft ihr euch drei Minuten im Stehen mit allen, die dieselbe Quelle haben, und vergleicht euer Urteil zu c.“",
-    tun: "Aufgabenverständnis: „Was macht ihr als Erstes? Was habt ihr am Ende?“ – eine Person antwortet. Dann Folie 9 (Operatoren). In der Einzelarbeit wird nicht gesprochen. Herumgehen mit dem Hilfeblatt – zuerst zu den B- und D-Lesern, jedem die Check-Frage: „" + D.check + "“. Expertenabgleich (Min. 39–42): A am Fenster, B an der Tür, C an der Tafel, D hinten – Ecken vorher festlegen; du stehst bei B oder D.",
-    warnung: "Beim Abgleich wird nur c) verglichen und ergänzt – nicht neu angefangen." });
+  { zeit: "19–39 Min. · Verarbeiten (V), indirekt – Einzelarbeit",
+    sagen: "„Jeder hat eine eigene Quelle. Lest allein und markiert: unterstreichen heißt Aussage über Sparta, Wellenlinie heißt Wertung des Verfassers. Dann füllt ihr allein die Expertenkarte aus – a und b in Stichworten, c in ganzen Sätzen.“",
+    tun: "Aufgabenverständnis: „Was macht ihr als Erstes? Was habt ihr am Ende?“ – eine Person antwortet. Dann Folie 9 (Operatoren). In der Einzelarbeit wird nicht gesprochen. Herumgehen mit dem Hilfeblatt – zuerst zu den B- und D-Lesern, jedem die Check-Frage: „" + D.check + "“." });
 // 9 Operatoren
 { const s = slide(); title(s, "Die drei Aufgaben", 3); tag(s, "Operatoren", C.sand, C.dark);
   [["a) beschreiben", "wiedergeben, was im Text steht"], ["b) erläutern", "erklären, warum er so schreibt"], ["c) beurteilen", "begründet entscheiden: glaubwürdig?"]].forEach(([a, b], i) => {
@@ -138,7 +137,7 @@ phase(3, PHASEN[2], 3, "allein · 21 Min.",
 phase(4, PHASEN[3], 3, "Gruppe · 23 Min.",
   ["Stellt eure Quellen vor, A bis D (je 2 Min.).", "Füllt dabei alle die Tabelle aus.", "Beurteilt die Aussage auf der nächsten Folie. (14 Min.)"],
   "Tabelle und euer Urteil in ganzen Sätzen", "Puzzle an der Tafel und Auflösung",
-  { zeit: "42–51 Min. · Verarbeiten (V), Gruppe",
+  { zeit: "39–48 Min. · Verarbeiten (V), Gruppe",
     sagen: "„Jeder von euch ist jetzt Experte für eine Quelle. Aber erst alle vier zusammen zeigen, was über Sparta wirklich gesichert ist. Stellt eure Quelle in zwei Minuten vor: Bild und Urteil. Die anderen tragen ein und fragen einmal nach: Tatsache oder Wertung?“",
     tun: "Tabelle_Stammgruppe austeilen. Zeit streng halten (2 Min. je Quelle, Doppelbesetzungen teilen sich die Zeit).",
     uebergang: "„Jetzt habt ihr alle vier Quellen. Damit beurteilt ihr eine Aussage – das ist euer gemeinsames Urteil.“ → Folie 11" });
@@ -147,7 +146,7 @@ phase(4, PHASEN[3], 3, "Gruppe · 23 Min.",
   panel(s, "Merke: " + D.merksatz, 0.45, 1.3, 9.1, 1.15, { fill: C.sand, line: C.sand, bold: true });
   txt(s, "Beurteilt die Aussage: „" + D.urteil + "“", { x: 0.45, y: 2.6, w: 9.1, h: 1.4, bold: true, valign: "middle" });
   panel(s, "Bezieht Position, belegt mit den Quellen – jeder schreibt in ganzen Sätzen ins Heft.", 0.45, 4.1, 9.1, 1.15, { fill: C.dark, line: C.dark, color: C.gold, bold: true });
-  num(s); s.addNotes(notiz({ zeit: "51–65 Min. · Pflicht, nicht kürzen",
+  num(s); s.addNotes(notiz({ zeit: "48–62 Min. · Pflicht, nicht kürzen",
     sagen: "„Merkt euch: Zwei Zeugen, von denen einer beim anderen abschreibt, sind nur ein Zeuge. Beurteilen heißt: Position beziehen und mit Belegen aus den Quellen begründen. Besprecht es gemeinsam – aber jeder schreibt.“",
     tun: "Herumgehen. Impulse bei Bedarf: „Woher hat Plutarch die Krypteia?“ – „Woher kennt Plutarch die Erziehung?“ (Einleitung: Xenophon) – „Gibt es eine Quelle von einem Spartaner?“",
     fragen: "Erwartung: teilweise richtig – gesichert ist, was unabhängige Quellen mit unterschiedlicher Haltung als Tatsache berichten (Argumente: Handreichung)." })); }
@@ -156,7 +155,7 @@ phase(4, PHASEN[3], 3, "Gruppe · 23 Min.",
 phase(5, PHASEN[4], 4, "alle · 25 Min.",
   ["Nennt eure Zeile – ich trage sie an der Tafel ein.", "Prüft euer Urteil am Muster.", "Auflösung: Wer lobt Sparta am meisten?", "Schreibe allein deinen Rat. (7 Min.)"],
   "dein Rat im Heft", "Präsentationen zum Peloponnesischen Krieg",
-  { zeit: "65–70 Min. · Auswerten (A) – nie streichen",
+  { zeit: "62–67 Min. · Auswerten (A) – nie streichen",
     sagen: "„Jede Gruppe hat das ganze Puzzle und ein Urteil. Jetzt setzen wir es an der Tafel zusammen und lösen eure Vermutung vom Anfang auf. Am Ende schreibt jeder allein – das ist unser Zielcheck.“",
     tun: "Jede Gruppe nennt vom Platz aus eine Zeile (Gruppe 1: A und B). Du trägst ins Tafelbild ein (Tafelskizze: Handreichung), alle prüfen ihre Tabelle. Danach Folien 13–14 zum Abgleich." });
 // 13–14 Puzzle
@@ -177,21 +176,21 @@ const kurz = {
 // 15 Urteil – Muster
 { const s = slide(); title(s, "Euer Urteil – Muster", 4); loesung(s);
   txt(s, D.urteilMuster.join(" "), { x: 0.45, y: 1.3, w: 9.1, h: 4.0 });
-  num(s); s.addNotes(notiz({ zeit: "70–73 Min.",
+  num(s); s.addNotes(notiz({ zeit: "67–70 Min.",
     tun: "Erst eine Gruppe ihr Urteil vorlesen lassen, dann das Muster zeigen.",
     fragen: "„Hat die Gruppe Position bezogen? Belegt? An die Unabhängigkeit gedacht?“",
     sagen: "Nur wenn nach der Krypteia gefragt wird: „Platon beschreibt die Krypteia nur als Abhärtung – ohne Tötungen. Ob regelmäßig getötet wurde, ist in der Forschung umstritten.“" })); }
 // 16 Aha
 { const s = slide(); title(s, "Auflösung", 4); tag(s, "Aha");
   D.aha.forEach((t, i) => panel(s, t, 0.45, 1.3 + i * 1.36, 9.1, 1.26, { fill: i ? C.white : C.dark, line: i ? C.terra : C.dark, color: i ? C.dark : C.gold, bold: !i }));
-  num(s); s.addNotes(notiz({ zeit: "73–76 Min.",
+  num(s); s.addNotes(notiz({ zeit: "70–73 Min.",
     tun: "Zurück zur Strichliste der Daumenabfrage.",
     sagen: "„Ausgerechnet der Athener lobt Sparta am meisten – er war Nutznießer Spartas. Kein Spartaner schreibt; die Forschung spricht vom ‚spartanischen Trugbild‘. Und unser Sparta-Text aus der letzten Stunde ist kein zusätzlicher Beweis: Er beruht selbst auf diesen Quellen. Die Forschung gleicht unabhängige Quellen ab – genau wie ihr heute.“" })); }
 // 17 Dein Rat
 { const s = slide(); title(s, "Dein Rat", 4); tag(s, "allein · 7 Min.");
   txt(s, D.abschluss, { x: 0.45, y: 1.3, w: 9.1, h: 2.6, bold: true, valign: "middle" });
   panel(s, "„Ich rate dir, …, weil …“ – im Heft, in ganzen Sätzen.", 0.45, 4.1, 9.1, 1.1, { fill: C.sand, line: C.sand });
-  num(s); s.addNotes(notiz({ zeit: "76–83 Min. schreiben · 83–86 zwei vorlesen · 86–88 Folie 1: Ziel erreicht? · 2 Min. Puffer",
+  num(s); s.addNotes(notiz({ zeit: "73–80 Min. schreiben · 80–83 zwei vorlesen · 83–85 Folie 1: Ziel erreicht? · 5 Min. Puffer",
     sagen: "„Jetzt allein: Berate deinen Mitschüler. Schreib, was du ihm rätst und warum.“ – Am Ende, Folie 1: „Habt ihr das Ziel erreicht? Für eure Präsentationen gilt: Jede Quelle mit TATTEA prüfen und mit einer zweiten, unabhängigen vergleichen – eure Hauptquelle Thukydides ist ein Athener.“",
     fragen: "Prüfkriterien beim Vorlesen: Position (Rat) – Sachargument (Abstand, Absicht, Tatsache/Wertung, unabhängige Quellen) – „weil“. Argumente: Handreichung." })); }
 

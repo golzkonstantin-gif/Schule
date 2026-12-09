@@ -129,7 +129,7 @@ module.exports = {
     ["erläutern", "Zusammenhänge erklären: Warum schreibt er so? Nutze die Einleitung.",
       () => "Erläutere, wie Haltung, Abstand und Absicht des Verfassers dieses Bild prägen und woher er sein Wissen hat (TATTEA: Autor – Entstehungszeit – Textsorte und Adressat)."],
     ["beurteilen", "begründet entscheiden – mit Belegen aus der Quelle und aus TATTEA",
-      () => "Beurteile die Glaubwürdigkeit der Quelle (Sachurteil, Schritt 4a). Unterscheide dabei Tatsachen und Wertungen und berücksichtige, was der Verfasser verschweigt. Schreibe zwei bis drei ganze Sätze."],
+      () => "Beurteile die Glaubwürdigkeit der Quelle (Sachurteil, Schritt 4a). Unterscheide dabei Tatsachen und Wertungen und berücksichtige, was der Verfasser verschweigt."],
   ],
   // Modell an Pseudo-Xenophon (bekannt aus der Probeklausur; Zeilen wie auf dem Quellenblatt dort)
   modell: {
