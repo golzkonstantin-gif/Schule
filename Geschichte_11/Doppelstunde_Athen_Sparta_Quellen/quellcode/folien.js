@@ -156,7 +156,7 @@ phase(4, PHASEN[3], 3, "Gruppe · 23 Min.",
     tun: "Tabelle_Stammgruppe austeilen. Zeit streng halten (2 Min. je Quelle, Doppelbesetzungen teilen sich die Zeit).",
     uebergang: "„Jetzt habt ihr alle vier Quellen. Damit beurteilt ihr eine Aussage – das ist euer gemeinsames Urteil.“ → Folie 12" });
 // 11 Urteil
-{ const s = slide(); title(s, "Euer Urteil", 3); tag(s, "Gruppe · 14 Min.");
+{ const s = slide(); title(s, "Phase 4: Euer Urteil", 3); tag(s, "Gruppe · 14 Min.");
   panel(s, "Merke: " + D.merksatz, 0.45, 1.3, 9.1, 1.15, { fill: C.sand, line: C.sand, bold: true });
   txt(s, "Beurteilt die Aussage: „" + D.urteil + "“", { x: 0.45, y: 2.6, w: 9.1, h: 1.4, bold: true, valign: "middle" });
   panel(s, "Bezieht Position, belegt mit den Quellen – jeder schreibt in ganzen Sätzen ins Heft.", 0.45, 4.1, 9.1, 1.15, { fill: C.dark, line: C.dark, color: C.gold, bold: true });
@@ -188,7 +188,7 @@ const kurz = {
     txt(s, kurz[k][1], { x: 1.25, y: y + 0.95, w: 8.15, h: 0.85, valign: "middle", color: C.muted }); });
   num(s); s.addNotes(notiz({ sagen: "„Vergleicht mit eurer Tabelle und ergänzt, was fehlt.“" })); });
 // 15 Urteil – Muster
-{ const s = slide(); title(s, "Euer Urteil – Muster", 4); loesung(s);
+{ const s = slide(); title(s, "Muster zu eurem Urteil", 4); loesung(s);
   txt(s, D.urteilMuster.join(" "), { x: 0.45, y: 1.3, w: 9.1, h: 4.0 });
   num(s); s.addNotes(notiz({ zeit: "65–69 Min.",
     tun: "Erst eine Gruppe ihr Urteil vorlesen lassen, dann das Muster zeigen.",
