@@ -5,6 +5,7 @@ const { Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthT
 const { C, lines } = require("./lib.js");
 const D = require("./data.js");
 const [, , ART, OUT] = process.argv;
+const LOES = ART === "loesung";
 const R = (t, o = {}) => new TextRun({ text: t, font: o.font || "Calibri", size: o.size || 20, bold: o.bold, italics: o.italics, color: o.color || C.dark, underline: o.underline });
 const P = (runs, o = {}) => new Paragraph({ alignment: o.align, spacing: { after: o.after ?? 40, before: o.before ?? 0, line: o.line },
   shading: o.fill ? { type: ShadingType.CLEAR, color: "auto", fill: o.fill } : undefined, children: Array.isArray(runs) ? runs : [R(runs, o)] });
@@ -42,15 +43,17 @@ function tabelle() {
   const c = (t, w, o = {}) => new TableCell({ width: { size: w, type: WidthType.DXA }, verticalAlign: o.v, shading: o.fill ? { type: ShadingType.CLEAR, color: "auto", fill: o.fill } : undefined,
     borders: { top: thin, bottom: thin, left: thin, right: thin }, margins: { top: 60, bottom: 60, left: 100, right: 100 }, children: Array.isArray(t) ? t : [P(t, { size: o.size || 19, bold: o.bold, color: o.color, after: 0 })] });
   const rows = [new TableRow({ tableHeader: true, children: head.map((t, i) => c(t, cw[i], { fill: C.dark, bold: true, color: C.white, size: 19 })) })];
-  Object.entries(D.QUELLEN).forEach(([k, q]) => rows.push(new TableRow({ cantSplit: true, height: { value: 2050, rule: HeightRule.EXACT },
+  Object.entries(D.QUELLEN).forEach(([k, q]) => rows.push(new TableRow({ cantSplit: true, height: { value: 2050, rule: LOES ? HeightRule.ATLEAST : HeightRule.EXACT },
     children: [c([P([R(k + "  ", { bold: true, size: 26, color: C.terra, font: "Cambria" }), R(q.kurz, { bold: true, size: 21 })], { after: 20 }),
-      P(q.titel.split(": ")[1], { size: 16, color: C.muted, after: 0 })], cw[0], { fill: C.sand }), c("", cw[1]), c("", cw[2]), c("", cw[3])] })));
+      P(q.titel.split(": ")[1], { size: 16, color: C.muted, after: 0 })], cw[0], { fill: C.sand }),
+      ...[1, 2, 3].map(i => c(LOES ? D.raster[k][i - 1] : "", cw[i], { size: 18 }))] })));
   return [
-    P([R("GESCHICHTE · KLASSE 11 · GRUPPE", { bold: true, size: 16, color: C.terra })], { after: 30 }),
+    P([R("GESCHICHTE · KLASSE 11 · GRUPPE" + (LOES ? " · LÖSUNG – NUR FÜR DIE LEHRKRAFT" : ""), { bold: true, size: 16, color: C.terra })], { after: 30 }),
     P([R(D.titel, { font: "Cambria", bold: true, size: 30 })], { after: 60 }),
     P([R("1  Stellt eure Quellen nacheinander vor (je 2 Min.). Die anderen füllen dabei die Zeile in Stichworten aus und fragen einmal nach: „Tatsache oder Wertung?“", { size: 20, bold: true })], { after: 100 }),
     new Table({ layout: TableLayoutType.FIXED, columnWidths: cw, width: { size: W, type: WidthType.DXA }, rows }),
     P([R("2  Beurteilt gemeinsam die Aussage: „" + D.urteil + "“ Jeder schreibt das Urteil in ganzen Sätzen ins Heft (14 Min.).", { size: 20, bold: true })], { before: 140, after: 0 }),
+    ...(LOES ? [P([R("Muster-Urteil: ", { bold: true, size: 18, color: C.terra }), R(D.urteilMuster.join(" "), { size: 18 })], { before: 80, after: 0 })] : []),
   ];
 }
 

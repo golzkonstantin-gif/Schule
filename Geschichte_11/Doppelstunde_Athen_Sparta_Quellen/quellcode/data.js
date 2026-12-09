@@ -161,6 +161,21 @@ module.exports = {
     C: ["Athener im Krieg · Rede, Wortlaut von Thukydides · Lobrede", "Athen offen, frei, gleich; Sparta abgeschottet, Drill", "harte Erziehung Spartas ✓ (auch A, B) · Selbstlob ✗ · Ausgeschlossene verschwiegen"],
     D: ["Philosoph, kein Athener · Rückblick nach 371 · Abhandlung", "ungleich, Männermangel, Heloten-Gefahr, nur Krieg", "Zahlen, Gründe ✓ (prüfende Absicht) · Kritiker aus Rückschau"],
   },
+  // Ausgefülltes Raster (Erwartung für die Gruppentabelle): [Verfasser, Bild, Glaubwürdig?]
+  raster: {
+    A: [`Athener, aber Bewunderer und Nutznießer Spartas (Landgut, Söhne in Sparta) · Zeitgenosse, Augenzeuge – Wissen aus erster Hand · Lobschrift: Lykurgs Ordnung als Vorbild`,
+      `Sparta trotz weniger Einwohner mächtig (${Z("A", "Als ich einmal", "nicht mehr")}) · staatliche Erziehung mit Strafen, Gehorsam, Abhärtung (${Z("A", "Lykurg dagegen", "schlecht gestohlen")}) · heute Verfall, Gold (${Z("A", "Wenn mich aber", "Lykurg gehorchen")})`,
+      "✓ Tatsachen zur Erziehung (Augenzeuge; auch C berichtet harte Erziehung) · ✗ Lob: „glücklich“, „überaus weise“ · Lücke: Heloten fehlen · für ihn spricht: gibt Verfall zu"],
+    B: [`Grieche der Römerzeit, Priester, Bewunderer Lykurgs · ca. 500 Jahre nach Spartas Blütezeit – zweite Hand: stützt sich auf Xenophon und Aristoteles (${Z("B", "wie Aristoteles berichtet")}) · Lebensbeschreibung: Lykurg als großer Gesetzgeber`,
+      `Aussetzung schwacher Kinder (${Z("B", "Ein neugeborenes Kind", "noch der Stadt")}) · Erziehung zu Gehorsam und Kampf · Krypteia: Tötung von Heloten (${Z("B", "Sie war von folgender Art", "den sie ergriffen")}) · Lykurg selbst gerecht`,
+      `Krypteia nur nach Aristoteles – kein eigener Beleg · Erziehung von Xenophon übernommen · ✗ Vermutung „erst später grausam“ (${Z("B", "Ich aber glaube nicht", "gegen sie erhoben")}) soll Lykurg entlasten · selbst: nichts ist unbestritten (${Z("B", "Über den Gesetzgeber", "in der er lebte")})`],
+    C: [`Thukydides: Athener, Feldherr, Zeitgenosse; Redner Perikles · 431/30 v. Chr., im Krieg gegen Sparta · Wissen aus Erinnerung und von Gewährsleuten, Wortlaut selbst gestaltet (${Z("C", "Thukydides über die Reden", "tatsächlich Gesagten gehalten")}) · Trauer- und Lobrede: Mut machen`,
+      `Athen: Vorbild, Gleichheit vor dem Gesetz, Ämter nach Tüchtigkeit, auch Arme, frei und offen, „Schule Griechenlands“ · Sparta („jene“): weist Fremde aus, mühsamer Drill, braucht Verbündete (${Z("C", "Auch in der Vorbereitung", "Land der anderen ein")})`,
+      "✓ Tatsachen über Sparta nebenbei genannt (Fremdenausweisung, harte Erziehung – auch bei A) · ✗ Selbstlob im Krieg („Vorbild“, „Schule Griechenlands“) · Lücke: Frauen, Sklaven, Metöken ausgeschlossen · Wortlaut nicht gesichert"],
+    D: ["Philosoph, kein athenischer Bürger, weder für Athen noch für Sparta Partei · um 330 v. Chr., Rückblick nach Spartas Niederlage 371 · Wissen aus eigener Forschung (über 150 Verfassungen) · Abhandlung über die beste Verfassung: prüfen, nicht loben",
+      `Heloten als ständige Gefahr · Besitz ungleich, Land in wenigen Händen, zwei Fünftel bei Frauen · nicht einmal 1000 Spartiaten → Untergang (${Z("D", "Die einen besitzen", "zugrunde gegangen")}) · arme, bestechliche Ephoren · Verlust des Bürgerrechts · nur auf Krieg ausgerichtet`,
+      "✓ konkrete Zahlen und Tatsachen; Heloten-Gefahr passt zur Krypteia bei B · Wertungen („schlecht geregelt“) begründet · aber: Kritiker aus der Rückschau, sucht Fehler · vergleichsweise am glaubwürdigsten"],
+  },
   stolpersteine: {
     A: ["„Er war dabei, also stimmt alles.“ → Augenzeuge heißt nicht neutral: Er ist Nutznießer Spartas.", "„Ein Athener ist gegen Sparta.“ → Einleitung lesen: verbannt, Landgut von Sparta.", "Übersehen, was fehlt: Die Heloten kommen nicht vor."],
     B: ["„Alt = nah dran.“ → 100 n. Chr. ist rund 500 Jahre nach Spartas Blütezeit.", "Lykurgs Gesetze und Plutarchs eigene Meinung verwechseln → ab „Ich aber glaube nicht“ spricht Plutarch selbst.", "„Die Krypteia ist erfunden.“ → Er bezweifelt nur, dass Lykurg sie eingeführt hat."],
