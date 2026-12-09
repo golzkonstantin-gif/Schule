@@ -37,7 +37,7 @@ const wl = (n) => Array.from({ length: n }, () => p(t("\t"), { tabs: [{ type: Ta
   const x = [...kopf("Warum wurde der König hingerichtet? Warum Robespierre?", "Arbeitstext · Lies Abschnitt für Abschnitt und markiere die Gründe. Schreibe die Frage an den Rand: Warum?", false)];
   D.text.forEach(([b, tit, body]) => {
     x.push(p([t(b + "  ", { font: "Cambria", bold: true, size: 28, color: ACC }), t(tit, { bold: true, size: 23, color: NAVY })], { before: 100, after: 30, keepNext: true }));
-    x.push(table([W], [[cell(p(t(body, { size: 24 }), { align: AlignmentType.BOTH, line: 300, after: 0 }), W, { fill: L1, b: { top: nb, bottom: nb, right: nb, left: sd(ACC, 24) } })]]));
+    x.push(table([W], [[cell(p(t(body, { size: 26 }), { align: AlignmentType.BOTH, line: 320, after: 0 }), W, { fill: L1, b: { top: nb, bottom: nb, right: nb, left: sd(ACC, 24) } })]]));
   });
   await save("Text_Stunde7_" + KL + ".docx", x, "Arbeitstext");
 
