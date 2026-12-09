@@ -81,7 +81,7 @@ phase(1, PHASEN[0], 1, "allein · 7 Min.",
     uebergang: "„Ihr wisst wieder, wie Sparta aufgebaut war. Aber woher wissen wir das eigentlich – und stimmt es? Jetzt bekommt ihr ein Werkzeug, mit dem ihr Quellen prüft. Am Ende dieser Phase habt ihr ein Musterurteil gesehen, wie ihr es gleich selbst schreibt.“" })); }
 
 // 4 Phase 2
-phase(2, PHASEN[1], 2, "alle · 9 Min.",
+phase(2, PHASEN[1], 2, "Plenum · 9 Min.",
   ["Stimme ab: Wer lobt Sparta wohl am meisten?", "Hör zu: So prüft TATTEA die Glaubwürdigkeit.", "Beantworte die Prüffragen."],
   "Musterurteil zu Pseudo-Xenophon", "Jeder prüft allein eine Quelle",
   { zeit: "10–11 Min. · Informieren (I), direkt",
@@ -166,7 +166,7 @@ phase(4, PHASEN[3], 3, "Gruppe · 23 Min.",
     fragen: "Erwartung: teilweise richtig – gesichert ist, was unabhängige Quellen mit unterschiedlicher Haltung als Tatsache berichten (Argumente: Handreichung)." })); }
 
 // 12 Phase 5
-phase(5, PHASEN[4], 4, "alle · 28 Min.",
+phase(5, PHASEN[4], 4, "Plenum · 28 Min.",
   ["Vergleicht eure Tabelle mit der Lösung. (3 Min.)", "Eine Gruppe liest ihr Urteil vor. (4 Min.)", "Auflösung: Wer lobt Sparta am meisten? (3 Min.)", "Schreibe allein deinen Rat. (7 Min.)"],
   "dein Rat im Heft", "Präsentationen zum Peloponnesischen Krieg",
   { zeit: "62–65 Min. · Auswerten (A) – nie streichen",
