@@ -34,15 +34,15 @@ const children = [
   table(W, [2000, 2500, 5138], ["Tisch", "Quellen", "Hinweis"], [
     ["Gruppe 1 (5)", "A, B, B, C, D", "zwei Plutarch-Leser"],
     ["Gruppe 2 (5)", "A, B, C, D, D", "zwei Aristoteles-Leser"],
-    ["Gruppe 3 (4)", "A, B, C, D", "hier B und D an sichere Leser"],
+    ["Gruppe 3 (4)", "A, B, C, D", "B und D hier ohne zweiten Leser – früh prüfen"],
   ], { size: 18 }),
-  table(W, [2400, 7238], ["Quelle", "Hinweis zur Vergabe"], [
+  table(W, [2400, 7238], ["Quelle", "Hinweis für dein Umhergehen"], [
     ["A Xenophon", "mittlerer Text; das stärkste Argument ist das Schweigen (Heloten fehlen) – Impuls „Wer fehlt?“"],
     ["B Plutarch", "schwer (Abstand, eigene Meinung erkennen) – stärkere Leser"],
     ["C Perikles-Rede", "mittel; „jene“ = Spartaner, Zusatz 1,22 wichtig"],
     ["D Aristoteles", "schwer und dicht – stärkere Leser"],
   ], { size: 18 }),
-  p("Tische vor der Stunde stellen; Quellenblatt und Expertenkarte vorher auf die Plätze legen.", { size: 18, before: 60 }),
+  p("**Verteilung per Los (Entscheidung der Lehrkraft):** 14 Lose mit Buchstabe und Tisch: A1, A2, A3 · B1, B1, B2, B3 · C1, C2, C3 · D1, D2, D2, D3. Jeder zieht beim Hereinkommen, setzt sich an seinen Tisch und bekommt dort Quellenblatt und Expertenkarte (Stapel je Tisch vorbereiten). Tische vor der Stunde stellen und nummerieren. Weil gelost wird, beim Umhergehen zuerst prüfen, wer B und D hat – vor allem an Tisch 3.", { size: 18, before: 60 }),
   h("Verlauf"),
   table(W, [850, 1400, 4588, 2000, 800], ["Min.", "Phase", "Ablauf und Ansage", "Warum?", "Folie"], [
     ["0–3", "A Ankommen", "Ziel und Leitfrage: „Heute übt ihr einen Klausurteil: das Sachurteil zur Glaubwürdigkeit. Ihr schreibt drei Urteile.“", "Transparenz, Schwerpunkt", "1"],

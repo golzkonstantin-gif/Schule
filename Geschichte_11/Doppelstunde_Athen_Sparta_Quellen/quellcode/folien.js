@@ -62,7 +62,7 @@ const PHASEN = ["Wissen prüfen", "Werkzeug", "Allein", "Gruppe", "Auswerten"];
     txt(s, t, { x: 1.1, y, w: 6.5, h: 0.55, valign: "middle" });
     txt(s, m + " Min.", { x: 7.6, y, w: 1.95, h: 0.55, valign: "middle", align: "right", color: C.muted }); });
   num(s); s.addNotes(notiz({ zeit: "0–3 Min. · Ankommen (A)",
-    tun: "Vor der Stunde: drei Gruppentische stellen (5 – 5 – 4), auf jeden Platz Quellenblatt und Expertenkarte (Verteilung: Handreichung), Schnipsel Schaubild_Sparta_Schnipsel geschnitten bereitlegen.",
+    tun: "Vor der Stunde: drei Gruppentische stellen und nummerieren (5 – 5 – 4). Lose beim Hereinkommen ziehen lassen (A1–A3, B1, B1, B2, B3, C1–C3, D1, D2, D2, D3); am Tisch Quellenblatt und Expertenkarte nach Buchstabe austeilen, Schnipsel Schaubild_Sparta_Schnipsel geschnitten bereitlegen.",
     sagen: "„Unsere Leitfrage heute: " + D.leitfrage + " Euer Ziel steht hier: " + D.ziel + " Das ist ein Klausurteil – das Sachurteil zur Glaubwürdigkeit, Schritt 4a. Für jede Phase gibt es eine Folie: was ihr jetzt tut, was ihr am Ende habt und was danach kommt.“",
     uebergang: "„Bevor wir Quellen prüfen, brauchen wir unser Wissen über Sparta – ohne das merkt ihr nicht, was eine Quelle weglässt oder übertreibt.“" })); }
 
