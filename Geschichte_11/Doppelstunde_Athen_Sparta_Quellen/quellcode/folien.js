@@ -166,12 +166,12 @@ phase(4, PHASEN[3], 3, "Gruppe · 23 Min.",
     fragen: "Erwartung: teilweise richtig – gesichert ist, was unabhängige Quellen mit unterschiedlicher Haltung als Tatsache berichten (Argumente: Handreichung)." })); }
 
 // 12 Phase 5
-phase(5, PHASEN[4], 4, "alle · 25 Min.",
-  ["Nennt eure Zeile – ich trage sie an der Tafel ein.", "Prüft euer Urteil am Muster.", "Auflösung: Wer lobt Sparta am meisten?", "Schreibe allein deinen Rat. (7 Min.)"],
+phase(5, PHASEN[4], 4, "alle · 28 Min.",
+  ["Vergleicht eure Tabelle mit der Lösung. (3 Min.)", "Eine Gruppe liest ihr Urteil vor. (4 Min.)", "Auflösung: Wer lobt Sparta am meisten? (3 Min.)", "Schreibe allein deinen Rat. (7 Min.)"],
   "dein Rat im Heft", "Präsentationen zum Peloponnesischen Krieg",
-  { zeit: "62–67 Min. · Auswerten (A) – nie streichen",
-    sagen: "„Jede Gruppe hat das ganze Puzzle und ein Urteil. Jetzt setzen wir es an der Tafel zusammen und lösen eure Vermutung vom Anfang auf. Am Ende schreibt jeder allein – das ist unser Zielcheck.“",
-    tun: "Jede Gruppe nennt vom Platz aus eine Zeile (Gruppe 1: A und B). Du trägst ins Tafelbild ein (Tafelskizze: Handreichung), alle prüfen ihre Tabelle. Danach Folien 14–15 zum Abgleich." });
+  { zeit: "62–65 Min. · Auswerten (A) – nie streichen",
+    sagen: "„Jede Gruppe hat jetzt eine vollständige Tabelle und ein Urteil. Zuerst prüft ihr eure Tabelle an der Lösung, dann vergleichen wir ein Urteil mit dem Muster, dann löse ich eure Vermutung vom Anfang auf. Zum Schluss schreibt jeder allein – das ist unser Zielcheck.“",
+    tun: "Folien 14–15 zeigen; die Gruppen gleichen ihre Tabelle ab und ergänzen (kein Tafelbild nötig – alle Gruppen haben dieselbe Tabelle). Dann Folie 16 (Urteil), 17 (Auflösung), 18 (Rat)." });
 // 13–14 Puzzle
 const kurz = {
   A: ["Xenophon: Athener, Bewunderer, Augenzeuge", "✓ Erziehung   ✗ Lob   – Heloten fehlen"],
@@ -190,21 +190,21 @@ const kurz = {
 // 15 Urteil – Muster
 { const s = slide(); title(s, "Euer Urteil – Muster", 4); loesung(s);
   txt(s, D.urteilMuster.join(" "), { x: 0.45, y: 1.3, w: 9.1, h: 4.0 });
-  num(s); s.addNotes(notiz({ zeit: "67–70 Min.",
+  num(s); s.addNotes(notiz({ zeit: "65–69 Min.",
     tun: "Erst eine Gruppe ihr Urteil vorlesen lassen, dann das Muster zeigen.",
     fragen: "„Hat die Gruppe Position bezogen? Belegt? An die Unabhängigkeit gedacht?“",
     sagen: "Nur wenn nach der Krypteia gefragt wird: „Platon beschreibt die Krypteia nur als Abhärtung – ohne Tötungen. Ob regelmäßig getötet wurde, ist in der Forschung umstritten.“" })); }
 // 16 Aha
 { const s = slide(); title(s, "Auflösung", 4); tag(s, "Aha");
   D.aha.forEach((t, i) => panel(s, t, 0.45, 1.3 + i * 1.36, 9.1, 1.26, { fill: i ? C.white : C.dark, line: i ? C.terra : C.dark, color: i ? C.dark : C.gold, bold: !i }));
-  num(s); s.addNotes(notiz({ zeit: "70–73 Min.",
+  num(s); s.addNotes(notiz({ zeit: "69–72 Min.",
     tun: "Zurück zur Strichliste der Daumenabfrage.",
     sagen: "„Ausgerechnet der Athener lobt Sparta am meisten – er war Nutznießer Spartas. Kein Spartaner schreibt; die Forschung spricht vom ‚spartanischen Trugbild‘. Und unser Sparta-Text aus der letzten Stunde ist kein zusätzlicher Beweis: Er beruht selbst auf diesen Quellen. Die Forschung gleicht unabhängige Quellen ab – genau wie ihr heute.“" })); }
 // 17 Dein Rat
 { const s = slide(); title(s, "Dein Rat", 4); tag(s, "allein · 7 Min.");
   txt(s, D.abschluss, { x: 0.45, y: 1.3, w: 9.1, h: 2.6, bold: true, valign: "middle" });
   panel(s, "„Ich rate dir, …, weil …“ – im Heft, in ganzen Sätzen.", 0.45, 4.1, 9.1, 1.1, { fill: C.sand, line: C.sand });
-  num(s); s.addNotes(notiz({ zeit: "73–80 Min. schreiben · 80–83 zwei vorlesen · 83–85 Folie 1: Ziel erreicht? · 5 Min. Puffer",
+  num(s); s.addNotes(notiz({ zeit: "72–79 Min. schreiben · 79–82 zwei vorlesen · 82–84 Folie 1: Ziel erreicht? · 6 Min. Puffer",
     sagen: "„Jetzt allein: Berate deinen Mitschüler. Schreib, was du ihm rätst und warum.“ – Am Ende, Folie 1: „Habt ihr das Ziel erreicht? Für eure Präsentationen gilt: Jede Quelle mit TATTEA prüfen und mit einer zweiten, unabhängigen vergleichen – eure Hauptquelle Thukydides ist ein Athener.“",
     fragen: "Prüfkriterien beim Vorlesen: Position (Rat) – Sachargument (Abstand, Absicht, Tatsache/Wertung, unabhängige Quellen) – „weil“. Argumente: Handreichung." })); }
 
