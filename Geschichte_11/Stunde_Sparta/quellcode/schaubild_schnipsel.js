@@ -9,5 +9,5 @@ const bild = () => new Paragraph({ alignment: AlignmentType.CENTER, children: [n
 const schnitt = new Paragraph({ spacing: { before: 1700, after: 500 }, border: { bottom: { style: BorderStyle.DASHED, size: 6, color: "998C77", space: 1 } },
   children: [new TextRun({ text: "✂", font: "Segoe UI Symbol", size: 18, color: "998C77" })] });
 const doc = new Document({ sections: [{ properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 500, bottom: 300, left: 280, right: 280 } } },
-  children: [kopf(), bild(), schnitt, kopf(), bild()] }] });
+  children: [bild(), schnitt, bild()] }] });
 Packer.toBuffer(doc).then(b => { fs.writeFileSync(OUT, b); console.log("done"); });
