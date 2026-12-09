@@ -68,16 +68,16 @@ const PHASEN = ["Wissen prüfen", "Werkzeug", "Allein", "Gruppe", "Auswerten"];
 
 // 2 Phase 1
 phase(1, PHASEN[0], 1, "allein · 7 Min.",
-  ["Fülle das Schaubild aus dem Gedächtnis aus. (5 Min.)", "Vergleiche mit der Lösung und korrigiere. (2 Min.)"],
-  "korrigiertes Schaubild Sparta", "ein Werkzeug, mit dem ihr Quellen prüft",
+  ["Fülle das Schaubild aus dem Gedächtnis aus. (5 Min.)", "Vergleiche mit der Lösung, korrigiere, klebe ein. (2 Min.)"],
+  "korrigiertes Schaubild im Heft", "ein Werkzeug, mit dem ihr Quellen prüft",
   { zeit: "3–10 Min. · Vorwissen (V), Wissens-Check",
-    tun: "Schaubild_Sparta_stumm austeilen. Hefte und Hefter zu.",
+    tun: "Schnipsel Schaubild_Sparta_Schnipsel austeilen (vorher schneiden). Hefte und Hefter zu. Nach der Korrektur ins Heft kleben.",
     sagen: "„Füllt das Schaubild allein aus dem Gedächtnis aus: Gruppen, Ämter, Pfeile. Fünf Minuten, ohne Hefter.“",
     fragen: "nach der Lösungsfolie: „Wer hatte politische Rechte?“ – „Wer kontrollierte die Könige?“ – „Wie viele Heloten kamen auf einen Spartiaten?“" });
 // 3 Lösung
 { const s = slide(); title(s, "Sparta – Lösung", 1); loesung(s);
   bild(s, SP + "Schaubild_Sparta_Loesung.png", notiz({ zeit: "8–10 Min.",
-    sagen: "„Korrigiert mit einer anderen Farbe.“",
+    sagen: "„Korrigiert mit einer anderen Farbe und klebt den Schnipsel ins Heft.“",
     uebergang: "„Ihr wisst wieder, wie Sparta aufgebaut war. Aber woher wissen wir das eigentlich – und stimmt es? Jetzt bekommt ihr ein Werkzeug, mit dem ihr Quellen prüft. Am Ende dieser Phase habt ihr ein Musterurteil gesehen, wie ihr es gleich selbst schreibt.“" })); }
 
 // 4 Phase 2
