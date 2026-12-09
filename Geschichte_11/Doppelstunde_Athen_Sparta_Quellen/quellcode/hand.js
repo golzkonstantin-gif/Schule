@@ -24,7 +24,7 @@ const children = [
   p("–  **Quellen_Expertengruppen** (4 Seiten, je eine Quelle, einseitig): A 3×, B 4×, C 3×, D 4× (+ je 1 für dich) – jeder bekommt nur seine Quelle.", { size: 19 }),
   p("–  **Expertenkarten** (A4 quer, schneiden): Seite 1 (A | B) 4×, Seite 2 (C | D) 4×.", { size: 19 }),
   p("–  **Tabelle_Stammgruppe** (A4 quer) 14×.", { size: 19 }),
-  p("–  **Schaubild_Sparta_Schnipsel** (aus Stunde_Sparta, 2 Schnipsel pro A4) 7× drucken und schneiden – die Schüler kleben das korrigierte Schaubild ins Heft.", { size: 19 }),
+  p("–  **Schaubild_Sparta_Schnipsel** (aus Stunde_Sparta, 2 × A5 quer pro A4) 7× drucken und in der Mitte durchschneiden – die Schüler kleben das korrigierte Schaubild ins Heft.", { size: 19 }),
   p("–  **Hilfeblatt_Lehrkraft** nur für dich. Pseudo-Xenophon haben die Schüler im Hefter (Probeklausur); evtl. ein paar Kopien von Quelle_PseudoXenophon.", { size: 19 }),
   p("**Quellentexte:** eigene Übersetzung nach dem griechischen Text, gekürzt – vor dem Druck bitte mit einer Schulausgabe oder einem Quellenband abgleichen.", { size: 18, italics: true, color: C.muted, before: 60 }),
   h("Sitzordnung und Verteilung (14 Schüler)"),
