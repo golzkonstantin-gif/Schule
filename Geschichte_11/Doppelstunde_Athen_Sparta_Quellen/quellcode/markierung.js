@@ -1,0 +1,40 @@
+// Lehrerfassung der Markierung (wie auf der Expertenkarte gefordert): U = unterstreichen (Aussage über Sparta bzw. Athen), W = Wellenlinie (Wertung des Verfassers).
+module.exports = {
+  A: {
+    U: ["Sparta, obwohl es zu den Städten mit den wenigsten Einwohnern gehört", "setzte über die Knaben einen Mann aus den höchsten Ämtern",
+      "die Knaben zu versammeln und streng zu bestrafen, wenn einer nachlässig war, und stellte ihm junge Männer mit Peitschen zur Seite",
+      "ordnete er an, sie durch Barfußgehen zu kräftigen", "dass sie das ganze Jahr über nur ein einziges Gewand trügen", "erlaubte er ihnen, manches zu stehlen",
+      "Wer dabei erwischt wurde, bekam viele Schläge, weil er schlecht gestohlen hatte",
+      "dass sie früher fürchteten, im Besitz von Gold gesehen zu werden; jetzt aber gibt es welche, die sich sogar damit brüsten"],
+    W: ["sich als die mächtigste und berühmteste Griechenlands erwiesen hat", "durch deren Befolgung sie glücklich wurden", "bewundere ich und halte ihn für überaus weise",
+      "verweichlichen sie die Füße der Knaben durch Sandalen und verzärteln ihre Körper", "So herrscht dort große Scheu, verbunden mit großem Gehorsam.",
+      "weder dem Gott noch den Gesetzen des Lykurg gehorchen"],
+    luecke: "Was fehlt: Die Heloten, auf deren Arbeit alles beruht, kommen nicht vor. – Kap. 14 gibt den Verfall gegen die eigene Absicht zu.",
+  },
+  B: {
+    U: ["Ein neugeborenes Kind aufzuziehen, stand nicht im Belieben des Vaters", "Sie untersuchten das Kind", "schickten sie es an einen Abgrund am Taygetos-Gebirge",
+      "Lesen und Schreiben lernten sie nur so viel wie nötig", "gut zu gehorchen, Mühsal zu ertragen und im Kampf zu siegen",
+      "schickten von Zeit zu Zeit die verständigsten jungen Männer aufs Land, jeden nur mit einem Dolch und dem nötigsten Proviant",
+      "nachts aber kamen sie auf die Wege und töteten jeden Heloten, den sie ergriffen"],
+    W: ["In all dem findet sich keine Spur von Ungerechtigkeit oder Habgier", "in Sparta sei der Freie am freiesten und der Sklave am meisten Sklave",
+      "eine so abscheuliche Einrichtung", "Ich vermute vielmehr, dass die Spartiaten erst später so grausam wurden"],
+    luecke: "Herkunft des Wissens: Z. 1–4 (nichts unbestritten) und „wie Aristoteles berichtet“ – zweite Hand. Ab „Ich aber glaube nicht“ spricht Plutarch selbst (Vermutung).",
+  },
+  C: {
+    U: ["nicht auf wenige, sondern auf die Mehrheit ausgerichtet", "Vor dem Gesetz haben in privaten Streitigkeiten alle das gleiche Recht",
+      "nicht nach seiner Herkunft, sondern nach seiner Tüchtigkeit", "wer arm ist, aber der Stadt etwas Gutes leisten kann, wird nicht durch sein geringes Ansehen daran gehindert",
+      "Unsere Stadt halten wir für alle offen, und niemals weisen wir Fremde aus", "Bei der Erziehung streben jene schon von Jugend an durch mühsame Übung nach Mannhaftigkeit",
+      "Die Lakedaimonier ziehen nicht allein, sondern mit allen ihren Verbündeten gegen unser Land"],
+    W: ["eher sind wir selbst für manche ein Vorbild", "Frei leben wir im Staat und ebenso im alltäglichen Umgang ohne Misstrauen",
+      "wir aber leben ungezwungen und gehen doch nicht weniger mutig den gleichen Gefahren entgegen", "Unsere ganze Stadt ist die Schule Griechenlands"],
+    luecke: "Was fehlt: Frauen, Sklaven und Metöken waren ausgeschlossen. – „jene“ = die Spartaner. – Zusatz 1,22: Wortlaut von Thukydides gestaltet.",
+  },
+  D: {
+    U: ["die Heloten haben die Spartaner oft angegriffen", "Die einen besitzen ein übermäßig großes Vermögen, die anderen ein ganz kleines", "das Land in die Hände weniger gelangt",
+      "Vom gesamten Land gehören fast zwei Fünftel Frauen", "die Zahl der Spartiaten aber nicht einmal tausend betrug", "ist am Mangel an Männern zugrunde gegangen",
+      "die Ephoren kommen aber aus dem ganzen Volk", "Wer ihn nicht zahlen kann, hat keinen Anteil am Bürgerrecht", "auf einen Teil der Tugend ausgerichtet, die kriegerische"],
+    W: ["sie lauern gleichsam ständig auf deren Unglück", "Schlecht geregelt ist auch das Ephorat", "die wegen ihrer Armut bestechlich sind",
+      "Auch die Speisegemeinschaften sind nicht gut geregelt", "weil sie nicht verstanden, Muße zu haben, und keine andere Übung kannten, die wichtiger wäre als der Krieg"],
+    luecke: "Besonderheit: Wertungen sind mit Zahlen und Tatsachen begründet; Rückblick nach Spartas Niederlage 371 v. Chr.",
+  },
+};
