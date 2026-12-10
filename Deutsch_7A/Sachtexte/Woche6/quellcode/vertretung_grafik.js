@@ -1,6 +1,6 @@
 // Vertretungsstunde 10.12.: „Eine Grafik auswerten“ (LB S. 188, Balkendiagramm „Die meistgesprochenen Sprachen weltweit“).
 // MODE=klasse: Aufgabenblatt für die Klasse (1 Seite, auch zum Projizieren) · MODE=vertretung: Hinweise + Lösungen für die Vertretungslehrkraft
-// PL=1: Handreichung Polnisch für S-PL. Ohne Farbflächen; Zeiten nur im Blatt für die Vertretungslehrkraft.
+// MODE=klasse_pl: Aufgabenblatt zweisprachig (deutsch/polnisch) für S-PL · PL=1: Handreichung Polnisch für S-PL. Ohne Farbflächen; Zeiten nur im Blatt für die Vertretungslehrkraft.
 const fs = require("fs");
 const { Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, BorderStyle } = require("docx");
 const NAVY = "1E2761", MUTED = "5B6B8C", RED = "D9534F", GREEN = "2E9E6B", PLC = "5B4A8A", BLUE = "3F7CC4";
@@ -37,6 +37,35 @@ if (MODE === "klasse") {
     p([t("Fertig? ", { bold: true }), t("Lies deine Sätze noch einmal und verbessere mit Grün.", { it: true })], { before: 140, after: 0 }),
   ];
   name = "Vertretung_10-12_Grafik_auswerten_Aufgaben";
+} else if (MODE === "klasse_pl") {
+  // Zweisprachiges Aufgabenblatt für S-PL: Auftrag deutsch wie auf dem Klassenblatt, darunter polnisch
+  const PS = 21;
+  const pl = (x, ind = 340) => p(t(x, { size: 20, it: true, color: PLC }), { after: 50, indent: { left: ind } });
+  const st2 = (xs) => xs.flatMap(([de, po], i) => [p([t(`${i + 1}. `, { bold: true, size: PS, color: NAVY }), t(de, { size: PS })], { after: 0, indent: { left: 340, hanging: 340 } }), pl(po)]);
+  const hd2 = (de, po) => p([t(de, { bold: true, size: 25, color: NAVY, font: "Cambria" }), t("  ·  " + po, { size: 21, it: true, color: PLC })], { before: 120, after: 40, keepNext: true });
+  children = [
+    p([t("Eine Grafik auswerten", { bold: true, size: 34, color: NAVY, font: "Cambria" }), t("  ·  Analiza wykresu", { size: 24, it: true, color: PLC }), t("   Lehrbuch S. 188 · Heft", { size: 20, it: true, color: MUTED })], { after: 60 }),
+    box([p([t("Ziel: ", { bold: true, color: RED, size: PS }), t(ZIEL, { it: true, size: PS })], { after: 20 }), p([t("Cel: ", { bold: true, color: RED, size: 20 }), t("Potrafię przeanalizować wykres słupkowy i streścić jego treść pełnymi zdaniami.", { it: true, size: 20, color: PLC })], { after: 0 })], RED),
+    p(t("Wskazówka: Polecenia są po niemiecku i po polsku. Piszesz w zeszycie po niemiecku.", { size: 20, it: true, color: PLC }), { before: 80, after: 40 }),
+    p([t("Schreibt die Überschrift ins Heft: ", { bold: true, size: PS }), t("Eine Grafik auswerten – Die meistgesprochenen Sprachen weltweit", { size: PS })], { after: 0 }),
+    pl("Napiszcie w zeszycie tytuł (po niemiecku, jak wyżej).", 0),
+    hd2("0  Methode lesen", "Przeczytaj metodę"),
+    ...st2([["Lies im Lehrbuch den Kasten „Methode: Grafiken auswerten“ (S. 188 unten).", "Przeczytaj w podręczniku ramkę „Methode: Grafiken auswerten“ (s. 188 na dole)."], ["Merke dir die drei Schritte: genau betrachten – Zahlen untersuchen – in ganzen Sätzen zusammenfassen.", "Zapamiętaj trzy kroki: dokładnie obejrzeć – zbadać liczby – streścić pełnymi zdaniami."]]),
+    hd2("1  Das Diagramm untersuchen (Aufgabe 1)", "Zbadaj wykres (zadanie 1)"),
+    ...st2([["Sieh dir das Balkendiagramm auf S. 188 genau an: Überschrift, Achsen, Quelle.", "Dokładnie obejrzyj wykres słupkowy na s. 188: tytuł, osie, źródło."], ["Beantworte die vier Fragen aus Aufgabe 1 in ganzen Sätzen im Heft.", "Odpowiedz w zeszycie pełnymi zdaniami na cztery pytania z zadania 1."], ["Nenne bei den drei höchsten Werten die Sprache und die ungefähre Zahl (z. B. „ca. … Millionen“).", "Przy trzech najwyższych wartościach podaj język i przybliżoną liczbę (np. „ca. … Millionen“)."]]),
+    hd2("2  Die Grafik zusammenfassen (Aufgabe 2)", "Streść wykres (zadanie 2)"),
+    ...st2([["Schreibe eine Zusammenfassung der Grafik ins Heft. Nutze die Satzanfänge aus Aufgabe 2.", "Napisz w zeszycie streszczenie wykresu. Użyj początków zdań z zadania 2."], ["Schreibe im Präsens und in ganzen Sätzen.", "Pisz w czasie teraźniejszym (Präsens) i pełnymi zdaniami."], ["Formuliere zum Schluss ein Fazit: Was überrascht (nicht)? Begründe mit „Denn …“.", "Na końcu napisz wniosek: Co (nie) zaskakuje? Uzasadnij zdaniem, które zaczyna się od „Denn …“."]]),
+    box([
+      p([t("Prüfe deine Zusammenfassung: ", { bold: true, color: GREEN, size: PS })], { after: 10 }),
+      p(t("Thema und Quelle genannt? · die drei höchsten Werte mit Zahl? · Fazit mit Begründung? · Komma vor „dass“?", { size: PS }), { after: 20 }),
+      p(t("Sprawdź swoje streszczenie: Czy podałeś/podałaś temat i źródło? · Trzy najwyższe wartości z liczbą? · Wniosek z uzasadnieniem? · Przecinek przed „dass“?", { size: 20, it: true, color: PLC }), { after: 0 }),
+    ], GREEN),
+    hd2("3  Grafik und Text verbinden", "Połącz wykres z tekstem"),
+    ...st2([["Erinnere dich an den Text „Weltsprachen“ (S. 186): Dort werden drei Theorien genannt, was eine Weltsprache ist.", "Przypomnij sobie tekst „Weltsprachen“ (s. 186): są tam trzy teorie o tym, czym jest język światowy."], ["Entscheide: Zu welcher der drei Theorien passt dieses Diagramm?", "Zdecyduj: do której z trzech teorii pasuje ten wykres?"], ["Begründe deine Entscheidung in zwei Sätzen im Heft.", "Uzasadnij swoją decyzję w zeszycie w dwóch zdaniach."]]),
+    p([t("Fertig? ", { bold: true, size: PS }), t("Lies deine Sätze noch einmal und verbessere mit Grün.", { it: true, size: PS })], { before: 100, after: 0 }),
+    pl("Gotowe? Przeczytaj jeszcze raz swoje zdania i popraw na zielono.", 0),
+  ];
+  name = "Aufgaben_Polnisch_10-12_Grafik_auswerten";
 } else if (MODE === "vertretung") {
   const sz = 21;
   children = [
@@ -52,7 +81,7 @@ if (MODE === "klasse") {
       ["5′", "Zwei bis drei Schüler lesen ihre Zusammenfassung vor; die Klasse vergleicht mit der Lösung unten (vorlesen oder an die Tafel schreiben), alle verbessern mit Grün."],
       ["2′", "Hefte geschlossen lassen bzw. Zusammenfassungen einsammeln (wenn möglich), damit die Fachlehrkraft sie ansehen kann."],
     ].map(([z, x]) => p([t(z + "  ", { bold: true, size: sz, color: RED }), t(x, { size: sz })], { after: 30, indent: { left: 500, hanging: 500 } })),
-    p([t("Hinweis: ", { bold: true, size: sz }), t("Wer früher fertig ist, liest die eigenen Sätze noch einmal und verbessert mit Grün. S-PL (Schülerin mit Polnisch als Herkunftssprache) bekommt zusätzlich die Handreichung auf Polnisch.", { size: sz })], { before: 60, after: 0 }),
+    p([t("Hinweis: ", { bold: true, size: sz }), t("Wer früher fertig ist, liest die eigenen Sätze noch einmal und verbessert mit Grün. S-PL (Schülerin mit Polnisch als Herkunftssprache) bekommt das Aufgabenblatt zweisprachig (deutsch/polnisch) und die Handreichung mit Wortliste.", { size: sz })], { before: 60, after: 0 }),
     hd("Lösung Aufgabe 1"),
     ...[
       "Worüber? Über die zehn meistgesprochenen Sprachen der Welt.",
