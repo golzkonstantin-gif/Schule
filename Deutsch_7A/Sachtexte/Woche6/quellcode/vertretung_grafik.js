@@ -32,8 +32,8 @@ if (MODE === "klasse") {
       p([t("Prüfe deine Zusammenfassung: ", { bold: true, color: GREEN })], { after: 20 }),
       p(t("Thema und Quelle genannt? · die drei höchsten Werte mit Zahl? · Fazit mit Begründung? · Komma vor „dass“?", { size: 22 }), { after: 0 }),
     ], GREEN),
-    hd("* 3  Zusatz für Schnelle"),
-    ...steps(["Erinnere dich an den Text „Weltsprachen“ (S. 186): Zu welcher der drei Theorien passt dieses Diagramm? Begründe in zwei Sätzen.", "* Aufgabe 3 aus dem Lehrbuch: Stellt die Sprachen eurer Klasse als Balkendiagramm dar (Strichliste an der Tafel, dann Diagramm im Heft)."]),
+    hd("3  Grafik und Text verbinden"),
+    ...steps(["Erinnere dich an den Text „Weltsprachen“ (S. 186): Dort werden drei Theorien genannt, was eine Weltsprache ist.", "Entscheide: Zu welcher der drei Theorien passt dieses Diagramm?", "Begründe deine Entscheidung in zwei Sätzen im Heft."]),
     p([t("Fertig? ", { bold: true }), t("Lies deine Sätze noch einmal und verbessere mit Grün.", { it: true })], { before: 140, after: 0 }),
   ];
   name = "Vertretung_10-12_Grafik_auswerten_Aufgaben";
@@ -45,13 +45,14 @@ if (MODE === "klasse") {
     hd("Ablauf"),
     ...[
       ["5′", "Begrüßung, Aufgabenblatt austeilen bzw. projizieren, Ziel vorlesen. Überschrift ins Heft."],
-      ["5′", "0 Methode: Methodenkasten auf S. 188 still lesen lassen."],
+      ["3′", "0 Methode: Methodenkasten auf S. 188 still lesen lassen."],
       ["10′", "1 Diagramm untersuchen: vier Fragen in ganzen Sätzen (allein)."],
       ["15′", "2 Zusammenfassung schreiben mit den Satzanfängen aus dem LB (allein), dann mit dem grünen Prüfkasten selbst prüfen."],
-      ["7′", "Zwei bis drei Schüler lesen ihre Zusammenfassung vor; die Klasse vergleicht mit der Lösung unten (vorlesen oder an die Tafel schreiben), alle verbessern mit Grün."],
-      ["3′", "Hefte geschlossen lassen bzw. Zusammenfassungen einsammeln (wenn möglich), damit die Fachlehrkraft sie ansehen kann."],
+      ["5′", "3 Grafik und Text verbinden: Zu welcher Theorie aus „Weltsprachen“ (S. 186) passt das Diagramm? Begründung in zwei Sätzen (allein)."],
+      ["5′", "Zwei bis drei Schüler lesen ihre Zusammenfassung vor; die Klasse vergleicht mit der Lösung unten (vorlesen oder an die Tafel schreiben), alle verbessern mit Grün."],
+      ["2′", "Hefte geschlossen lassen bzw. Zusammenfassungen einsammeln (wenn möglich), damit die Fachlehrkraft sie ansehen kann."],
     ].map(([z, x]) => p([t(z + "  ", { bold: true, size: sz, color: RED }), t(x, { size: sz })], { after: 30, indent: { left: 500, hanging: 500 } })),
-    p([t("Für Schnelle: ", { bold: true, size: sz }), t("Zusatzaufgaben * 3 auf dem Aufgabenblatt. S-PL (Schülerin mit Polnisch als Herkunftssprache) bekommt zusätzlich die Handreichung auf Polnisch.", { size: sz })], { before: 60, after: 0 }),
+    p([t("Hinweis: ", { bold: true, size: sz }), t("Wer früher fertig ist, liest die eigenen Sätze noch einmal und verbessert mit Grün. S-PL (Schülerin mit Polnisch als Herkunftssprache) bekommt zusätzlich die Handreichung auf Polnisch.", { size: sz })], { before: 60, after: 0 }),
     hd("Lösung Aufgabe 1"),
     ...[
       "Worüber? Über die zehn meistgesprochenen Sprachen der Welt.",
@@ -62,7 +63,7 @@ if (MODE === "klasse") {
     p([t("Alle Werte (abgelesen, ca. in Mio.): ", { bold: true, size: 19, color: MUTED }), t(WERTE.map(([a, v]) => `${a} ${v}`).join(" · "), { size: 19, color: MUTED })], { before: 30, after: 0 }),
     hd("Beispiel-Zusammenfassung Aufgabe 2"),
     box([p(t("Die Grafik stellt die zehn meistgesprochenen Sprachen der Welt dar. Sie gibt an, wie viele Menschen diese Sprachen als Mutter- oder Zweitsprache sprechen. Die Zahlen stammen aus der Datenbank „Ethnologue“ aus dem Jahr 2020. Der höchste Wert ist Englisch mit etwa 1270 Millionen Sprecherinnen und Sprechern. Am zweithäufigsten wird Mandarin-Chinesisch gesprochen (ca. 1120 Millionen). An dritter Stelle steht Hindi mit ca. 640 Millionen, gefolgt von Spanisch und Französisch. Insgesamt überrascht nicht, dass sich unter den zehn meistgesprochenen Sprachen lediglich fünf europäische Sprachen befinden (Englisch, Spanisch, Französisch, Russisch, Portugiesisch). Denn sehr viele Menschen leben in Asien, zum Beispiel in China und Indien.", { size: sz }), { after: 0, line: 300 })], NAVY),
-    p([t("Zusatz (Bezug „Weltsprachen“, S. 186): ", { bold: true, size: sz }), t("Das Diagramm passt zur ersten Theorie – sie misst eine Weltsprache an der Zahl der Sprecherinnen und Sprecher (Mutter- und Fremd- bzw. Zweitsprache).", { size: sz })], { before: 100, after: 0 }),
+    p([t("Lösung Aufgabe 3 (Bezug „Weltsprachen“, S. 186): ", { bold: true, size: sz }), t("Das Diagramm passt zur ersten Theorie – sie misst eine Weltsprache an der Zahl der Sprecherinnen und Sprecher (Mutter- und Fremd- bzw. Zweitsprache).", { size: sz })], { before: 100, after: 0 }),
   ];
   name = "Vertretung_10-12_Grafik_auswerten_Hinweise_Loesung";
 } else {
@@ -74,7 +75,7 @@ if (MODE === "klasse") {
     plp("Zadanie 0: Przeczytaj w podręczniku ramkę „Methode: Grafiken auswerten“: 1. dokładnie obejrzyj wykres (tytuł, osie, źródło), 2. zbadaj liczby, 3. streść wyniki pełnymi zdaniami."),
     plp("Zadanie 1: Odpowiedz w zeszycie pełnymi zdaniami na 4 pytania: O czym informuje wykres? Jakie liczby są pokazane? Skąd pochodzą liczby? Które trzy wartości są najwyższe? (język + ok. liczba milionów)"),
     plp("Zadanie 2: Napisz streszczenie wykresu. Użyj początków zdań z podręcznika (Die Grafik stellt … dar. …). Pisz w czasie teraźniejszym (Präsens). Na końcu wniosek: Co (nie) zaskakuje? Uzasadnij: „Denn …“. Przed „dass“ przecinek."),
-    plp("* Dla szybkich: Do której teorii z tekstu „Weltsprachen“ (s. 186) pasuje wykres? Uzasadnij w dwóch zdaniach. Możesz też narysować wykres języków w waszej klasie."),
+    plp("Zadanie 3: Przypomnij sobie tekst „Weltsprachen“ (s. 186) – są tam trzy teorie, czym jest język światowy. Do której teorii pasuje wykres? Uzasadnij w zeszycie w dwóch zdaniach (po niemiecku)."),
     p(t("Wörter / Słówka", { bold: true, size: 22, color: NAVY, font: "Cambria" }), { before: 80, after: 30 }),
     ...VOK.map(([de, pl]) => p([t(de, { bold: true, size: 21 }), t("  –  " + pl, { size: 20, it: true, color: PLC })], { after: 20 })),
   ];
