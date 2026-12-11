@@ -137,3 +137,4 @@
 
 ### Stunde 7 (8C): Zeitstrahl mit Markierung (11.12. geplant)
 - Rückmeldung Lehrkraft: Lückenwörter am Zeitstrahl sollen gut schreibbar sein (Tuilerien und Nationalversammlung ersetzt durch Schloss und Abgeordnete). Statt H/E-Kürzelspalte: erst Lücken füllen, dann Hoffnungen gerade unterstreichen und Enttäuschung oder Angst mit Wellenlinie markieren. Folie 7 zeigt die Markierung mit je einem Beispiel; Stichproben mit Begründung, unbenotet.
+- Rückmeldung Lehrkraft (Stunde 7, 8C): „Robespierre“ und „Guillotine“ können die Schüler nicht schreiben. Beide sind keine Lücken mehr (Lücken jetzt u. a. Paris, Gericht, hingerichtet). Ablauf: vorlesen, einfüllen, Sicherung, Unterstreichen, Brief.

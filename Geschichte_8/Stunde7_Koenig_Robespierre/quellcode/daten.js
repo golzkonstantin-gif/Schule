@@ -4,10 +4,10 @@ const zs = [
   ["April 1792", "Frankreich erklärt {Österreich} den Krieg. Die ersten Schlachten gehen verloren. <e>Die Menschen haben Angst.</e>"],
   ["10. August 1792", "Pariser stürmen das {Schloss} des Königs. Der {König} wird abgesetzt. <h>Viele sehen einen Sieg.</h>"],
   ["22. September 1792", "Frankreich wird zur {Republik}. <h>Viele hoffen auf gleiche Rechte und Mitsprache.</h>"],
-  ["21. Januar 1793", "Der König wird mit der {Guillotine} hingerichtet. <h>Die einen jubeln,</h> <e>die anderen sind entsetzt.</e>"],
-  ["1793", "Der Wohlfahrtsausschuss unter {Robespierre} beginnt den {Terror}. <e>Das Brot bleibt knapp, die Menschen haben Angst.</e>"],
+  ["21. Januar 1793", "Der König wird in {Paris} hingerichtet. <h>Die einen jubeln,</h> <e>die anderen sind entsetzt.</e>"],
+  ["1793", "Der Wohlfahrtsausschuss unter Robespierre beginnt den {Terror}. Gegner kommen vor ein {Gericht}. <e>Das Brot bleibt knapp, die Menschen haben Angst.</e>"],
   ["April 1794", "Robespierre lässt {Danton} hinrichten. <e>Jetzt hat jeder Angst.</e>"],
-  ["27./28. Juli 1794", "Die {Abgeordneten} stürzen {Robespierre}. Er wird hingerichtet. <h>Viele atmen auf.</h>"],
+  ["27./28. Juli 1794", "Die {Abgeordneten} stürzen Robespierre. Er wird {hingerichtet}. <h>Viele atmen auf.</h>"],
 ];
 const woerter = [...new Set(zs.flatMap((z) => [...z[1].matchAll(/\{([^}]+)\}/g)].map((m) => m[1])))];
 const ablenker = ["Bastille", "Generalstände"];

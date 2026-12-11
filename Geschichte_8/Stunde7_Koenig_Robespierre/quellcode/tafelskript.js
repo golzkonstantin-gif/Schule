@@ -36,7 +36,7 @@ d.push(table([900, 700, 3500, 2800, 2800], [[cell(p(t("Zeit", { bold: true, colo
   ...rows.map((r, i) => r.map((x, j) => cell(p(t(x, { size: 18, bold: j === 1 }), { after: 0 }), [900, 700, 3500, 2800, 2800][j], { fill: i % 2 ? undefined : L1 })))]));
 d.push(h("Vorlesetext und Lösung des Zeitstrahls"));
 d.push(li("Der Vorlesetext (vier Abschnitte) liegt als eigenes Blatt vor (Vorlesetext_Stunde7). Leise und mit Pausen lesen, Stimmung betonen (Hoffnung, Angst, Aufatmen)."));
-d.push(li("Lösung des Zeitstrahls: Nationalversammlung, Verfassung · Österreich · Tuilerien, König · Republik · Guillotine · Wohlfahrtsausschuss, Terror · Danton · Abgeordneten, Robespierre. Ablenker: Bastille, Generalstände."));
+d.push(li("Lösung des Zeitstrahls: Abgeordneten, Verfassung · Österreich · Schloss, König · Republik · Paris · Terror, Gericht · Danton · Abgeordneten, hingerichtet. Schwere Namen (Robespierre, Guillotine) sind bewusst keine Lücken; „Guillotine“ nennst du beim Vorlesen. Ablenker: Bastille, Generalstände."));
 d.push(h("Brief: Hinweise für die Lehrkraft"));
 d.push(li("Maßstab (Urteil): Recht auf Leben und Sicherheit oder Gleichheit vor dem Gesetz. Wirksam heißt nicht gerechtfertigt; Gewalt wird beschrieben, nicht gutgeheißen."));
 d.push(li("Die Hoffnungen von 1789 (Brot, gleiche Rechte, Mitsprache, Sicherheit) stehen auf dem Schnipsel. Erfüllt: König weg, Republik, Mitsprache (fast alle Männer wählen den Konvent). Enttäuscht: Brot knapp, Krieg und Terror. Dazu der Beispielbrief im Erwartungshorizont."));
