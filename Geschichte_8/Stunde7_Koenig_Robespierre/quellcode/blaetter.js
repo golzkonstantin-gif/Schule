@@ -1,7 +1,7 @@
 const fs = require("fs");
 const { Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, BorderStyle, ShadingType, AlignmentType, ImageRun, TabStopType, LeaderType, Footer, PageBreak } = require("docx");
 const D = require("./daten.js");
-const KL = process.argv[2] || "8C";            // 8C oder 8D
+const KL = process.argv[2] || "8C";
 const NAVY = "1E2761", MUTED = "5B6B8C", ACC = "8C1D18", ACCL = "F7ECF0", L1 = "F4F7FD", GREEN = "1B5E3A", W = 10700;
 const t = (x, o = {}) => new TextRun({ text: x, font: o.font || "Calibri", size: o.size || 21, bold: o.bold, italics: o.italics, color: o.color || "000000" });
 const p = (r, o = {}) => new Paragraph({ children: Array.isArray(r) ? r : [r], alignment: o.align, spacing: { before: o.before ?? 0, after: o.after ?? 40, line: o.line }, keepNext: o.keepNext, tabStops: o.tabs, indent: o.indent });
@@ -9,7 +9,7 @@ const sd = (c, s = 8) => ({ style: BorderStyle.SINGLE, size: s, color: c });
 const nb = { style: BorderStyle.NONE, size: 0, color: "FFFFFF" };
 const bx = (c, s) => ({ top: sd(c, s), bottom: sd(c, s), left: sd(c, s), right: sd(c, s) });
 const NB = { top: nb, bottom: nb, left: nb, right: nb };
-const cell = (ch, w, o = {}) => new TableCell({ children: Array.isArray(ch) ? ch : [ch], width: { size: w, type: WidthType.DXA }, shading: o.fill ? { fill: o.fill, type: ShadingType.CLEAR, color: "auto" } : undefined, borders: o.b || bx("C5CEE6", 6), margins: { top: 60, bottom: 60, left: 140, right: 140 }, verticalAlign: o.va });
+const cell = (ch, w, o = {}) => new TableCell({ children: Array.isArray(ch) ? ch : [ch], width: { size: w, type: WidthType.DXA }, shading: o.fill ? { fill: o.fill, type: ShadingType.CLEAR, color: "auto" } : undefined, borders: o.b || bx("C5CEE6", 6), margins: { top: o.m ?? 60, bottom: o.m ?? 60, left: 140, right: 140 }, verticalAlign: o.va });
 const table = (ws, rows) => new Table({ width: { size: ws.reduce((a, b) => a + b, 0), type: WidthType.DXA }, columnWidths: ws, rows: rows.map((r) => new TableRow({ children: r, cantSplit: true })) });
 const ICON = () => new ImageRun({ type: "png", data: fs.readFileSync("../material/icon_krone.png"), transformation: { width: 46, height: 46 } });
 const footer = (x) => new Footer({ children: [new Paragraph({ alignment: AlignmentType.RIGHT, children: [new TextRun({ font: "Calibri", size: 16, color: MUTED, children: ["Geschichte " + KL + " · Stunde 7 · " + x] })] })] });
@@ -18,62 +18,59 @@ const kopf = (titel, sub, nameZeile = true, extra = "") => [
   table([900, W - 900], [[cell(p(ICON()), 900, { b: NB }), cell([p(t(titel, { font: "Cambria", size: 34, bold: true, color: ACC }), { after: 10 }), p(t(sub, { size: 19, color: MUTED }), { after: 0 })], W - 900, { b: NB, va: "center" })]]),
   ...(nameZeile ? [p([t("Name: ______________________________", { size: 19, color: MUTED }), t(extra, { size: 19, color: MUTED })], { before: 40, after: 70 })] : []),
 ];
-const save = async (name, children, ft) => {
-  const doc = new Document({ styles: { default: { document: { run: { font: "Calibri", size: 21 } } } }, sections: [{ properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 500, bottom: 450, left: 600, right: 600 } } }, footers: { default: footer(ft) }, children }] });
+const save = async (name, children, ft, margin) => {
+  const doc = new Document({ styles: { default: { document: { run: { font: "Calibri", size: 21 } } } }, sections: [{ properties: { page: { size: { width: 11906, height: 16838 }, margin: margin || { top: 500, bottom: 450, left: 600, right: 600 } } }, footers: { default: footer(ft) }, children }] });
   fs.writeFileSync("../" + name, await Packer.toBuffer(doc)); console.log("ok", name);
 };
-const wl = (n) => Array.from({ length: n }, () => p(t("\t"), { tabs: [{ type: TabStopType.RIGHT, position: W - 400, leader: LeaderType.UNDERSCORE }], before: 130, after: 10 }));
+const GAP = "______________________";
+const runsFor = (txt, loes) => txt.split(/(\{[^}]+\})/).filter(Boolean).map((s) => /^\{/.test(s) ? (loes ? t(s.slice(1, -1), { size: 25, bold: true, color: GREEN }) : t(GAP, { size: 25, color: MUTED })) : t(s, { size: 25 }));
+const sym = { "▲": "2E9E6B", "▼": ACC, "◆": "E8A33D" };
 
-// ---------- 1 Zeitstrahl-Blatt ----------
 (async () => {
-  const z = [...kopf("Vom König zur Republik und zum Terror", "Zeitstrahl · Trage zu jedem Datum ein Stichwort ein (was geschah? Wer? Wo?).")];
-  D.zeitstrahl.forEach(([dat, ev]) => {
-    z.push(table([2500, 8200], [[cell(p(t(dat, { bold: true, size: 24, color: "FFFFFF" }), { align: AlignmentType.CENTER, after: 0 }), 2500, { fill: NAVY, b: { top: nb, bottom: nb, left: nb, right: sd(ACC, 24) }, va: "center" }), cell([p(t(ev, { size: 17, color: MUTED, italics: true }), { after: 0 }), ...wl(2)], 8200, { b: { top: nb, bottom: nb, left: nb, right: nb } })]]));
-    z.push(p(t("", { size: 6 }), { after: 30 }));
-  });
-  await save("Zeitstrahl_Stunde7_" + KL + ".docx", z, "Zeitstrahl");
-
-  // ---------- 2 Text ----------
-  const x = [...kopf("Warum wurde der König hingerichtet? Warum Robespierre?", "Arbeitstext · Lies Abschnitt für Abschnitt und markiere die Gründe. Schreibe die Frage an den Rand: Warum?", false)];
-  D.text.forEach(([b, tit, body]) => {
-    x.push(p([t(b + "  ", { font: "Cambria", bold: true, size: 28, color: ACC }), t(tit, { bold: true, size: 23, color: NAVY })], { before: 100, after: 30, keepNext: true }));
-    x.push(table([W], [[cell(p(t(body, { size: 26 }), { align: AlignmentType.BOTH, line: 320, after: 0 }), W, { fill: L1, b: { top: nb, bottom: nb, right: nb, left: sd(ACC, 24) } })]]));
-  });
-  await save("Text_Stunde7_" + KL + ".docx", x, "Arbeitstext");
-
-  // ---------- 3 Abgabe (+ Lösung) ----------
+  // ---------- Zeitstrahl (leer / Lösung) ----------
   for (const loes of [false, true]) {
-    const mark = (on) => (loes && on ? "☒ " : "☐ ");
-    const col = (on) => (loes && on ? GREEN : "000000");
-    const crit = (nr, frage, optionen, oks, fund) => [p(t(frage, { size: 21, bold: true, color: NAVY }), { before: 40, after: 30 }), ...optionen.map(([o, ab], i) => p([t(mark(oks.includes(i)) + o, { size: 21, bold: loes && oks.includes(i), color: col(oks.includes(i)) }), t(loes && oks.includes(i) ? "   (Abschnitt " + ab + ")" : "   → Abschnitt ____", { size: 19, color: loes && oks.includes(i) ? GREEN : MUTED })], { indent: { left: 200 }, after: 30 }))];
-    const block = (nr, titel, pt, kids) => table([W], [[cell([p([t(nr + "  ", { font: "Cambria", bold: true, size: 26, color: ACC }), t(titel, { bold: true, size: 22, color: NAVY }), t("   (" + pt + " Punkte)", { size: 18, color: MUTED })], { after: 40 }), ...kids], W, { b: bx("C5CEE6", 8) })]]);
-    const gap = () => p(t("", { size: 2 }), { after: 10 });
-    const a = [...kopf("Warum wurden der König und Robespierre hingerichtet?", loes ? "Lösung und Erwartung (Lehrkraft)" : "Freiwillige Abgabe · 30 Punkte · Benutze den Text und deinen Zeitstrahl.", true, "\t\tPunkte: ___ / 30")];
-    a.push(block("1", "Gründe für die Hinrichtung des Königs", 6, [
-      p(t("Kreuze 3 Gründe aus dem Text an und schreibe den Abschnitt dazu. (Je Kreuz 1 P, je Abschnitt 1 P)", { size: 19, color: MUTED }), { after: 30 }),
-      ...crit(1, "Der König wurde hingerichtet, weil …", [["er heimlich aus Paris geflohen war und die Revolution abgelehnt hatte", "A"], ["er die Steuern erhöht hatte", "–"], ["der Verdacht bestand, er arbeite mit dem Feind zusammen (Briefe im „Eisernen Schrank“)", "C"], ["er den Krieg gegen Österreich gewonnen hatte", "–"], ["der Konvent die Revolution in Gefahr sah, solange er lebte", "C"], ["die Verfassung von 1791 ihn dazu verpflichtete", "–"]], [0, 2, 4])]), gap());
-    a.push(block("2", "Gründe für den Sturz und die Hinrichtung Robespierres", 6, [
-      p(t("Kreuze 3 Gründe aus dem Text an und schreibe den Abschnitt dazu. (Je Kreuz 1 P, je Abschnitt 1 P)", { size: 19, color: MUTED }), { after: 30 }),
-      ...crit(2, "Robespierre wurde gestürzt, weil …", [["die Abgeordneten fürchteten, auf seiner nächsten Liste zu stehen", "E"], ["er Frankreich einem fremden König unterstellt hatte", "–"], ["die Gefahr von außen nach den Siegen gering war und der Terror nicht mehr nötig schien", "E"], ["er die Republik abgeschafft hatte", "–"], ["er sogar Mitstreiter wie Danton hatte hinrichten lassen", "D"], ["das Volk den König zurückhaben wollte", "–"]], [0, 2, 4])]), gap());
-    a.push(block("3", "Zwei Antworten in ganzen Sätzen", 6, [
-      p(t("Schreibe ganze Sätze mit „weil“. (Je Antwort: Grund 1 P, Beleg mit Abschnitt 1 P, Verbindung 1 P)", { size: 19, color: MUTED }), { after: 30 }),
-      p(t("a) Der König wurde hingerichtet, weil …", { size: 21, bold: true }), { after: 10 }), ...(loes ? [p(t("Erwartung (eines von): Er hatte die Revolution abgelehnt und war geflohen; man verdächtigte ihn des Verrats (Briefe, Krieg); solange er lebte, schien die Revolution in Gefahr. Beleg A oder C.", { size: 19, italics: true, color: GREEN }), { after: 30 })] : wl(2)),
-      p(t("b) Robespierre wurde hingerichtet, weil …", { size: 21, bold: true }), { before: 40, after: 10 }), ...(loes ? [p(t("Erwartung (eines von): Abgeordnete fürchteten, die Nächsten zu sein; der Terror schien nach den Siegen nicht mehr nötig; er hatte Mitstreiter (Danton) beseitigen lassen. Beleg D oder E.", { size: 19, italics: true, color: GREEN }), { after: 30 })] : wl(2))]), gap());
-    a.push(new Paragraph({ children: [new PageBreak()], spacing: { after: 0 } }));
-    a.push(...kopf("Warum wurden der König und Robespierre hingerichtet?", loes ? "Lösung und Erwartung (Lehrkraft), Seite 2" : "Seite 2", true));
-    a.push(block("4", "Ein berühmter Satz", 4, [
-      p(t("„Die Revolution frisst ihre eigenen Kinder.“", { size: 24, italics: true, bold: true, color: ACC }), { after: 40 }),
-      p(t("Erkläre den Satz an Robespierre (2 P) und an einem zweiten Beispiel: König oder Danton (2 P).", { size: 19, color: MUTED }), { after: 30 }),
-      p(t("Der Satz passt auf Robespierre, weil …", { size: 21, bold: true }), { after: 10 }), ...(loes ? [p(t("Erwartung: Er hatte den Terror eingeführt und viele Gegner und Mitstreiter hinrichten lassen („Die Revolution muss gerettet werden“), am Ende traf es ihn selbst. 1 P Zusammenhang, 1 P Beleg.", { size: 19, italics: true, color: GREEN }), { after: 30 })] : wl(2)),
-      p(t("Ein zweites Beispiel ist …, weil …", { size: 21, bold: true }), { before: 40, after: 10 }), ...(loes ? [p(t("Erwartung: der König (Revolution fordert ihn) oder Danton (wollte Terror beenden, wurde selbst hingerichtet), mit Begründung. 2 P.", { size: 19, italics: true, color: GREEN }), { after: 30 })] : wl(2))]), gap());
-    a.push(block("5", "Hoffnungen und Enttäuschungen", 4, [
-      p(t("Du bist 1794 Bauer oder Handwerker. Deine Hoffnungen von 1789: Brot · gleiche Rechte · Mitsprache · Sicherheit. Wähle je eine und belege mit einem Ereignis. (Je Teil: Hoffnung 1 P, Beleg 1 P)", { size: 19, color: MUTED }), { after: 30 }),
-      p(t("a) Erfüllt hat sich meine Hoffnung auf …, denn (Abschnitt ____) …", { size: 21, bold: true }), { after: 10 }), ...(loes ? [p(t("Erwartung (Hoffnung plus Ereignis, eines von): gleiche Rechte, denn die Vorrechte von Klerus und Adel sind abgeschafft und der König ist abgesetzt (B); Mitsprache, denn fast alle Männer durften den Konvent wählen (B); Sicherheit, denn nach dem Sturz Robespierres endet der Terror (E).", { size: 19, italics: true, color: GREEN }), { after: 30 })] : wl(2)),
-      p(t("b) Nicht erfüllt hat sich meine Hoffnung auf …, denn (Abschnitt ____) …", { size: 21, bold: true }), { before: 40, after: 10 }), ...(loes ? [p(t("Erwartung (Hoffnung plus Ereignis, eines von): Brot, denn es blieb knapp und teuer (B, D); Sicherheit, denn Krieg, Aufstände und der Terror trafen vor allem Arbeiter und Bauern (A, D); Mitsprache oder gleiche Rechte, denn das Revolutionsgericht verurteilte fast ohne Verteidigung (D).", { size: 19, italics: true, color: GREEN }), { after: 30 })] : wl(2))]), gap());
-    a.push(block("6", "Urteil mit Maßstab", 4, [
-      p(t("Maßstab: Menschenrechte (Gleichheit vor dem Gesetz, Recht auf Leben). Passt der Prozess gegen den König dazu? (Position, Maßstab, Beleg, „weil“, je 1 P)", { size: 19, color: MUTED }), { after: 30 }),
-      p(t("Ich finde, das Vorgehen gegen den König passt (nicht) zu den Menschenrechten, weil …", { size: 21, bold: true }), { after: 10 }), ...(loes ? [p(t("Erwartung (offen): Position; Maßstab (Gleichheit vor dem Gesetz, faires Verfahren, Recht auf Leben); Beleg (Verfassung von 1791: König unverletzlich; Briefe; Mehrheitsurteil); Begründung mit „weil“. Auch eine Position, die sagt „teilweise“, ist gut.", { size: 19, italics: true, color: GREEN }), { after: 30 })] : wl(5))]), gap());
-    a.push(block("★", "Beurteilung (Lehrkraft)", 30, [p(t("Stufe 1 (0 bis 13 P): Ich kann Gründe im Text finden und zuordnen.   Stufe 2 (14 bis 22 P): Ich kann zusätzlich Ursachen in ganzen Sätzen begründen und erklären, warum Menschen zufrieden oder enttäuscht waren.   Stufe 3 (23 bis 30 P): Ich kann zusätzlich ein Urteil mit Maßstab begründen.", { size: 19 }), { after: 20 }), p(t("Stufe: ☐ 1   ☐ 2   ☐ 3      Rückmeldung: ______________________________________________", { size: 19 }))]));
-    await save((loes ? "Loesung_Abgabe_Stunde7_" : "Abgabe_Stunde7_") + KL + ".docx", a, "Freiwillige Abgabe");
+    const z = [...kopf("Von der Verfassung bis zum Sturz Robespierres", loes ? "Zeitstrahl · Lösung (Lehrkraft)" : "Zeitstrahl · Hör zu und trage die fehlenden Wörter ein. Die Wörter stehen auf der Folie.")];
+    z.push(p([t("Stimmung der Menschen:  ", { size: 19, color: MUTED }), t("▲", { size: 19, bold: true, color: sym["▲"] }), t(" Hoffnung    ", { size: 19, color: MUTED }), t("▼", { size: 19, bold: true, color: sym["▼"] }), t(" Sorge oder Angst    ", { size: 19, color: MUTED }), t("◆", { size: 19, bold: true, color: sym["◆"] }), t(" gemischt", { size: 19, color: MUTED })], { after: 80 }));
+    D.zs.forEach(([dat, satz, s]) => {
+      z.push(table([2350, 7500, 850], [[
+        cell(p(t(dat, { bold: true, size: 23, color: "FFFFFF" }), { align: AlignmentType.CENTER, after: 0 }), 2350, { fill: NAVY, b: { top: nb, bottom: nb, left: nb, right: sd(ACC, 24) }, va: "center", m: 130 }),
+        cell(p(runsFor(satz, loes), { after: 0, line: 380 }), 7500, { b: NB, va: "center", m: 130 }),
+        cell(p(t(s, { size: 34, bold: true, color: sym[s] }), { align: AlignmentType.CENTER, after: 0 }), 850, { b: NB, va: "center" })]]));
+      z.push(p(t("", { size: 6 }), { after: 20 }));
+    });
+    await save((loes ? "Loesung_Zeitstrahl_Stunde7_" : "Zeitstrahl_Stunde7_") + KL + ".docx", z, "Zeitstrahl");
   }
+
+  // ---------- Brief-Blatt ----------
+  const b = [...kopf("Dein Brief aus Paris, August 1794", "Du bist Handwerker in Paris und schreibst einem Verwandten auf dem Land. Mindestens 12 Sätze in fünf Absätzen.", true, "")];
+  const L = [{ type: TabStopType.RIGHT, position: W - 300, leader: LeaderType.UNDERSCORE }];
+  for (let i = 0; i < 23; i++) b.push(p(t("\t"), { tabs: L, before: 190, after: 0 }));
+  await save("Brief_Blatt_Stunde7_" + KL + ".docx", b, "Brief");
+
+  // ---------- Vorlesetext ----------
+  const v = [...kopf("Vorlesetext: Von der Verfassung bis zum Sturz Robespierres", "Für die Lehrkraft · vier Abschnitte, nach jedem Abschnitt Pause zum Eintragen (1 bis 2 Minuten)", false)];
+  D.vorlese.forEach(([n, tit, body]) => {
+    v.push(p([t("Abschnitt " + n + "  ", { font: "Cambria", bold: true, size: 26, color: ACC }), t(tit, { bold: true, size: 23, color: NAVY })], { before: 120, after: 30, keepNext: true }));
+    v.push(table([W], [[cell(p(t(body, { size: 25 }), { align: AlignmentType.BOTH, line: 320, after: 0 }), W, { fill: L1, b: { top: nb, bottom: nb, right: nb, left: sd(ACC, 24) }, m: 100 })]]));
+    const zeilen = D.zs.filter((z) => body.length && ({ 1: [0, 1], 2: [2, 3], 3: [4, 5], 4: [6, 7] }[n]).includes(D.zs.indexOf(z)));
+    v.push(p(t("Eintragen (Wörter): " + zeilen.flatMap((z) => [...z[1].matchAll(/\{([^}]+)\}/g)].map((m) => m[1])).join(" · "), { size: 19, italics: true, color: MUTED }), { before: 30, after: 20 }));
+  });
+  await save("Vorlesetext_Stunde7_" + KL + ".docx", v, "Vorlesetext");
+
+  // ---------- Erwartungshorizont Brief ----------
+  const e = [...kopf("Erwartungshorizont: Brief aus Paris", "Lehrkraft · Beispielbrief und Raster (20 Punkte, freiwillige Abgabe, Punkte nur auf Wunsch)", false)];
+  e.push(p(t("Beispielbrief (eine mögliche Lösung)", { bold: true, size: 24, color: NAVY, font: "Cambria" }), { before: 60, after: 40 }));
+  D.brief.forEach((x) => e.push(Array.isArray(x) ? p(t(x[0], { size: 21 }), { after: 70, align: AlignmentType.BOTH }) : p(t(x, { size: 21, italics: true }), { after: 40 })));
+  e.push(p(t("Raster", { bold: true, size: 24, color: NAVY, font: "Cambria" }), { before: 100, after: 40 }));
+  const hdr = (x, w) => cell(p(t(x, { bold: true, size: 19, color: "FFFFFF" }), { after: 0 }), w, { fill: NAVY });
+  const c = (x, w, o) => cell(p(t(x, { size: 19 }), { after: 0 }), w, o);
+  e.push(table([2300, 700, 7700], [[hdr("Kriterium", 2300), hdr("P", 700), hdr("Woran erkennbar (Erwartung)", 7700)],
+    [c("Formalia", 2300, { fill: L1 }), c("4", 700), c("Ort und Datum (1), Anrede (1), Schlussformel mit Gruß und erfundenem Namen (1), Absätze (1).", 7700)],
+    [c("Verlauf", 2300, { fill: L1 }), c("6", 700), c("Vier Ereignisse in richtiger Reihenfolge (je 1 P, nach Zeitstrahl: Verfassung, Krieg, Tuilerien, Republik, Hinrichtung des Königs, Terror, Danton, Sturz Robespierres), mindestens zwei Zeitwörter wie zuerst, danach, später, schließlich (1 P), mindestens zwei Zeitangaben, z. B. Jahr oder Monat (1 P).", 7700)],
+    [c("Hoffnungen und Enttäuschungen", 2300, { fill: L1 }), c("6", 700), c("Zwei Hoffnungen von 1789 genannt (2 P: Brot, gleiche Rechte, Mitsprache, Sicherheit). Eine erfüllte Hoffnung mit passendem Ereignis (2 P), zum Beispiel Mitsprache, denn der König ist weg und die Republik gilt. Eine enttäuschte Hoffnung mit passendem Ereignis (2 P), zum Beispiel Brot, denn es blieb knapp; Sicherheit, denn Krieg und Terror.", 7700)],
+    [c("Urteil mit Maßstab", 2300, { fill: L1 }), c("4", 700), c("Position (1 P: vertretbar oder nicht). Maßstab genannt (1 P: Recht auf Leben und Sicherheit oder Gleichheit vor dem Gesetz). Beleg (1 P: Ereignis, z. B. Danton, Gericht ohne Verteidigung). Begründung mit „weil“ (1 P). Auch „teils/teils“ ist gut, wenn begründet.", 7700)]]));
+  e.push(p(t("Rückmeldung in drei Stufen (keine Selbsteinschätzung)", { bold: true, size: 22, color: NAVY }), { before: 100, after: 30 }));
+  [["Stufe 1 (0 bis 8 P)", "Ich kann einen Brief aufbauen und Ereignisse in der richtigen Reihenfolge nennen."], ["Stufe 2 (9 bis 14 P)", "Ich kann zusätzlich Hoffnungen und Enttäuschungen mit Ereignissen belegen."], ["Stufe 3 (15 bis 20 P)", "Ich kann zusätzlich den Terror nach einem Maßstab beurteilen und begründen."]].forEach(([a, x]) => e.push(p([t(a + ": ", { bold: true, size: 21 }), t(x, { size: 21 })], { after: 20 })));
+  e.push(p(t("Hinweis zur Prüfung: Der Brief ist eine fiktive Quelle, keine Quelle der Zeit. Vereinfachungen: Der Wohlfahrtsausschuss entsteht 1793; „sechs von zehn Opfern“ nach der Statistik im Lehrbuch (S. 121, Lohnempfänger 31,25 %, Bauern 28,5 %).", { size: 18, italics: true, color: MUTED }), { before: 80 }));
+  await save("Erwartungshorizont_Brief_Stunde7_" + KL + ".docx", e, "Erwartungshorizont");
 })();

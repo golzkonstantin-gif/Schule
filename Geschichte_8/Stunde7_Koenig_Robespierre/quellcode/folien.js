@@ -1,0 +1,79 @@
+const pptxgen = require("pptxgenjs");
+const D = require("./daten.js");
+const KL = process.argv[2] || "8C";
+const pres = new pptxgen(); pres.layout = "LAYOUT_WIDE"; pres.title = "Stunde 7: Verfassung bis Robespierre (" + KL + ")";
+const NAVY = "1E2761", MUTED = "5B6B8C", LIGHT = "F4F7FD", LIGHT2 = "EAF0FA", ICE = "CADCFC", WHITE = "FFFFFF", RED = "D9534F", ACC = "8C1D18", ACCL = "F7ECF0", GREEN = "2E9E6B";
+const HEAD = "Cambria", BODY = "Calibri", AVIVA = ["A", "V", "I", "V", "A"];
+let pg = 0;
+const txt = (s, text, o) => s.addText(text, Object.assign({ isTextBox: true, fontFace: BODY, fontSize: 27, color: NAVY, margin: 0, valign: "top" }, o));
+const box = (s, x, y, w, h, fill, o = {}) => s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y, w, h, rectRadius: 0.08, fill: { color: fill }, line: o.line ? { color: o.line, width: 1.5 } : { type: "none" } });
+const circ = (s, n, x, y, d, col) => { s.addShape(pres.shapes.OVAL, { x, y, w: d, h: d, fill: { color: col }, line: { type: "none" } }); txt(s, String(n), { x, y, w: d, h: d, fontSize: 18, bold: true, color: WHITE, align: "center", valign: "middle" }); };
+function slide(kicker, title, idx, notes) {
+  const s = pres.addSlide(); pg++; s.background = { color: WHITE };
+  txt(s, kicker.toUpperCase(), { x: 0.6, y: 0.35, w: 9, h: 0.3, fontSize: 13, color: MUTED, charSpacing: 2, bold: true });
+  AVIVA.forEach((l, i) => { const x = 10.0 + i * 0.55; s.addShape(pres.shapes.OVAL, { x, y: 0.3, w: 0.44, h: 0.44, fill: { color: i === idx ? RED : LIGHT2 }, line: { type: "none" } }); txt(s, l, { x, y: 0.3, w: 0.44, h: 0.44, fontSize: 14, bold: true, color: i === idx ? WHITE : MUTED, align: "center", valign: "middle" }); });
+  s.addShape(pres.shapes.RECTANGLE, { x: 0.6, y: 0.72, w: 1.2, h: 0.05, fill: { color: ACC }, line: { type: "none" } });
+  txt(s, title, { x: 0.6, y: 0.85, w: 12.1, h: 0.7, fontFace: HEAD, fontSize: 34, bold: true });
+  txt(s, "Von der Verfassung bis Robespierre · Geschichte " + KL, { x: 0.6, y: 7.12, w: 6, h: 0.25, fontSize: 10, color: MUTED }); txt(s, String(pg), { x: 12.2, y: 7.12, w: 0.5, h: 0.25, fontSize: 10, color: MUTED, align: "right" });
+  if (notes) s.addNotes(notes);
+  return s;
+}
+const bar = (s, runs) => { box(s, 0.6, 6.25, 12.15, 0.8, NAVY); s.addText(runs, { isTextBox: true, x: 0.9, y: 6.25, w: 11.6, h: 0.8, fontFace: BODY, fontSize: 27, color: WHITE, valign: "middle", margin: 0 }); };
+const meta = (s, m) => bar(s, [{ text: "Zeit: ", options: { bold: true } }, { text: m + "      ", options: {} }, { text: "Fertig? Stift hinlegen.", options: { italic: true, color: ICE } }]);
+
+// 1 Ziele
+{ const s = slide("Ankommen · Ziele", "Das schaffen wir heute", 0, "Ansage: „Stifte liegen. Ihr hört nur zu.“ Die Ziele stehen auch an der Seitentafel, Ziel 4 mit Stern. Die Klasse liest still mit.");
+  box(s, 0.6, 1.7, 12.15, 4.35, LIGHT2);
+  ["Ich kann den Weg von der Verfassung 1791 bis zum Sturz Robespierres am Zeitstrahl wiedergeben.", "Ich kann einen Brief aus Sicht eines Pariser Handwerkers aufbauen.", "Ich kann Hoffnungen und Enttäuschungen der Menschen mit Ereignissen belegen.", "Ich kann den Terror nach einem Maßstab beurteilen.*"].forEach((st, i) => { circ(s, i + 1, 0.85, 1.95 + i * 1.02, 0.5, i === 3 ? RED : NAVY); txt(s, st, { x: 1.65, y: 1.85 + i * 1.02, w: 10.9, h: 0.95, bold: true, valign: "middle" }); });
+  bar(s, [{ text: "Heute: ", options: { bold: true } }, { text: "Warum frisst die Revolution ihre Kinder?", options: {} }]); }
+// 2 Ablauf
+{ const s = slide("Ankommen · Ablauf", "So läuft die Stunde", 0, "Ansage: „Stifte liegen. Ihr hört nur zu.“ Phasen und Zeiten nennen. * wird bei Zeitnot mündlich.");
+  [["Wiederholen", "Verfassung 1791 (3 Min.)"], ["Hören und eintragen", "Zeitstrahl bis Robespierre (11 Min.)"], ["Brief schreiben", "freiwillig abgeben (25 Min.)"], ["Auswerten", "Ziele prüfen, Satz der Revolution (6 Min.)"]].forEach(([a, b], i) => { box(s, 0.6, 1.75 + i * 1.1, 12.15, 0.95, i % 2 ? WHITE : LIGHT, { line: LIGHT2 }); circ(s, i + 1, 0.8, 1.97 + i * 1.1, 0.5, NAVY); txt(s, a, { x: 1.6, y: 1.75 + i * 1.1, w: 4.6, h: 0.95, bold: true, valign: "middle" }); txt(s, b, { x: 6.3, y: 1.75 + i * 1.1, w: 6.3, h: 0.95, valign: "middle", color: MUTED }); });
+  bar(s, [{ text: "Brief: ", options: { bold: true } }, { text: "Absatz 4 (Urteil) ist mit * markiert.", options: {} }]); }
+// 3 Vorwissen
+{ const s = slide("Vorwissen aktivieren", "Stimmt das?", 1, "Ansage: „Stifte liegen. Ihr hört nur zu. Lest die Aussage. Schreibt ins Heft: stimmt oder stimmt nicht, und warum. Ein Satz.“ (1 Minute, allein). Dann zwei bis drei Stichproben im Plenum (unbenotet, kurze Antworten). Lösung: Die Aussage ist falsch. Seit 1791 ist der König nicht mehr allein der Herrscher (konstitutionelle Monarchie), er hat aber noch Macht: Er ernennt die Regierung und kann ein Gesetz aufschieben (Veto). Gelenkstelle: „Das war 1791. Wie lange hält dieser Kompromiss?“");
+  box(s, 0.9, 1.85, 11.55, 2.3, ACCL, { line: ACC });
+  txt(s, "„Seit der Verfassung von 1791 hat der König in Frankreich nichts mehr zu sagen.“", { x: 1.2, y: 1.85, w: 11, h: 2.3, fontFace: HEAD, bold: true, valign: "middle", align: "center" });
+  txt(s, "Schreibe ins Heft: stimmt / stimmt nicht, weil …", { x: 0.9, y: 4.45, w: 11.5, h: 0.9, bold: true });
+  bar(s, [{ text: "Zeit: ", options: { bold: true } }, { text: "1 Minute, allein.      ", options: {} }, { text: "Fertig? Stift hinlegen.", options: { italic: true, color: ICE } }]); }
+// 4 So trägst du ein
+{ const s = slide("Informieren · Hören", "Hör zu und trage ein", 2, "Ansage: „Stifte liegen. Ihr hört nur zu.“ Dann: „Ich lese euch die Geschichte in vier Abschnitten vor. Nach jedem Abschnitt habt ihr 1 bis 2 Minuten Zeit, die Wörter einzutragen. Die Wörter stehen rechts.“ Das Blatt hat acht Zeilen: Datum, Satz mit Lücken, Stimmung (▲ Hoffnung, ▼ Sorge). Das Ausschnittbild zeigt das Blatt (aus dem fertigen Blatt gerendert). Wortspeicher bleibt während des gesamten Vorlesens stehen. Ablenker: Bastille und Generalstände gehören nicht in den Zeitstrahl.");
+  s.addImage({ path: "../material/ausschnitte/zeitstrahl_kopf_zeilen.png", x: 0.6, y: 1.65, w: 4.5, h: 1.66 });
+  txt(s, "Vier Abschnitte, dazwischen 1 bis 2 Minuten zum Eintragen.", { x: 0.6, y: 3.6, w: 4.4, h: 2.4, fontSize: 27 });
+  box(s, 5.2, 1.6, 7.55, 4.45, LIGHT2); txt(s, "Wörter", { x: 5.4, y: 1.63, w: 5, h: 0.5, bold: true, color: ACC });
+  const all = [...D.woerter, ...D.ablenker].sort((a, b) => a.localeCompare(b, "de"));
+  txt(s, all.slice(0, 7).join("\n"), { x: 5.4, y: 2.15, w: 3.75, h: 3.85, fontSize: 27, lineSpacingMultiple: 0.95 });
+  txt(s, all.slice(7).join("\n"), { x: 9.2, y: 2.15, w: 3.5, h: 3.85, fontSize: 27, lineSpacingMultiple: 0.95 });
+  bar(s, [{ text: "Hinweis: ", options: { bold: true } }, { text: "Zwei Wörter passen nicht.", options: {} }]); }
+// 5, 6 Kontrolle
+const kontr = (z0, z1, nr) => { const s = slide("Informieren · Kontrolle", "Kontrolle (" + nr + " von 2)", 2, "Ansage: „Vergleicht und verbessert mit Grün.“ Stichproben: zwei bis drei Schülerinnen und Schüler lesen eine Zeile vor. Prüffrage (unbenotet, getrennt von mündlichen Noten): „Welche zwei Hinrichtungen stehen auf eurem Zeitstrahl?“ Ziel 1.");
+  D.zs.slice(z0, z1).forEach(([dat, satz, sy], i) => { const y = 1.65 + i * 1.12; box(s, 0.6, y, 2.9, 0.98, NAVY); txt(s, dat, { x: 0.6, y, w: 2.9, h: 0.98, fontSize: 24, bold: true, color: WHITE, align: "center", valign: "middle" });
+    box(s, 3.6, y, 8.4, 0.98, i % 2 ? WHITE : LIGHT, { line: LIGHT2 });
+    const parts = satz.split(/(\{[^}]+\})/).filter(Boolean).map((x) => /^\{/.test(x) ? { text: x.slice(1, -1), options: { bold: true, color: GREEN } } : { text: x, options: {} });
+    s.addText(parts, { isTextBox: true, x: 3.75, y, w: 8.1, h: 0.98, fontFace: BODY, fontSize: 27, color: NAVY, margin: 0, valign: "middle" });
+    txt(s, sy, { x: 12.0, y, w: 0.75, h: 0.98, fontSize: 30, bold: true, color: sy === "▲" ? GREEN : sy === "▼" ? ACC : "E8A33D", align: "center", valign: "middle" }); });
+  meta(s, "2 Minuten, mit Grün verbessern."); };
+kontr(0, 4, 1); kontr(4, 8, 2);
+// 7 Auftrag
+{ const s = slide("Verarbeiten · Brief", "Dein Brief aus Paris, August 1794", 3, "Ansage: „Stifte liegen. Ihr hört nur zu.“ Auftrag vorlesen: Du bist ein Pariser Handwerker aus dem Dritten Stand (Bauern und Bürger). Du schreibst Anfang August 1794 an einen Verwandten auf dem Land, der von Paris wenig mitbekommen hat. Mindestens 12 Sätze in fünf Absätzen, Name erfunden. Der Schnipsel „Hilfen für deinen Brief“ wird ausgeteilt und eingeklebt (1 Minute). Dann: „Jetzt zeige ich euch, woran ich euren Brief bewerte.“");
+  box(s, 0.6, 1.65, 12.15, 1.05, ACCL, { line: ACC });
+  txt(s, [{ text: "Du bist Handwerker in Paris und schreibst einem Verwandten auf dem Land. ", options: { bold: true } }, { text: "Mindestens 12 Sätze.", options: {} }], { x: 0.85, y: 1.65, w: 11.7, h: 1.05, valign: "middle" });
+  [["Anlass", "2 Sätze"], ["Verlauf", "4 Sätze"], ["Hoffnungen und Enttäuschungen", "3 Sätze"], ["Urteil über den Terror*", "2 Sätze"], ["Schluss und Gruß", "1 Satz"]].forEach(([a, b], i) => { box(s, 0.6, 2.85 + i * 0.66, 12.15, 0.58, i % 2 ? WHITE : LIGHT, { line: LIGHT2 }); circ(s, i + 1, 0.75, 2.9 + i * 0.66, 0.48, NAVY); txt(s, a, { x: 1.45, y: 2.85 + i * 0.66, w: 8.3, h: 0.58, bold: true, valign: "middle" }); txt(s, b, { x: 9.8, y: 2.85 + i * 0.66, w: 2.8, h: 0.58, align: "right", valign: "middle", color: ACC, bold: true }); });
+  bar(s, [{ text: "Zeit: ", options: { bold: true } }, { text: "20 Minuten. Hilfen: Schnipsel.      ", options: {} }, { text: "Fertig? Stift hinlegen.", options: { italic: true, color: ICE } }]); }
+// 8 Kriterien
+{ const s = slide("Verarbeiten · Brief", "Daran bewerte ich deinen Brief (20 Punkte)", 3, "Ansage: „Stifte liegen. Ihr hört nur zu.“ Raster vorlesen. Punkte gibt es nur, wenn ihr abgebt und es wollt. Stufe 1 (0 bis 8): Ich kann einen Brief aufbauen und Ereignisse nennen. Stufe 2 (9 bis 14): Ich kann zusätzlich Hoffnungen und Enttäuschungen belegen. Stufe 3 (15 bis 20): Ich kann zusätzlich den Terror nach einem Maßstab beurteilen. Keine Selbsteinschätzung.");
+  [["Formalia", "4 P", "Ort und Datum, Anrede, Gruß mit erfundenem Namen, Absätze"], ["Verlauf", "6 P", "vier Ereignisse in richtiger Reihenfolge, Zeitwörter, Zeitangaben"], ["Hoffnung und Enttäuschung", "6 P", "zwei Hoffnungen, je ein Ereignis als Beleg"], ["Urteil mit Maßstab*", "4 P", "Position, Maßstab, Beleg, „weil“"]].forEach(([a, p, d], i) => { const x = 0.6 + (i % 2) * 6.15, y = 1.65 + Math.floor(i / 2) * 2.2; box(s, x, y, 6.0, 2.05, i % 2 ? WHITE : LIGHT, { line: ACC }); txt(s, a, { x: x + 0.2, y: y + 0.08, w: 4.9, h: 0.6, bold: true, color: ACC, valign: "middle" }); txt(s, p, { x: x + 5.0, y: y + 0.08, w: 0.85, h: 0.6, bold: true, align: "right", valign: "middle" }); txt(s, d, { x: x + 0.2, y: y + 0.7, w: 5.6, h: 1.3 }); });
+  bar(s, [{ text: "Rückmeldung: ", options: { bold: true } }, { text: "Stufe 1 (0 bis 8) · Stufe 2 (9 bis 14) · Stufe 3 (15 bis 20)", options: {} }]); }
+// 9 Auswerten Zitat
+{ const s = slide("Auswerten · Aha", "Warum frisst die Revolution ihre Kinder?", 4, "Ansage: „Stifte liegen. Ihr hört nur zu.“ Zitat zeigen, Klasse antwortet mündlich (Blitzlicht, gezielt aufrufen, 4 Personen unterschiedlicher Niveaus): „Passt der Satz auf Robespierre? Ich finde, …, weil …“. Mögliche Argumente: Er hatte den Terror eingeführt, am Ende traf es ihn; er ließ Danton hinrichten; der König und Robespierre wurden mit dem Argument ‚Rettung der Revolution‘ beseitigt. Herkunft: Der Gedanke wird oft Pierre Vergniaud zugeschrieben, bekannt wurde er durch Büchners ‚Dantons Tod‘. Wirksam heißt nicht gerechtfertigt. Ziel 3 und 4.");
+  box(s, 0.9, 1.85, 11.55, 2.2, ACCL, { line: ACC });
+  txt(s, "„Die Revolution frisst ihre eigenen Kinder.“", { x: 1.2, y: 1.85, w: 11, h: 2.2, fontFace: HEAD, bold: true, italic: true, valign: "middle", align: "center", fontSize: 36 });
+  txt(s, "Passt der Satz auf Robespierre?", { x: 0.9, y: 4.3, w: 11.5, h: 0.7, bold: true });
+  txt(s, "Ich finde, …, weil …", { x: 0.9, y: 5.05, w: 11.5, h: 0.7, color: ACC, bold: true });
+  meta(s, "3 Minuten, mündlich."); }
+// 10 Ziele prüfen
+{ const s = slide("Auswerten · Ziele prüfen", "Haben wir das Ziel erreicht?", 4, "Ansage: „Stifte liegen. Ihr hört nur zu.“ Rückgriff auf die Ziele vom Anfang. Wer abgeben will: Brief mit Name abgeben (heute oder zur nächsten Stunde). Rückmeldung nach den drei Stufen in der nächsten Stunde. Ziel 4 (Urteil) ist mit * markiert und wird bei Zeitnot nicht verlangt.");
+  box(s, 0.6, 1.7, 12.15, 4.35, LIGHT2);
+  ["Ich kann den Weg von der Verfassung 1791 bis zum Sturz Robespierres am Zeitstrahl wiedergeben.", "Ich kann einen Brief aus Sicht eines Pariser Handwerkers aufbauen.", "Ich kann Hoffnungen und Enttäuschungen der Menschen mit Ereignissen belegen.", "Ich kann den Terror nach einem Maßstab beurteilen.*"].forEach((st, i) => { circ(s, i + 1, 0.85, 1.95 + i * 1.02, 0.5, i === 3 ? RED : NAVY); txt(s, st, { x: 1.65, y: 1.85 + i * 1.02, w: 10.9, h: 0.95, bold: true, valign: "middle" }); });
+  bar(s, [{ text: "Abgabe: ", options: { bold: true } }, { text: "freiwillig, mit Namen.", options: {} }]); }
+pres.writeFile({ fileName: "../Praesentation_Stunde7_" + KL + ".pptx" }).then(() => console.log("ok"));

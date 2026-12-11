@@ -1,20 +1,29 @@
-// Gemeinsame Daten für 8C und 8D (gleicher Wortlaut, Vergleichbarkeit)
-module.exports = {
-  text: [
-    ["A", "Flucht und Krieg", "Im Juni 1791 floh König Ludwig XVI. heimlich aus Paris. Er wollte zu Truppen an der Grenze und die Revolution rückgängig machen. In Varennes wurde er erkannt und zurückgebracht. Im September schwor er trotzdem auf die Verfassung. Viele Franzosen vertrauten ihm nicht mehr. Im April 1792 begann der Krieg gegen Österreich, die Heimat der Königin. Frankreich verlor die ersten Schlachten. Bald hieß es: Der König verrät Pläne an den Feind."],
-    ["B", "Das Ende der Monarchie", "Am 10. August 1792 stürmten Pariser das Schloss des Königs, die Tuilerien. Der König wurde abgesetzt. Am 22. September 1792 rief der neue Konvent die Republik aus, fast alle Männer durften ihn wählen. Für viele Bauern und Handwerker war das ein Erfolg: Der König war weg, die Vorrechte von Klerus und Adel waren schon seit 1789 abgeschafft. Doch das Brot blieb knapp und teuer."],
-    ["C", "Der Prozess gegen den König", "In den Tuilerien fand man im „Eisernen Schrank“ Briefe des Königs an Gegner der Revolution. Der Konvent klagte ihn wegen Verrats an. Seine Gegner sagten: Solange der König lebt, ist die Revolution in Gefahr. Seine Verteidiger sagten: Nach der Verfassung von 1791 ist der König unverletzlich. Die Mehrheit stimmte für den Tod. Am 21. Januar 1793 wurde er mit der Guillotine hingerichtet."],
-    ["D", "Der Terror", "Nun kämpfte Frankreich gegen mehrere Staaten, im Inneren gab es Aufstände, und das Brot war knapp. 1793 bekam der Wohlfahrtsausschuss fast unbegrenzte Macht. Zu ihm gehörte Robespierre, der Anführer der Jakobiner. Nach dem „Gesetz über die Verdächtigen“ konnte jeder verhaftet werden, den man des Verrats verdächtigte. Ein Gericht verurteilte ihn fast ohne Verteidigung, oft zum Tod. Robespierre sagte: Der Terror rettet die Revolution. Etwa sechs von zehn Opfern waren Arbeiter und Bauern, viele hatten Angst. Im April 1794 ließ er sogar Danton hinrichten, der den Terror beenden wollte."],
-    ["E", "Der Sturz Robespierres", "Im Sommer 1794 hatte Frankreich seine Feinde besiegt. Viele Abgeordnete fürchteten, auf Robespierres nächster Liste zu stehen. Am 27. Juli 1794 stürzten sie ihn, am 28. Juli wurde er hingerichtet. Der Terror endete, viele Pariser atmeten auf. Später sagte man: „Die Revolution frisst ihre eigenen Kinder.“"],
-  ],
-  zeitstrahl: [
-    ["Juni 1791", "Flucht nach Varennes"],
-    ["April 1792", "Krieg gegen Österreich"],
-    ["10. August 1792", "Sturm auf die Tuilerien"],
-    ["22. September 1792", "Frankreich wird Republik"],
-    ["21. Januar 1793", "Hinrichtung des Königs"],
-    ["1793", "Terror"],
-    ["April 1794", "Danton wird hingerichtet"],
-    ["27./28. Juli 1794", "Sturz und Hinrichtung Robespierres"],
-  ],
-};
+// Gemeinsame Daten 8C und 8D (gleicher Wortlaut)
+const zs = [
+  ["September 1791", "Die {Nationalversammlung} beschließt die erste {Verfassung}. Der König schwört darauf.", "▲"],
+  ["April 1792", "Frankreich erklärt {Österreich} den Krieg.", "▼"],
+  ["10. August 1792", "Pariser stürmen die {Tuilerien}. Der {König} wird abgesetzt.", "▲"],
+  ["22. September 1792", "Frankreich wird zur {Republik}.", "▲"],
+  ["21. Januar 1793", "Der König wird mit der {Guillotine} hingerichtet.", "◆"],
+  ["1793", "Der {Wohlfahrtsausschuss} unter Robespierre beginnt den {Terror}.", "▼"],
+  ["April 1794", "Robespierre lässt {Danton} hinrichten.", "▼"],
+  ["27./28. Juli 1794", "Die {Abgeordneten} stürzen {Robespierre}. Er wird hingerichtet.", "▲"],
+];
+const woerter = [...new Set(zs.flatMap((z) => [...z[1].matchAll(/\{([^}]+)\}/g)].map((m) => m[1])))];
+const ablenker = ["Bastille", "Generalstände"];
+const vorlese = [
+  ["1", "Von der Verfassung zum Krieg", "Im September 1791 schwor König Ludwig XVI. auf die neue Verfassung. Frankreich war jetzt eine konstitutionelle Monarchie, die Macht des Königs war begrenzt. Viele Menschen hofften: Jetzt kehrt Ruhe ein, und es gibt genug Brot. Aber der König hatte im Juni versucht, heimlich zu fliehen. Viele fragten sich, ob er es mit der Revolution ernst meint. Im April 1792 erklärte Frankreich Österreich den Krieg. Dort lebte die Familie der Königin. Die französischen Soldaten verloren die ersten Schlachten. In Paris hieß es bald: Der König verrät unsere Pläne an den Feind. Die Menschen bekamen Angst und wurden wütend."],
+  ["2", "Das Ende der Monarchie", "Am 10. August 1792 stürmten bewaffnete Pariser das Schloss des Königs, die Tuilerien. Der König wurde abgesetzt und gefangen genommen. Für viele Handwerker und Bauern war das ein Sieg: Der König, der sich der Revolution so lange widersetzt hatte, war weg. Am 22. September 1792 rief der neue Konvent die Republik aus. Frankreich hatte jetzt keinen König mehr. Viele hofften nun auf gleiche Rechte, auf Mitsprache und auf Brot. Aber das Brot blieb knapp und teuer."],
+  ["3", "Hinrichtung des Königs und Terror", "Im Schloss fand man Briefe des Königs an Gegner der Revolution. Der Konvent klagte ihn wegen Verrats an. Seine Gegner sagten: Solange der König lebt, ist die Revolution in Gefahr. Seine Verteidiger sagten: Nach der Verfassung ist der König unverletzlich. Die Mehrheit stimmte für den Tod. Am 21. Januar 1793 wurde Ludwig XVI. mit der Guillotine hingerichtet. Danach kämpfte Frankreich gegen mehrere Staaten, im Land gab es Aufstände, und das Brot blieb knapp. 1793 bekam der Wohlfahrtsausschuss fast unbegrenzte Macht. Zu ihm gehörte Robespierre, der Anführer der Jakobiner. Er sagte: Der Terror rettet die Revolution. Nach dem Gesetz über die Verdächtigen konnte jeder verhaftet werden, den man des Verrats verdächtigte. Ein Gericht verurteilte ihn fast ohne Verteidigung, oft zum Tod. Etwa sechs von zehn Opfern waren Arbeiter und Bauern. Viele hatten Angst."],
+  ["4", "Der Sturz Robespierres", "Im April 1794 ließ Robespierre sogar Danton hinrichten, einen alten Mitstreiter, der den Terror beenden wollte. Nun hatte jeder Angst. Im Sommer 1794 hatte Frankreich seine Feinde besiegt, der Terror schien nicht mehr nötig. Viele Abgeordnete fürchteten, auf Robespierres nächster Liste zu stehen. Am 27. Juli 1794 stürzten sie ihn, am 28. Juli wurde er hingerichtet. Der Terror endete, und viele Pariser atmeten auf. Später sagte man: Die Revolution frisst ihre eigenen Kinder."],
+];
+const brief = [
+  "Paris, den 3. August 1794",
+  "Lieber Cousin Jacques,",
+  ["Ich schreibe dir, weil in Paris in den letzten Monaten so viel geschehen ist, dass du auf dem Land kaum etwas davon erfahren hast. Seit der Verfassung von 1791 habe ich vieles erlebt, das ich dir erzählen muss."],
+  ["Zuerst erklärte Frankreich Österreich den Krieg, und im August 1792 stürmten die Pariser die Tuilerien. Danach riefen die Abgeordneten die Republik aus, und im Januar 1793 wurde der König hingerichtet. Das hatte zur Folge, dass der Wohlfahrtsausschuss unter Robespierre den Terror einführte. Später ließ Robespierre sogar Danton hinrichten. Schließlich stürzten ihn die Abgeordneten am 27. Juli 1794, und er wurde hingerichtet."],
+  ["1789 hoffte ich auf Brot und gleiche Rechte. Erfüllt hat sich, dass es keinen König mehr gibt, denn seit der Republik haben Handwerker wie ich mehr Mitsprache. Enttäuscht hat mich, dass das Brot knapp und teuer blieb, denn der Krieg und die Aufstände kosteten viel."],
+  ["Ich finde den Terror nicht vertretbar, weil er das Recht auf Leben verletzte. Ein Beispiel dafür ist Danton, den Robespierre hinrichten ließ, obwohl er den Terror beenden wollte."],
+  ["Ich hoffe, dass endlich Ruhe einkehrt. Es grüßt dich herzlich dein Pierre."],
+];
+module.exports = { zs, woerter, ablenker, vorlese, brief };
