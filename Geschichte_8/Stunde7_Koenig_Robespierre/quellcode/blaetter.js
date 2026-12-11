@@ -22,7 +22,7 @@ const save = async (name, children, ft, margin) => {
   const doc = new Document({ styles: { default: { document: { run: { font: "Calibri", size: 21 } } } }, sections: [{ properties: { page: { size: { width: 11906, height: 16838 }, margin: margin || { top: 500, bottom: 450, left: 600, right: 600 } } }, footers: { default: footer(ft) }, children }] });
   fs.writeFileSync("../" + name, await Packer.toBuffer(doc)); console.log("ok", name);
 };
-const GAP = "______________________";
+const GAP = "________________";
 const runsFor = (txt, loes) => txt.split(/(\{[^}]+\}|<h>.*?<\/h>|<e>.*?<\/e>)/).filter(Boolean).map((x) => {
   if (/^\{/.test(x)) return loes ? t(x.slice(1, -1), { size: 25, bold: true, color: GREEN }) : t(GAP, { size: 25, color: MUTED });
   if (/^<h>/.test(x)) return new TextRun({ text: x.slice(3, -4), font: "Calibri", size: 25, underline: loes ? { type: UnderlineType.SINGLE, color: GREEN } : undefined, color: loes ? GREEN : "000000" });
@@ -37,15 +37,20 @@ const sym = { "H": "2E9E6B", "E": ACC, "H/E": "B7791F" };
     const z = [...kopf("Von der Verfassung bis zum Sturz Robespierres", loes ? "Zeitstrahl · Lösung (Lehrkraft)" : "Zeitstrahl · Hör zu und trage die fehlenden Wörter ein. Die Wörter stehen unten und auf der Folie.")];
     z.push(p([t(loes ? "Lösungsvorschlag (mehrere Antworten möglich):  " : "Schritt 1: Lücken füllen.  Schritt 2: Unterstreiche, was Hoffnung ausdrückt (gerade Linie), und markiere mit einer Wellenlinie, was Enttäuschung oder Angst ausdrückt.", { size: 19, color: MUTED }), ...(loes ? [t("Hoffnung gerade unterstrichen", { size: 19, color: GREEN, underline: { type: UnderlineType.SINGLE, color: GREEN } }), t("    ", { size: 19 }), t("Enttäuschung/Angst gewellt", { size: 19, color: ACC, underline: { type: UnderlineType.WAVE, color: ACC } })] : [])], { after: 80 }));
     if (!loes) {
-      const alle = [...D.woerter, ...D.ablenker].sort((a, b) => a.localeCompare(b, "de")).join("   ·   ");
-      z.push(table([W], [[cell(p([t("Wörter zur Auswahl (zwei passen nicht):  ", { bold: true, size: 21, color: ACC }), t(alle, { size: 24, bold: true, color: NAVY })], { after: 0, line: 340 }), W, { fill: L1, b: { top: sd(ACC, 8), bottom: sd(ACC, 8), left: sd(ACC, 8), right: sd(ACC, 8) }, m: 110 })]]));
-      z.push(p(t("", { size: 6 }), { after: 40 }));
+      const alle = [...D.woerter].sort((a, b) => a.localeCompare(b, "de"));
+      while (alle.length % 4) alle.push("");
+      const cw = W / 4, rows = [];
+      for (let i = 0; i < alle.length; i += 4) rows.push(alle.slice(i, i + 4).map((w) => cell(p(t(w, { size: 25, bold: true, color: NAVY }), { align: AlignmentType.CENTER, after: 0 }), cw, { fill: L1, b: { top: nb, bottom: nb, left: nb, right: nb }, m: 50 })));
+      z.push(p(t("Wörter zur Auswahl (ein Wort brauchst du zweimal)", { bold: true, size: 20, color: ACC }), { after: 30, keepNext: true }));
+      z.push(table(Array(4).fill(cw), rows));
+      z.push(p(t("", { size: 8 }), { after: 60 }));
     }
-    D.zs.forEach(([dat, satz]) => {
-      z.push(table([2350, 8350], [[
-        cell(p(t(dat, { bold: true, size: 23, color: "FFFFFF" }), { align: AlignmentType.CENTER, after: 0 }), 2350, { fill: NAVY, b: { top: nb, bottom: nb, left: nb, right: sd(ACC, 24) }, va: "center", m: 130 }),
-        cell(p(runsFor(satz, loes), { after: 0, line: 400 }), 8350, { b: NB, va: "center", m: 130 })]]));
-      z.push(p(t("", { size: 6 }), { after: 20 }));
+    [[0, 2], [2, 4], [4, 6], [6, 8]].forEach(([i0, i1], k) => {
+      const [n, tit] = D.vorlese[k];
+      z.push(table([W], [[cell(p([t("Abschnitt " + n + "  ", { font: "Cambria", bold: true, size: 23, color: "FFFFFF" }), t(tit, { bold: true, size: 21, color: "FFFFFF" })], { after: 0 }), W, { fill: NAVY, b: NB, m: 55 })]]));
+      const body = D.zs.slice(i0, i1).map(([dat, satz], j, arr) => p([t(dat + "  ", { bold: true, size: 25, color: ACC }), ...runsFor(satz, loes)], { align: AlignmentType.BOTH, line: 400, after: j < arr.length - 1 ? 90 : 0 }));
+      z.push(table([W], [[cell(body, W, { fill: L1, b: { top: nb, bottom: nb, right: nb, left: sd(ACC, 24) }, m: 100 })]]));
+      z.push(p(t("", { size: 8 }), { after: 70 }));
     });
     await save((loes ? "Loesung_Zeitstrahl_Stunde7_" : "Zeitstrahl_Stunde7_") + KL + ".docx", z, "Zeitstrahl");
   }

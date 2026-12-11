@@ -37,14 +37,14 @@ const meta = (s, m) => bar(s, [{ text: "Zeit: ", options: { bold: true } }, { te
   txt(s, "Schreibe ins Heft: stimmt / stimmt nicht, weil …", { x: 0.9, y: 4.45, w: 11.5, h: 0.9, bold: true });
   bar(s, [{ text: "Zeit: ", options: { bold: true } }, { text: "1 Minute, allein.      ", options: {} }, { text: "Fertig? Stift hinlegen.", options: { italic: true, color: ICE } }]); }
 // 4 So trägst du ein
-{ const s = slide("Informieren · Hören", "Hör zu und trage ein", 2, "Ansage: „Stifte liegen. Ihr hört nur zu.“ Dann: „Ich lese euch die Geschichte in vier Abschnitten vor. Nach jedem Abschnitt habt ihr 1 bis 2 Minuten Zeit, die Wörter einzutragen. Die Wörter stehen rechts.“ Das Blatt hat acht Zeilen: Datum, Satz mit Lücken und die Sätze enthalten schon Aussagen zu Hoffnung und Angst (werden nach dem Eintragen markiert). Das Ausschnittbild zeigt das Blatt (aus dem fertigen Blatt gerendert). Wortspeicher bleibt während des gesamten Vorlesens stehen. Ablenker: Bastille und Generalstände gehören nicht in den Zeitstrahl.");
-  s.addImage({ path: "../material/ausschnitte/zeitstrahl_kopf_zeilen.png", x: 0.6, y: 1.65, w: 4.5, h: 1.66 });
-  txt(s, "Vier Abschnitte, dazwischen 1 bis 2 Minuten zum Eintragen.", { x: 0.6, y: 3.6, w: 4.4, h: 2.4, fontSize: 27 });
+{ const s = slide("Informieren · Hören", "Hör zu und trage ein", 2, "Ansage: „Stifte liegen. Ihr hört nur zu.“ Dann: „Ich lese euch die Geschichte in vier Abschnitten vor. Nach jedem Abschnitt habt ihr 1 bis 2 Minuten Zeit, die Wörter einzutragen. Die Wörter stehen rechts.“ Das Blatt hat acht Zeilen: Datum, Satz mit Lücken und die Sätze enthalten schon Aussagen zu Hoffnung und Angst (werden nach dem Eintragen markiert). Das Ausschnittbild zeigt das Blatt (aus dem fertigen Blatt gerendert). Wortspeicher bleibt während des gesamten Vorlesens stehen. Ein Wort (Abgeordneten) kommt zweimal vor.");
+  s.addImage({ path: "../material/ausschnitte/zeitstrahl_kopf_zeilen.png", x: 0.6, y: 1.65, w: 4.5, h: 2.65 });
+  txt(s, "Vier Abschnitte, dazwischen 1 bis 2 Minuten zum Eintragen.", { x: 0.6, y: 4.5, w: 4.4, h: 1.5, fontSize: 27 });
   box(s, 5.2, 1.6, 7.55, 4.45, LIGHT2); txt(s, "Wörter", { x: 5.4, y: 1.63, w: 5, h: 0.5, bold: true, color: ACC });
   const all = [...D.woerter, ...D.ablenker].sort((a, b) => a.localeCompare(b, "de"));
   txt(s, all.slice(0, 7).join("\n"), { x: 5.4, y: 2.15, w: 3.75, h: 3.85, fontSize: 27, lineSpacingMultiple: 0.95 });
   txt(s, all.slice(7).join("\n"), { x: 9.2, y: 2.15, w: 3.5, h: 3.85, fontSize: 27, lineSpacingMultiple: 0.95 });
-  bar(s, [{ text: "Hinweis: ", options: { bold: true } }, { text: "Zwei Wörter passen nicht.", options: {} }]); }
+  bar(s, [{ text: "Hinweis: ", options: { bold: true } }, { text: "Ein Wort brauchst du zweimal.", options: {} }]); }
 // 5, 6 Kontrolle
 const kontr = (z0, z1, nr) => { const s = slide("Informieren · Kontrolle", "Kontrolle (" + nr + " von 2)", 2, "Ansage: „Vergleicht und verbessert mit Grün.“ Hier nur die Lücken prüfen; markiert wird erst auf der nächsten Folie. Stichproben: zwei bis drei Schülerinnen und Schüler lesen eine Zeile vor. Prüffrage (unbenotet, getrennt von mündlichen Noten): „Welche zwei Hinrichtungen stehen auf eurem Zeitstrahl?“ Ziel 1.");
   D.zs.slice(z0, z1).forEach(([dat, satz], i) => { const y = 1.65 + i * 1.12; box(s, 0.6, y, 2.9, 0.98, NAVY); txt(s, dat, { x: 0.6, y, w: 2.9, h: 0.98, fontSize: 24, bold: true, color: WHITE, align: "center", valign: "middle" });

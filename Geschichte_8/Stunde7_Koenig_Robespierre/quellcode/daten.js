@@ -10,7 +10,7 @@ const zs = [
   ["27./28. Juli 1794", "Die {Abgeordneten} stürzen Robespierre. Er wird {hingerichtet}. <h>Viele atmen auf.</h>"],
 ];
 const woerter = [...new Set(zs.flatMap((z) => [...z[1].matchAll(/\{([^}]+)\}/g)].map((m) => m[1])))];
-const ablenker = ["Bastille", "Generalstände"];
+const ablenker = [];
 const vorlese = [
   ["1", "Von der Verfassung zum Krieg", "1789 hatten die Menschen viel erwartet: Brot, gleiche Rechte und ein Mitspracherecht. Im September 1791 beschlossen die Abgeordneten die erste Verfassung. Der König schwor darauf, seine Macht war nun begrenzt. Viele hofften: Jetzt kehrt Ruhe ein, und es gibt genug Brot. Doch Handwerker und Tagelöhner durften nicht wählen, weil sie zu wenig Steuern zahlten. Außerdem hatte der König im Juni versucht, heimlich ins Ausland zu fliehen. Viele fragten sich: Meint er es ernst mit der Revolution? Im April 1792 erklärte Frankreich Österreich den Krieg, denn die Revolutionäre fürchteten einen Angriff der Fürsten Europas. Doch die ersten Schlachten gingen verloren. In Paris hieß es: Der König verrät unsere Pläne. Die Menschen bekamen Angst."],
   ["2", "Das Ende der Monarchie", "Die Feinde rückten näher, und das Brot wurde teurer. Am 10. August 1792 stürmten bewaffnete Pariser das Schloss des Königs, die Tuilerien. Sie wollten nicht länger abwarten. Der König wurde abgesetzt und gefangen genommen. Für viele Handwerker und Bauern war das ein Sieg, denn der König, der sich der Revolution so lange widersetzt hatte, war weg. Am 22. September 1792 rief der neue Konvent die Republik aus. Nun hofften viele auf gleiche Rechte, auf Mitsprache und auf Brot. Doch die Hoffnung hatte einen Preis: Der gefangene König war ein Problem, solange er lebte."],
