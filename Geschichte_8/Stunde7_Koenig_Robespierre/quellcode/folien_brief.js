@@ -21,11 +21,11 @@ const bar = (s, runs) => { box(s, 0.6, 6.25, 12.15, 0.8, NAVY); s.addText(runs, 
 
 // 1 Auftrag und Aufbau
 { const s = slide("Verarbeiten · Brief", "Dein Brief aus Paris, August 1794",
-  "Ansage: „Stifte liegen. Ihr hört nur zu.“ Auftrag vorlesen: Du bist ein Pariser Handwerker aus dem Dritten Stand (Bauern und Bürger). Du schreibst Anfang August 1794 an einen Verwandten auf dem Land, der von Paris wenig mitbekommen hat. Mindestens 12 Sätze in fünf Absätzen, Name erfunden. Die Absätze nennen: Anlass, Verlauf, Hoffnungen, Urteil, Gruß. Dann: „Jetzt zeige ich euch, woran ich euren Brief bewerte.“ (2 Minuten)");
+  "Ansage: „Stifte liegen. Ihr hört nur zu.“ Auftrag vorlesen: Du bist ein Pariser Handwerker aus dem Dritten Stand (Bauern und Bürger). Du schreibst Anfang August 1794 an einen Verwandten auf dem Land, der von Paris wenig mitbekommen hat. Mindestens 12 Sätze in fünf Absätzen, Name erfunden. Die Hilfen (Satzanfänge, Hoffnungen, Maßstäbe) stehen auf dem Schnipsel, der jetzt ausgeteilt und eingeklebt wird. Die Absätze nennen: Anlass, Verlauf, Hoffnungen, Urteil, Gruß. Dann: „Jetzt zeige ich euch, woran ich euren Brief bewerte.“ (2 Minuten)");
   box(s, 0.6, 1.65, 12.15, 1.05, ACCL, { line: ACC });
   txt(s, [{ text: "Du bist Handwerker in Paris und schreibst einem Verwandten auf dem Land. ", options: { bold: true } }, { text: "Mindestens 12 Sätze.", options: {} }], { x: 0.85, y: 1.65, w: 11.7, h: 1.05, valign: "middle" });
   [["Anlass", "2 Sätze"], ["Verlauf", "4 Sätze"], ["Hoffnungen und Enttäuschungen", "3 Sätze"], ["Urteil über den Terror", "2 Sätze"], ["Schluss und Gruß", "1 Satz"]].forEach(([a, b], i) => { box(s, 0.6, 2.85 + i * 0.66, 12.15, 0.58, i % 2 ? WHITE : LIGHT, { line: LIGHT2 }); circ(s, i + 1, 0.75, 2.9 + i * 0.66, 0.48, NAVY); txt(s, a, { x: 1.45, y: 2.85 + i * 0.66, w: 8.3, h: 0.58, bold: true, valign: "middle" }); txt(s, b, { x: 9.8, y: 2.85 + i * 0.66, w: 2.8, h: 0.58, align: "right", valign: "middle", color: ACC, bold: true }); });
-  bar(s, [{ text: "Zeit: ", options: { bold: true } }, { text: "20 Minuten.      ", options: {} }, { text: "Fertig? Stift hinlegen.", options: { italic: true, color: ICE } }]); }
+  bar(s, [{ text: "Zeit: ", options: { bold: true } }, { text: "20 Minuten. Hilfen: Schnipsel.      ", options: {} }, { text: "Fertig? Stift hinlegen.", options: { italic: true, color: ICE } }]); }
 
 // 2 Kriterien
 { const s = slide("Verarbeiten · Brief", "Daran bewerte ich deinen Brief (20 Punkte)",
@@ -34,24 +34,4 @@ const bar = (s, runs) => { box(s, 0.6, 6.25, 12.15, 0.8, NAVY); s.addText(runs, 
   K.forEach(([a, p, d], i) => { const x = 0.6 + (i % 2) * 6.15, y = 1.65 + Math.floor(i / 2) * 2.2; box(s, x, y, 6.0, 2.05, i % 2 ? WHITE : LIGHT, { line: ACC }); txt(s, a, { x: x + 0.2, y: y + 0.08, w: 4.9, h: 0.6, bold: true, color: ACC, valign: "middle" }); txt(s, p, { x: x + 5.0, y: y + 0.08, w: 0.85, h: 0.6, bold: true, align: "right", valign: "middle" }); txt(s, d, { x: x + 0.2, y: y + 0.7, w: 5.6, h: 1.3 }); });
   bar(s, [{ text: "Rückmeldung: ", options: { bold: true } }, { text: "Stufe 1 (0 bis 8) · Stufe 2 (9 bis 14) · Stufe 3 (15 bis 20)", options: {} }]); }
 
-// Satzanfänge-Folien
-function sa(title, kicker, notes, blocks) {
-  const s = slide(kicker, title, notes);
-  let y = 1.65; const rowH = 0.52;
-  blocks.forEach(([head, sub, items]) => {
-    box(s, 0.6, y, 12.15, 0.5, ACC); txt(s, [{ text: head, options: { bold: true, color: WHITE } }, { text: "   " + sub, options: { color: ICE, fontSize: 27 } }], { x: 0.85, y, w: 11.7, h: 0.5, valign: "middle" }); y += 0.58;
-    items.forEach((it, i) => { box(s, 0.6, y, 12.15, rowH, i % 2 ? WHITE : LIGHT, { line: LIGHT2 }); txt(s, it, { x: 0.9, y, w: 11.6, h: rowH, valign: "middle" }); y += rowH + 0.04; });
-    y += 0.12;
-  });
-  return s;
-}
-sa("Hilfen: Anlass und Verlauf", "Verarbeiten · Satzanfänge", "Satzanfänge sind Bausteine, keine fertigen Sätze. Jeder wählt aus und ergänzt mit eigenen Worten. Die Zeitwörter (zuerst, danach, schließlich) helfen beim Verlauf. Alle vier Anfänge pro Absatz sind Angebote.", [
-  ["1  Anlass", "(2 Sätze)", ["Ich schreibe dir, weil …", "Du hast gefragt, wie es …", "Seit Januar 1793 …", "In den letzten Monaten …"]],
-  ["2  Verlauf", "(4 Sätze)", ["Zuerst wurde der König …", "Danach begann der Krieg gegen …, deshalb …", "Im Herbst 1793 begann der Terror, …", "Schließlich stürzten die Abgeordneten …"]]]);
-sa("Hilfen: Hoffnungen und Enttäuschungen", "Verarbeiten · Satzanfänge", "Hoffnungen von 1789: Brot, gleiche Rechte, Mitsprache, Sicherheit. Pro Brief reichen zwei Hoffnungen: eine erfüllt, eine enttäuscht, jeweils mit einem Ereignis als Beleg.", [
-  ["3  Hoffnungen und Enttäuschungen", "(3 Sätze)", ["1789 hoffte ich auf …", "Erfüllt hat sich, dass …, denn …", "Enttäuscht hat mich, dass …, denn …", "Besonders verbittert war ich, als …"]]]).addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 0.6, y: 4.55, w: 12.15, h: 1.5, rectRadius: 0.08, fill: { color: ACCL }, line: { color: ACC, width: 1.5 } });
-{ const s4 = pres.slides[pres.slides.length - 1]; txt(s4, [{ text: "Die Hoffnungen von 1789: ", options: { bold: true, color: ACC } }, { text: "Brot · gleiche Rechte · Mitsprache · Sicherheit. Wähle zwei: eine erfüllt, eine enttäuscht.", options: {} }], { x: 0.9, y: 4.55, w: 11.6, h: 1.5, valign: "middle" }); }
-sa("Hilfen: Urteil und Gruß", "Verarbeiten · Satzanfänge", "Maßstab zur Wahl: Recht auf Leben und Sicherheit oder Gleichheit vor dem Gesetz (faires Verfahren). Wirksam heißt nicht gerechtfertigt. Der Beleg ist ein Ereignis aus dem Zeitstrahl (zum Beispiel Danton oder das Gericht ohne Verteidigung).", [
-  ["4  Urteil", "(2 Sätze)", ["Ich finde den Terror (nicht) vertretbar, weil …", "Mein Maßstab ist das Recht auf … / die Gleichheit vor dem Gesetz.", "Ein Beispiel dafür ist …", "Der Terror war wirksam, aber …"]],
-  ["5  Schluss", "(1 Satz)", ["Ich hoffe, dass …", "Schreib mir bald, …", "Es grüßt dich herzlich dein …"]]]);
 pres.writeFile({ fileName: "../Praesentation_Brief_Stunde7_" + KL + ".pptx" }).then(() => console.log("ok"));
