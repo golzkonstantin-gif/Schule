@@ -1,13 +1,13 @@
 // Gemeinsame Daten 8C und 8D (gleicher Wortlaut)
 const zs = [
-  ["September 1791", "Die {Nationalversammlung} beschließt die erste {Verfassung}. Der König schwört darauf.", "▲"],
-  ["April 1792", "Frankreich erklärt {Österreich} den Krieg.", "▼"],
-  ["10. August 1792", "Pariser stürmen die {Tuilerien}. Der {König} wird abgesetzt.", "▲"],
-  ["22. September 1792", "Frankreich wird zur {Republik}.", "▲"],
-  ["21. Januar 1793", "Der König wird mit der {Guillotine} hingerichtet.", "◆"],
-  ["1793", "Der {Wohlfahrtsausschuss} unter Robespierre beginnt den {Terror}.", "▼"],
-  ["April 1794", "Robespierre lässt {Danton} hinrichten.", "▼"],
-  ["27./28. Juli 1794", "Die {Abgeordneten} stürzen {Robespierre}. Er wird hingerichtet.", "▲"],
+  ["September 1791", "Die {Nationalversammlung} beschließt die erste {Verfassung}. Der König schwört darauf.", "H"],
+  ["April 1792", "Frankreich erklärt {Österreich} den Krieg.", "E"],
+  ["10. August 1792", "Pariser stürmen die {Tuilerien}. Der {König} wird abgesetzt.", "H"],
+  ["22. September 1792", "Frankreich wird zur {Republik}.", "H"],
+  ["21. Januar 1793", "Der König wird mit der {Guillotine} hingerichtet.", "H/E"],
+  ["1793", "Der {Wohlfahrtsausschuss} unter Robespierre beginnt den {Terror}.", "E"],
+  ["April 1794", "Robespierre lässt {Danton} hinrichten.", "E"],
+  ["27./28. Juli 1794", "Die {Abgeordneten} stürzen {Robespierre}. Er wird hingerichtet.", "H"],
 ];
 const woerter = [...new Set(zs.flatMap((z) => [...z[1].matchAll(/\{([^}]+)\}/g)].map((m) => m[1])))];
 const ablenker = ["Bastille", "Generalstände"];
