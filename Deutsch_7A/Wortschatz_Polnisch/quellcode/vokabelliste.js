@@ -287,6 +287,9 @@ const rows = [
   r("die Muttersprache · die Fremdsprache", "die Muttersprachen · die Fremdsprachen", "**język ojczysty** · **język obcy**", "Weltsprachen, LB S. 186"),
   r("die Amtssprache · die Verkehrssprache", "die Amtssprachen · die Verkehrssprachen", "**język urzędowy** · **język komunikacji międzynarodowej**", "Weltsprachen, LB S. 186"),
   r("das Verknüpfungswort (gedankliche Brücke)", "die Verknüpfungswörter", "**słowo łączące** („most myślowy“)", "dazu, auch, außerdem, deshalb"),
+  r("die Grafik · das Balkendiagramm", "die Grafiken · die Balkendiagramme", "**grafika** · **wykres słupkowy**", "Grafiken auswerten, LB S. 188"),
+  r("die Quelle · der Wert", "die Quellen · die Werte", "**źródło** · **wartość**", "Der höchste Wert ist …"),
+  r("das Fazit · das Kriterium", "die Fazits · die Kriterien", "**wniosek** · **kryterium**", "Insgesamt überrascht (nicht), dass …"),
 ];
 
 const doc = [

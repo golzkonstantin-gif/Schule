@@ -66,6 +66,28 @@ if (MODE === "klasse") {
     pl("Gotowe? Przeczytaj jeszcze raz swoje zdania i popraw na zielono.", 0),
   ];
   name = "Aufgaben_Polnisch_10-12_Grafik_auswerten";
+} else if (MODE === "pl_ausw") {
+  // Handreichung Polnisch für die Auswertungsstunde Fr 11.12.
+  const plp = (x) => p(t(x, { size: 20, it: true, color: PLC }), { after: 40 });
+  const de = (x) => p(t(x, { size: 21, bold: true }), { after: 10 });
+  const VOK = [["das Kriterium, die Kriterien", "kryterium, kryteria"], ["die Zusammenfassung, -en", "streszczenie"], ["die Stolperstelle, -n", "pułapka, miejsce, w którym łatwo o błąd"], ["gelungen", "udany"], ["die Begründung, -en · begründen", "uzasadnienie · uzasadnić"], ["die Theorie, -n", "teoria"], ["die Umfrage, -n", "ankieta"], ["verbessern · vergleichen", "poprawiać · porównywać"]];
+  children = [
+    p([t("Handreichung · Auswertung: Eine Grafik auswerten", { bold: true, size: 28, color: NAVY, font: "Cambria" }), t("   Fr 11.12.", { size: 18, it: true, color: MUTED })], { after: 60 }),
+    de("Ziel: Ich kann ein Balkendiagramm in ganzen Sätzen zusammenfassen und meine Zusammenfassung mit vier Kriterien prüfen und verbessern."),
+    plp("Cel: Potrafię streścić wykres słupkowy pełnymi zdaniami oraz sprawdzić i poprawić swoje streszczenie według czterech kryteriów."),
+    plp("Dziś sprawdzamy zadania z lekcji zastępczej (podręcznik s. 188). Przygotuj zeszyt i zielony długopis. Wszystko, co jest błędne lub brakuje, poprawiasz na zielono."),
+    p(t("Ablauf / Przebieg", { bold: true, size: 22, color: NAVY, font: "Cambria" }), { before: 60, after: 30 }),
+    plp("1. Powtórka: trzy kroki metody – dokładnie obejrzeć, zbadać liczby, streścić pełnymi zdaniami."),
+    plp("2. Zadanie 1: Nauczyciel odkrywa odpowiedzi po kolei. Porównaj ze swoimi i popraw na zielono. Nie musi być słowo w słowo – liczy się treść i pełne zdanie."),
+    plp("3. Zadanie 2: Cztery kryteria dobrego streszczenia (Kriterien): 1 temat i źródło · 2 najważniejsze wartości z liczbą · 3 wniosek z uzasadnieniem („Denn …“) · 4 pełne zdania w czasie teraźniejszym, przecinek przed „dass“. Na slajdzie zobaczysz przykład w kolorach."),
+    plp("4. Stolperstellen (pułapki): W zdaniach jest razem 5 błędów. Znajdź je i napisz zdania poprawnie w zeszycie."),
+    plp("5. W parach: Zamieńcie się zeszytami. Najpierw podkreślcie najlepsze zdanie partnera i napiszcie: „Gelungen, weil …“ (Udane, ponieważ …). Potem sprawdźcie cztery kryteria (✓ lub ✗ na marginesie). Popraw swoje streszczenie na zielono."),
+    plp("6. Zadanie 3: Do której teorii z tekstu „Weltsprachen“ pasuje wykres? Porównaj swoje uzasadnienie."),
+    plp("7. Zielcheck (sprawdzenie celu): nowy wykres (ankieta o sportach). Trzy krótkie zadania w zeszycie: 1. pierwsze zdanie (temat i źródło), 2. dwie najwyższe wartości w jednym zdaniu z liczbami, 3. popraw zdanie z błędem. Potem sprawdzasz na zielono."),
+    p(t("Wörter / Słówka", { bold: true, size: 22, color: NAVY, font: "Cambria" }), { before: 60, after: 30 }),
+    ...VOK.map(([d, pl]) => p([t(d, { bold: true, size: 21 }), t("  –  " + pl, { size: 20, it: true, color: PLC })], { after: 20 })),
+  ];
+  name = "Handreichung_Polnisch_11-12_Auswertung_Grafik";
 } else if (MODE === "vertretung") {
   const sz = 21;
   children = [
