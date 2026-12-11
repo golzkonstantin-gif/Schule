@@ -1,5 +1,5 @@
 const fs = require("fs");
-const { Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, BorderStyle, ShadingType, AlignmentType, ImageRun, TabStopType, LeaderType, Footer, PageBreak } = require("docx");
+const { UnderlineType, Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, BorderStyle, ShadingType, AlignmentType, ImageRun, TabStopType, LeaderType, Footer, PageBreak } = require("docx");
 const D = require("./daten.js");
 const KL = process.argv[2] || "8C";
 const NAVY = "1E2761", MUTED = "5B6B8C", ACC = "8C1D18", ACCL = "F7ECF0", L1 = "F4F7FD", GREEN = "1B5E3A", W = 10700;
@@ -23,19 +23,23 @@ const save = async (name, children, ft, margin) => {
   fs.writeFileSync("../" + name, await Packer.toBuffer(doc)); console.log("ok", name);
 };
 const GAP = "______________________";
-const runsFor = (txt, loes) => txt.split(/(\{[^}]+\})/).filter(Boolean).map((s) => /^\{/.test(s) ? (loes ? t(s.slice(1, -1), { size: 25, bold: true, color: GREEN }) : t(GAP, { size: 25, color: MUTED })) : t(s, { size: 25 }));
+const runsFor = (txt, loes) => txt.split(/(\{[^}]+\}|<h>.*?<\/h>|<e>.*?<\/e>)/).filter(Boolean).map((x) => {
+  if (/^\{/.test(x)) return loes ? t(x.slice(1, -1), { size: 25, bold: true, color: GREEN }) : t(GAP, { size: 25, color: MUTED });
+  if (/^<h>/.test(x)) return new TextRun({ text: x.slice(3, -4), font: "Calibri", size: 25, underline: loes ? { type: UnderlineType.SINGLE, color: GREEN } : undefined, color: loes ? GREEN : "000000" });
+  if (/^<e>/.test(x)) return new TextRun({ text: x.slice(3, -4), font: "Calibri", size: 25, underline: loes ? { type: UnderlineType.WAVE, color: ACC } : undefined, color: loes ? ACC : "000000" });
+  return t(x, { size: 25 });
+});
 const sym = { "H": "2E9E6B", "E": ACC, "H/E": "B7791F" };
 
 (async () => {
   // ---------- Zeitstrahl (leer / Lösung) ----------
   for (const loes of [false, true]) {
     const z = [...kopf("Von der Verfassung bis zum Sturz Robespierres", loes ? "Zeitstrahl · Lösung (Lehrkraft)" : "Zeitstrahl · Hör zu und trage die fehlenden Wörter ein. Die Wörter stehen auf der Folie.")];
-    z.push(p([t(loes ? "Stimmung der Menschen (Vorschlag, mehrere Antworten möglich):  " : "Stimmung der Menschen (trägst du später ein):  ", { size: 19, color: MUTED }), t("H", { size: 19, bold: true, color: sym["H"] }), t(" = Hoffnung    ", { size: 19, color: MUTED }), t("E", { size: 19, bold: true, color: sym["E"] }), t(" = Enttäuschung oder Angst    ", { size: 19, color: MUTED }), t("H/E", { size: 19, bold: true, color: sym["H/E"] }), t(" = beides", { size: 19, color: MUTED })], { after: 80 }));
-    D.zs.forEach(([dat, satz, s]) => {
-      z.push(table([2350, 7300, 1050], [[
+    z.push(p([t(loes ? "Lösungsvorschlag (mehrere Antworten möglich):  " : "Schritt 1: Lücken füllen.  Schritt 2: Unterstreiche, was Hoffnung ausdrückt (gerade Linie), und markiere mit einer Wellenlinie, was Enttäuschung oder Angst ausdrückt.", { size: 19, color: MUTED }), ...(loes ? [t("Hoffnung gerade unterstrichen", { size: 19, color: GREEN, underline: { type: UnderlineType.SINGLE, color: GREEN } }), t("    ", { size: 19 }), t("Enttäuschung/Angst gewellt", { size: 19, color: ACC, underline: { type: UnderlineType.WAVE, color: ACC } })] : [])], { after: 80 }));
+    D.zs.forEach(([dat, satz]) => {
+      z.push(table([2350, 8350], [[
         cell(p(t(dat, { bold: true, size: 23, color: "FFFFFF" }), { align: AlignmentType.CENTER, after: 0 }), 2350, { fill: NAVY, b: { top: nb, bottom: nb, left: nb, right: sd(ACC, 24) }, va: "center", m: 130 }),
-        cell(p(runsFor(satz, loes), { after: 0, line: 380 }), 7300, { b: NB, va: "center", m: 130 }),
-        cell(p(loes ? t(s, { size: 30, bold: true, color: sym[s] }) : t(" ", { size: 30 }), { align: AlignmentType.CENTER, after: 0 }), 1050, { b: bx("C5CEE6", 12), va: "center", m: 130 })]]));
+        cell(p(runsFor(satz, loes), { after: 0, line: 400 }), 8350, { b: NB, va: "center", m: 130 })]]));
       z.push(p(t("", { size: 6 }), { after: 20 }));
     });
     await save((loes ? "Loesung_Zeitstrahl_Stunde7_" : "Zeitstrahl_Stunde7_") + KL + ".docx", z, "Zeitstrahl");
