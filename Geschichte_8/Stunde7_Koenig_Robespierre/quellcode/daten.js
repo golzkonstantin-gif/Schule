@@ -1,13 +1,13 @@
 // Gemeinsame Daten 8C und 8D (gleicher Wortlaut)
 const zs = [
-  ["September 1791", "Die {Abgeordneten} beschließen die erste {Verfassung}. <h>Viele hoffen auf Ruhe und Brot.</h>"],
-  ["April 1792", "Frankreich erklärt {Österreich} den Krieg. Die ersten Schlachten gehen verloren. <e>Die Menschen haben Angst.</e>"],
-  ["10. August 1792", "Pariser stürmen das {Schloss} des Königs. Der {König} wird abgesetzt. <h>Viele sehen einen Sieg.</h>"],
-  ["22. September 1792", "Frankreich wird zur {Republik}. <h>Viele hoffen auf gleiche Rechte und Mitsprache.</h>"],
-  ["21. Januar 1793", "Der König wird in {Paris} hingerichtet. <h>Die einen jubeln,</h> <e>die anderen sind entsetzt.</e>"],
-  ["1793", "Der Wohlfahrtsausschuss unter Robespierre beginnt den {Terror}. Gegner kommen vor ein {Gericht}. <e>Das Brot bleibt knapp, die Menschen haben Angst.</e>"],
-  ["April 1794", "Robespierre lässt {Danton} hinrichten. <e>Jetzt hat jeder Angst.</e>"],
-  ["27./28. Juli 1794", "Die {Abgeordneten} stürzen Robespierre. Er wird {hingerichtet}. <h>Viele atmen auf.</h>"],
+  ["September 1791", "Nachdem die {Abgeordneten} die erste {Verfassung} beschlossen haben, <h>hoffen viele auf Ruhe und Brot,</h> <e>obwohl Handwerker und Tagelöhner nicht wählen dürfen.</e>"],
+  ["April 1792", "Weil die Revolutionäre einen Angriff der Fürsten fürchten, erklärt Frankreich {Österreich} den Krieg, doch <e>die ersten Schlachten gehen verloren, und die Menschen haben Angst.</e>"],
+  ["10. August 1792", "Als die Feinde näher rücken und das Brot teurer wird, stürmen Pariser das {Schloss} des Königs, sodass der {König} abgesetzt wird. <h>Viele sehen darin einen Sieg.</h>"],
+  ["22. September 1792", "Weil der König als Verräter gilt, wird Frankreich zur {Republik}, und <h>viele hoffen auf gleiche Rechte und Mitsprache.</h>"],
+  ["21. Januar 1793", "Weil man den König des Verrats beschuldigt, wird er in {Paris} hingerichtet. <h>Die einen jubeln,</h> <e>die anderen sind entsetzt.</e>"],
+  ["1793", "Weil Krieg und Aufstände das Land bedrohen, führt der Wohlfahrtsausschuss unter Robespierre den {Terror} ein, sodass jeder Verdächtige vor ein {Gericht} kommt. <e>Das Brot bleibt knapp, die Menschen haben Angst.</e>"],
+  ["April 1794", "Robespierre lässt {Danton} hinrichten, weil dieser den Terror beenden will. <e>Jetzt hat jeder Angst.</e>"],
+  ["27./28. Juli 1794", "Weil die {Abgeordneten} fürchten, selbst auf der Liste zu stehen, stürzen sie Robespierre, der kurz darauf {hingerichtet} wird. <h>Viele atmen auf.</h>"],
 ];
 const woerter = [...new Set(zs.flatMap((z) => [...z[1].matchAll(/\{([^}]+)\}/g)].map((m) => m[1])))];
 const ablenker = [];

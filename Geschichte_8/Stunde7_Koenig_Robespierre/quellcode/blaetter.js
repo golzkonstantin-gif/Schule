@@ -24,10 +24,10 @@ const save = async (name, children, ft, margin) => {
 };
 const GAP = "________________";
 const runsFor = (txt, loes) => txt.split(/(\{[^}]+\}|<h>.*?<\/h>|<e>.*?<\/e>)/).filter(Boolean).map((x) => {
-  if (/^\{/.test(x)) return loes ? t(x.slice(1, -1), { size: 25, bold: true, color: GREEN }) : t(GAP, { size: 25, color: MUTED });
-  if (/^<h>/.test(x)) return new TextRun({ text: x.slice(3, -4), font: "Calibri", size: 25, underline: loes ? { type: UnderlineType.SINGLE, color: GREEN } : undefined, color: loes ? GREEN : "000000" });
-  if (/^<e>/.test(x)) return new TextRun({ text: x.slice(3, -4), font: "Calibri", size: 25, underline: loes ? { type: UnderlineType.WAVE, color: ACC } : undefined, color: loes ? ACC : "000000" });
-  return t(x, { size: 25 });
+  if (/^\{/.test(x)) return loes ? t(x.slice(1, -1), { size: 24, bold: true, color: GREEN }) : t(GAP, { size: 24, color: MUTED });
+  if (/^<h>/.test(x)) return new TextRun({ text: x.slice(3, -4), font: "Calibri", size: 24, underline: loes ? { type: UnderlineType.SINGLE, color: GREEN } : undefined, color: loes ? GREEN : "000000" });
+  if (/^<e>/.test(x)) return new TextRun({ text: x.slice(3, -4), font: "Calibri", size: 24, underline: loes ? { type: UnderlineType.WAVE, color: ACC } : undefined, color: loes ? ACC : "000000" });
+  return t(x, { size: 24 });
 });
 const sym = { "H": "2E9E6B", "E": ACC, "H/E": "B7791F" };
 
@@ -40,7 +40,7 @@ const sym = { "H": "2E9E6B", "E": ACC, "H/E": "B7791F" };
       const alle = [...D.woerter].sort((a, b) => a.localeCompare(b, "de"));
       while (alle.length % 4) alle.push("");
       const cw = W / 4, rows = [];
-      for (let i = 0; i < alle.length; i += 4) rows.push(alle.slice(i, i + 4).map((w) => cell(p(t(w, { size: 25, bold: true, color: NAVY }), { align: AlignmentType.CENTER, after: 0 }), cw, { fill: L1, b: { top: nb, bottom: nb, left: nb, right: nb }, m: 50 })));
+      for (let i = 0; i < alle.length; i += 4) rows.push(alle.slice(i, i + 4).map((w) => cell(p(t(w, { size: 24, bold: true, color: NAVY }), { align: AlignmentType.CENTER, after: 0 }), cw, { fill: L1, b: { top: nb, bottom: nb, left: nb, right: nb }, m: 50 })));
       z.push(p(t("Wörter zur Auswahl (ein Wort brauchst du zweimal)", { bold: true, size: 20, color: ACC }), { after: 30, keepNext: true }));
       z.push(table(Array(4).fill(cw), rows));
       z.push(p(t("", { size: 8 }), { after: 60 }));
@@ -48,7 +48,7 @@ const sym = { "H": "2E9E6B", "E": ACC, "H/E": "B7791F" };
     [[0, 2], [2, 4], [4, 6], [6, 8]].forEach(([i0, i1], k) => {
       const [n, tit] = D.vorlese[k];
       z.push(table([W], [[cell(p([t("Abschnitt " + n + "  ", { font: "Cambria", bold: true, size: 23, color: "FFFFFF" }), t(tit, { bold: true, size: 21, color: "FFFFFF" })], { after: 0 }), W, { fill: NAVY, b: NB, m: 55 })]]));
-      const body = D.zs.slice(i0, i1).map(([dat, satz], j, arr) => p([t(dat + "  ", { bold: true, size: 25, color: ACC }), ...runsFor(satz, loes)], { align: AlignmentType.BOTH, line: 400, after: j < arr.length - 1 ? 90 : 0 }));
+      const body = D.zs.slice(i0, i1).map(([dat, satz], j, arr) => p([t(dat + "  ", { bold: true, size: 24, color: ACC }), ...runsFor(satz, loes)], { align: AlignmentType.BOTH, line: 350, after: j < arr.length - 1 ? 90 : 0 }));
       z.push(table([W], [[cell(body, W, { fill: L1, b: { top: nb, bottom: nb, right: nb, left: sd(ACC, 24) }, m: 100 })]]));
       z.push(p(t("", { size: 8 }), { after: 70 }));
     });
@@ -65,7 +65,7 @@ const sym = { "H": "2E9E6B", "E": ACC, "H/E": "B7791F" };
   const v = [...kopf("Vorlesetext: Von der Verfassung bis zum Sturz Robespierres", "Für die Lehrkraft · vier Abschnitte, nach jedem Abschnitt Pause zum Eintragen (1 bis 2 Minuten)", false)];
   D.vorlese.forEach(([n, tit, body]) => {
     v.push(p([t("Abschnitt " + n + "  ", { font: "Cambria", bold: true, size: 26, color: ACC }), t(tit, { bold: true, size: 23, color: NAVY })], { before: 120, after: 30, keepNext: true }));
-    v.push(table([W], [[cell(p(t(body, { size: 25 }), { align: AlignmentType.BOTH, line: 320, after: 0 }), W, { fill: L1, b: { top: nb, bottom: nb, right: nb, left: sd(ACC, 24) }, m: 100 })]]));
+    v.push(table([W], [[cell(p(t(body, { size: 24 }), { align: AlignmentType.BOTH, line: 320, after: 0 }), W, { fill: L1, b: { top: nb, bottom: nb, right: nb, left: sd(ACC, 24) }, m: 100 })]]));
     const zeilen = D.zs.filter((z) => body.length && ({ 1: [0, 1], 2: [2, 3], 3: [4, 5], 4: [6, 7] }[n]).includes(D.zs.indexOf(z)));
     v.push(p(t("Eintragen (Wörter): " + zeilen.flatMap((z) => [...z[1].matchAll(/\{([^}]+)\}/g)].map((m) => m[1])).join(" · "), { size: 19, italics: true, color: MUTED }), { before: 30, after: 20 }));
   });
