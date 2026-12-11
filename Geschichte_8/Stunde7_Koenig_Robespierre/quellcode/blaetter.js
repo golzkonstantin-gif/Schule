@@ -34,8 +34,13 @@ const sym = { "H": "2E9E6B", "E": ACC, "H/E": "B7791F" };
 (async () => {
   // ---------- Zeitstrahl (leer / Lösung) ----------
   for (const loes of [false, true]) {
-    const z = [...kopf("Von der Verfassung bis zum Sturz Robespierres", loes ? "Zeitstrahl · Lösung (Lehrkraft)" : "Zeitstrahl · Hör zu und trage die fehlenden Wörter ein. Die Wörter stehen auf der Folie.")];
+    const z = [...kopf("Von der Verfassung bis zum Sturz Robespierres", loes ? "Zeitstrahl · Lösung (Lehrkraft)" : "Zeitstrahl · Hör zu und trage die fehlenden Wörter ein. Die Wörter stehen unten und auf der Folie.")];
     z.push(p([t(loes ? "Lösungsvorschlag (mehrere Antworten möglich):  " : "Schritt 1: Lücken füllen.  Schritt 2: Unterstreiche, was Hoffnung ausdrückt (gerade Linie), und markiere mit einer Wellenlinie, was Enttäuschung oder Angst ausdrückt.", { size: 19, color: MUTED }), ...(loes ? [t("Hoffnung gerade unterstrichen", { size: 19, color: GREEN, underline: { type: UnderlineType.SINGLE, color: GREEN } }), t("    ", { size: 19 }), t("Enttäuschung/Angst gewellt", { size: 19, color: ACC, underline: { type: UnderlineType.WAVE, color: ACC } })] : [])], { after: 80 }));
+    if (!loes) {
+      const alle = [...D.woerter, ...D.ablenker].sort((a, b) => a.localeCompare(b, "de")).join("   ·   ");
+      z.push(table([W], [[cell(p([t("Wörter zur Auswahl (zwei passen nicht):  ", { bold: true, size: 21, color: ACC }), t(alle, { size: 24, bold: true, color: NAVY })], { after: 0, line: 340 }), W, { fill: L1, b: { top: sd(ACC, 8), bottom: sd(ACC, 8), left: sd(ACC, 8), right: sd(ACC, 8) }, m: 110 })]]));
+      z.push(p(t("", { size: 6 }), { after: 40 }));
+    }
     D.zs.forEach(([dat, satz]) => {
       z.push(table([2350, 8350], [[
         cell(p(t(dat, { bold: true, size: 23, color: "FFFFFF" }), { align: AlignmentType.CENTER, after: 0 }), 2350, { fill: NAVY, b: { top: nb, bottom: nb, left: nb, right: sd(ACC, 24) }, va: "center", m: 130 }),
