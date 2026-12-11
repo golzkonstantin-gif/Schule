@@ -35,7 +35,7 @@ const sym = { "H": "2E9E6B", "E": ACC, "H/E": "B7791F" };
   // ---------- Zeitstrahl (leer / Lösung) ----------
   for (const loes of [false, true]) {
     const z = [...kopf("Von der Verfassung bis zum Sturz Robespierres", loes ? "Zeitstrahl · Lösung (Lehrkraft)" : "Zeitstrahl · Hör zu und trage die fehlenden Wörter ein. Die Wörter stehen unten und auf der Folie.")];
-    z.push(p([t(loes ? "Lösungsvorschlag (mehrere Antworten möglich):  " : "Schritt 1: Lücken füllen.  Schritt 2: Unterstreiche, was Hoffnung ausdrückt (gerade Linie), und markiere mit einer Wellenlinie, was Enttäuschung oder Angst ausdrückt.", { size: 19, color: MUTED }), ...(loes ? [t("Hoffnung gerade unterstrichen", { size: 19, color: GREEN, underline: { type: UnderlineType.SINGLE, color: GREEN } }), t("    ", { size: 19 }), t("Enttäuschung/Angst gewellt", { size: 19, color: ACC, underline: { type: UnderlineType.WAVE, color: ACC } })] : [])], { after: 80 }));
+    z.push(p([t(loes ? "Lösungsvorschlag (mehrere Antworten möglich):  " : "Schritt 1: Beim Zuhören die Lücken füllen.  Schritt 2: In der Kontrolle Lücken mit Grün verbessern, Hoffnung gerade unterstreichen, Enttäuschung oder Angst mit einer Wellenlinie markieren.", { size: 19, color: MUTED }), ...(loes ? [t("Hoffnung gerade unterstrichen", { size: 19, color: GREEN, underline: { type: UnderlineType.SINGLE, color: GREEN } }), t("    ", { size: 19 }), t("Enttäuschung/Angst gewellt", { size: 19, color: ACC, underline: { type: UnderlineType.WAVE, color: ACC } })] : [])], { after: 80 }));
     if (!loes) {
       const alle = [...D.woerter].sort((a, b) => a.localeCompare(b, "de"));
       while (alle.length % 4) alle.push("");
