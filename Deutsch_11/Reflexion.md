@@ -242,6 +242,7 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 - Korrekturzeichen: die MBJS-Liste wird übernommen (ohne Hinweis auf die nicht-sprachlichen Fächer).
 - **Kohlhaas-Start (Lektüre, „Maßstäbe meines Handelns“) wird auf Januar verschoben.**
 - **Rückmeldung zum Material (13.12.):** statt Reihenarbeit an der langen ZUM-Zusammenfassung lieber **ein Text, den alle gemeinsam lesen**, dann Aufgaben; **vor den Aufgaben gemeinsam klären, was der Operator verlangt** (Entwurf im Chat, Material wird danach angepasst).
+- **Entscheidungen zum Entwurf (13.12.):** Klausurrückgabe nur 10 Min.; Aufgaben A1 (zusammenfassen) + A2 (These erläutern) bleiben; **kein Zielcheck „vergleichen“ in dieser Stunde, stattdessen die These „Unser heutiges Weihnachten wurde um 1800 erfunden“ erörtern**.
 - Text: Zusammenfassung von Schleiermachers „Die Weihnachtsfeier“ (1806) von ZUM-Unterrichten (S. Häcker, CC BY-SA 4.0), leicht bearbeitet, nach Sitzreihen in drei Abschnitte geteilt; Auftrag: zusammenfassen + These erläutern; Zielcheck: vergleichen (Feier um 1800 – heute). Material in `Kohlhaas/Weihnachten_1800/`.
 
 ## Hospitationsfeedback (gesammelt)
