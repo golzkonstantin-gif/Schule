@@ -238,6 +238,10 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 - Recherche: Am Do 17.12. gibt es weitere Zeit; Tablets sind vorhanden.
 - Backen zu Hause ist als Projektaufgabe in Ordnung (Ausnahme von „keine Hausaufgaben“).
 - Die Gruppenpräsentationen am 21.12. werden **benotet**.
+- Benotung als **Einzelnote** (jede/r eigener Sprechanteil); die SuS **wählen ihr Thema selbst**; der 21.12. ist eine **Doppelstunde**.
+- Korrekturzeichen: die MBJS-Liste wird übernommen (ohne Hinweis auf die nicht-sprachlichen Fächer).
+- **Kohlhaas-Start (Lektüre, „Maßstäbe meines Handelns“) wird auf Januar verschoben.**
+- Text: Zusammenfassung von Schleiermachers „Die Weihnachtsfeier“ (1806) von ZUM-Unterrichten (S. Häcker, CC BY-SA 4.0), leicht bearbeitet, nach Sitzreihen in drei Abschnitte geteilt; Auftrag: zusammenfassen + These erläutern; Zielcheck: vergleichen (Feier um 1800 – heute). Material in `Kohlhaas/Weihnachten_1800/`.
 
 ## Hospitationsfeedback (gesammelt)
 
