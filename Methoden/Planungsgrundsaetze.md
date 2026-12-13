@@ -11,6 +11,7 @@ Gilt für alle Oberstufenklassen.
 - **Nicht unterfordern** („Beleidige nicht die Intelligenz der Schlauen“): Differenzierung auch nach oben (Zusatzaufgabe im Anforderungsbereich III).
 - **Komplexe Originaltexte**, gemeinsam gelesen und **in Teile aufgeteilt** (z. B. je Sitzreihe ein Abschnitt).
 - **Aufgaben mit Operatoren** aus allen Anforderungsbereichen (zusammenfassen – erläutern – erörtern/beurteilen) statt W- oder Ja/Nein-Fragen; das Ziel vorab klären.
+  - **Keine versteckten W-Fragen (D11, 13.12., Lehrkraft):** „Erläutere, welche/wie/warum …“ ist nur eine umformulierte W-Frage. Stattdessen eine **These oder einen Gegenstand mit Gesichtspunkt** vorgeben, die der Operator bearbeitet (z. B. „Erläutere die These ‚…‘ an zwei Textstellen“, „Vergleiche … hinsichtlich …“, „Erörtere die These …“).
 - **Thema beim Text erfragen,** inhaltliche Punkte von den SuS nennen lassen statt vorgeben.
 - **Schreibanteil erhöhen:** Schreibzeit ist wertvolle Unterrichtszeit. Zusammenfassungen schreiben lassen, auch schrittweise gemeinsam (Teilzusammenfassungen → Gesamtzusammenfassung).
 - **Tempo:** mehr Stoff, knappe Bearbeitungszeiten, weniger und dichtere Phasen.

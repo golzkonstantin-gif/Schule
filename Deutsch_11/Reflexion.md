@@ -231,6 +231,14 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
   - „Beleidige nicht die Intelligenz der Schlauen.“
 - **Einordnung:** Die Planung war zu stark gestützt (vereinfachter Text, Wortleiste, Frageanfänge, Muster, kurze Teilschritte, „Fertig?“) – Muster aus der 7A und die Lehre aus „Vor dem Gesetz“ wurden auf die Oberstufe übertragen. Für Deutsch 11 gilt künftig: Anspruch und Tempo der Oberstufe, Originaltexte gemeinsam erschließen, Operatoren, mehr Schreiben. Entscheidungen der Lehrkraft (7.12.): schwere Sachtexte in der Oberstufe nicht mehr vereinfachen (gefordert werden; Hilfe = verstehen, was zu tun ist); „Fertig?“-Hinweise, Muster auf jeder Folie und Kleinschrittigkeit in der Oberstufe streichen; Verlaufsfolien bei Phasenwechsel behalten; Arbeit in Reihengruppen erproben. Übertragen auf alle Oberstufenklassen (`Methoden/Planungsgrundsaetze.md`).
 
+### Planung Mo 14.12. (Doppelstunde): Klausurrückgabe, Vorträge, Weihnachten um 1800, Gruppenauftrag – Entscheidungen (13.12.)
+- **Rückmeldung der Lehrkraft zum Planentwurf:** „Erläutere, welche Werte …“ ist eine **versteckte W-Frage**. Künftig These oder Gegenstand mit Gesichtspunkt vorgeben (übertragbar → `Methoden/Planungsgrundsaetze.md`, `CLAUDE.md`).
+- Anwesend am 14.12.: **18 SuS**.
+- Klausurrückgabe **zuerst**; Folie mit den offiziellen Korrekturzeichen (MBJS, Anlage 3, 08.06.2023).
+- Recherche: Am Do 17.12. gibt es weitere Zeit; Tablets sind vorhanden.
+- Backen zu Hause ist als Projektaufgabe in Ordnung (Ausnahme von „keine Hausaufgaben“).
+- Die Gruppenpräsentationen am 21.12. werden **benotet**.
+
 ## Hospitationsfeedback (gesammelt)
 
 ### Schriftliches Feedback der Ausbilderin zur Planung „Was ist das für ein Mensch?“ (Kleist-Einstieg, Stand 6.12.; Hospitation am 3.12. entfallen)
