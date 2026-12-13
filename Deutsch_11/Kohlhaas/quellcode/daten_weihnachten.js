@@ -7,7 +7,10 @@ const { umbrechen: umbr } = require("./umbruch");
 const PT = 11.5, BREITE = 462;
 
 const TITEL = "Ein Fest für die Familie – wie das Bürgertum um 1800 Weihnachten neu erfand";
-const QUELLE = "Sachtext für den Unterricht (eigener Text). Zitate aus: F. Schleiermacher, „Die Weihnachtsfeier“ (1806), nach der Zusammenfassung von Sabine Häcker, ZUM-Unterrichten (CC BY-SA 4.0).";
+const AUTOR = "nach Sabine Häcker";
+const JAHR = "2026";
+const QUELLE = "Sachtext nach Sabine Häcker: „Geschenke und Besinnlichkeit: Weihnachten feiert die Ideale der Aufklärung“, ZUM-Unterrichten (unterrichten.zum.de), 2026, CC BY-SA 4.0 – für den Unterricht bearbeitet. Zitate aus F. Schleiermacher, „Die Weihnachtsfeier“ (1806).";
+const TATTE = "In dem Sachtext „" + TITEL + "“ " + AUTOR + " aus dem Jahr " + JAHR + " geht es darum, wie das Bürgertum um 1800 aus den Werten der Aufklärung die häusliche Weihnachtsfeier entwickelte, die Weihnachten bis heute prägt.";
 const TEXT = [
   "Noch im 18. Jahrhundert war Weihnachten vor allem ein Fest der Kirche und der Straße. Man ging in die Kirche zum Weihnachtsgottesdienst, und in vielen Orten zogen in den Tagen um das Fest verkleidete Gruppen von Haus zu Haus, sangen, machten Lärm und baten um Essen und Trinken. Beschenkt wurden vor allem Kinder, oft mit Äpfeln und Nüssen. Gebildeten Bürgern erschienen viele dieser Bräuche als roh und abergläubisch.",
   "Hinter dieser Ablehnung stand die Aufklärung. Ihre Anhänger wollten die Welt mit der Vernunft erklären und lehnten es ab, dass die Kirche über Denken und Leben der Menschen bestimmte. Religion sollte eine Sache des eigenen Gefühls und Gewissens sein, nicht der Formen und Vorschriften. Zugleich zog sich das Bürgertum, das politisch kaum mitbestimmen durfte, ins Private zurück. Die Familie, in der man aus Liebe heiratete, wurde zum Ort des Glücks. Kindheit galt stärker als eigener Lebensabschnitt, den man mit Zuwendung und Bildung fördern sollte.",
@@ -51,17 +54,17 @@ const VERLAUF = [
 
 // Operatoren (nach der Operatorenliste für das Abitur, sinngemäß)
 const OPERATOREN = [
-  { op: "zusammenfassen", afb: "AFB I", soll: "die wesentlichen Aussagen knapp, geordnet und in eigenen Worten wiedergeben; im Präsens", nicht: "Zitate, Einzelheiten, eigene Meinung" },
+  { op: "zusammenfassen", afb: "AFB I", soll: "Einleitungssatz nach TATTE (Textsorte, Autor, Titel, Thema, Erscheinungsjahr); dann die wesentlichen Aussagen knapp, geordnet, in eigenen Worten; im Präsens", nicht: "Thema nur als Stichwort; Zitate, Einzelheiten, eigene Meinung" },
   { op: "erläutern", afb: "AFB II", soll: "eine These verständlich machen: Beispiel aus dem Text (mit Zeile) nennen und erklären, wie es die These stützt („Das zeigt …, weil …“)", nicht: "nur Beispiele aufzählen oder die These wiederholen" },
   { op: "erörtern", afb: "AFB III", soll: "Argumente für und gegen eine These abwägen und zu einem begründeten Urteil kommen", nicht: "nur eine Seite darstellen; Urteil ohne Begründung" },
 ];
 
-const A1 = "Fasse den Text in fünf bis sechs Sätzen zusammen.";
+const A1 = "Fasse den Text in fünf bis sechs Sätzen zusammen. Beginne mit einem Einleitungssatz nach TATTE.";
 const A2 = "Erläutere an zwei Beispielen aus dem Text die These: „" + THESE + "“";
 const ZUSATZ = "Zusatz: Erörtere die These „" + THESE_E + "“ Absatz 5 liefert Argumente für beide Seiten.";
 
 // Erwartungshorizont
-const EH_A1 = "Der Sachtext beschreibt, wie das Bürgertum um 1800 die häusliche Weihnachtsfeier entwickelte. Vor 1800 war Weihnachten ein kirchliches und öffentliches Fest mit Volksbräuchen, die gebildete Bürger als roh und abergläubisch ablehnten. Grundlage der neuen Feier waren die Ideen der Aufklärung und der Rückzug des politisch machtlosen Bürgertums in Familie und Privatleben. So entstand die Bescherung im Familienkreis mit Gabentisch, Kerzen, später dem Weihnachtsbaum, persönlichen Geschenken, teurem Gebäck und Hausmusik. Schleiermacher deutet diese Feier 1806 als religiös, weil sie innere Freude und Gemeinschaft statt kirchlicher Formen in den Mittelpunkt stellt. Die bürgerliche Feier prägt Weihnachten bis heute, war aber zunächst ein Zeichen sozialer Abgrenzung.";
+const EH_A1 = TATTE + " Vor 1800 war Weihnachten ein kirchliches und öffentliches Fest mit Volksbräuchen, die gebildete Bürger als roh und abergläubisch ablehnten. Grundlage der neuen Feier waren die Ideen der Aufklärung und der Rückzug des politisch machtlosen Bürgertums in Familie und Privatleben. So entstand die Bescherung im Familienkreis mit Gabentisch, Kerzen, später dem Weihnachtsbaum, persönlichen Geschenken, teurem Gebäck und Hausmusik. Schleiermacher deutet diese Feier 1806 als religiös, weil sie innere Freude und Gemeinschaft statt kirchlicher Formen in den Mittelpunkt stellt. Die bürgerliche Feier prägt Weihnachten bis heute, war aber zunächst ein Zeichen sozialer Abgrenzung.";
 const EH_A2 = [
   ["Familie und Privatleben", "Gefeiert wird nicht in Kirche oder Straße, sondern im Familienkreis in der Stube. Das setzt den bürgerlichen Rückzug ins Private um, in dem die Familie als Ort des Glücks gilt.", "Am Heiligabend versammelte sich", "festlich geschmückten Stube"],
   ["Gefühl und Zuwendung", "Geschenke sollen zeigen, dass man an den anderen gedacht hat, und sind oft selbst gemacht. Das entspricht der Liebe und Zuwendung, die in der bürgerlichen Familie zählt.", "Geschenke sollten zeigen", "selbst gemacht"],
@@ -184,5 +187,5 @@ const KRIT = [
 ];
 const BANDS = ["10–9 sehr gut erfüllt", "8–6 überwiegend erfüllt", "5–3 teilweise erfüllt", "2–0 kaum erfüllt"];
 
-module.exports = { TITEL, QUELLE, TEXT, ABSAETZE, ALLE, zeile, Z, absZ, PT, KERN, THESE, THESE_E, ZIEL3, ZIEL4, VERLAUF, OPERATOREN, A1, A2, ZUSATZ, EH_A1, EH_A2, EH_E,
+module.exports = { TITEL, AUTOR, JAHR, TATTE, QUELLE, TEXT, ABSAETZE, ALLE, zeile, Z, absZ, PT, KERN, THESE, THESE_E, ZIEL3, ZIEL4, VERLAUF, OPERATOREN, A1, A2, ZUSATZ, EH_A1, EH_A2, EH_E,
   ZUM_ABSCHNITTE, ZUM_BLOECKE, ANMERKUNG, ZUM_QUELLE, KZ_INHALT, KZ_SPRACHE, GRUPPEN, RAHMEN, KRIT, BANDS };

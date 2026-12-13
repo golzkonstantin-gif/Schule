@@ -93,7 +93,7 @@ const doc = new Document({
       H1("Erwartungshorizont"),
       H2("A1: Zusammenfassung (Beispiel)"),
       p(t(D.EH_A1, { size: 20 }), { align: AlignmentType.BOTH, after: 60 }),
-      bul("Kriterien: alle fünf Absätze erfasst; eigene Worte; Präsens; verbundene Sätze statt Liste; keine Zitate, keine Wertung."),
+      bul("Kriterien: Einleitungssatz nach TATTE vollständig (Textsorte: Sachtext · Autor: nach Sabine Häcker · Titel · Thema als ganzer Satz · Erscheinungsjahr 2026); alle fünf Absätze erfasst; eigene Worte; Präsens; verbundene Sätze statt Liste; keine Zitate, keine Wertung."),
       H2("A2: These erläutern – zwei der folgenden Beispiele"),
       ehA2,
       bul("Kriterium: Stelle mit Zeile UND Erklärung, wie sie die These stützt. Nur aufgezählte Beispiele erfüllen den Operator nicht."),

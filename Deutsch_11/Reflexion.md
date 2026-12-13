@@ -243,6 +243,7 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 - **Kohlhaas-Start (Lektüre, „Maßstäbe meines Handelns“) wird auf Januar verschoben.**
 - **Rückmeldung zum Material (13.12.):** statt Reihenarbeit an der langen ZUM-Zusammenfassung lieber **ein Text, den alle gemeinsam lesen**, dann Aufgaben; **vor den Aufgaben gemeinsam klären, was der Operator verlangt** (Entwurf im Chat, Material wird danach angepasst).
 - **Entscheidungen zum Entwurf (13.12.):** Klausurrückgabe nur 10 Min.; Aufgaben A1 (zusammenfassen) + A2 (These erläutern) bleiben; **kein Zielcheck „vergleichen“ in dieser Stunde, stattdessen die These „Unser heutiges Weihnachten wurde um 1800 erfunden“ erörtern**.
+- **TATTE (13.12.):** Die Klasse kennt den Einleitungssatz nach TATTE = **Textsorte, Autor, Titel, Thema, Erscheinungsjahr** (ohne Ort; schon oft geübt, kein Muster nötig). A1 beginnt mit einem TATTE-Satz; der Sachtext steht als „nach Sabine Häcker“, 2026.
 - Text: Zusammenfassung von Schleiermachers „Die Weihnachtsfeier“ (1806) von ZUM-Unterrichten (S. Häcker, CC BY-SA 4.0), leicht bearbeitet, nach Sitzreihen in drei Abschnitte geteilt; Auftrag: zusammenfassen + These erläutern; Zielcheck: vergleichen (Feier um 1800 – heute). Material in `Kohlhaas/Weihnachten_1800/`.
 
 ## Hospitationsfeedback (gesammelt)

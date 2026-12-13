@@ -109,7 +109,7 @@ verlauf(2, "Die Rallye ist abgeschlossen. Ihr wisst, wie die Menschen um 1790 le
 }
 {
   const s = base("Gemeinsam lesen", { icon: "buch", time: "9 Min." });
-  txt(s, D.TITEL, { x: 0.5, y: 1.15, w: 12.3, h: 0.9, bold: true, fontSize: 24 });
+  txt(s, [{ text: D.TITEL, options: { bold: true, breakLine: true } }, { text: D.AUTOR + " · " + D.JAHR, options: { italic: true, color: MUTED, fontSize: 20 } }], { x: 0.5, y: 1.1, w: 12.3, h: 1.0, fontSize: 24 });
   txt(s, "Wir lesen reihum je einen Absatz. Nach jedem Absatz: Was ist die Kernaussage – in einem Satz?", { x: 0.5, y: 2.05, w: 12.3, h: 0.95 });
   [1, 2, 3, 4, 5].forEach((a, i) => {
     const y = 3.1 + i * 0.75;
@@ -154,8 +154,8 @@ verlauf(4, "Ihr habt zusammengefasst und erläutert. Jetzt prüfen wir beides: Z
 {
   const s = base("A1 – so könnte es aussehen", { icon: "check" });
   rect(s, 0.5, 1.2, 12.3, 5.0, GREENL, { line: GREEN, lw: 1.5 });
-  txt(s, D.EH_A1, { x: 0.8, y: 1.35, w: 11.8, h: 4.75, fontSize: 25, align: "justify" });
-  txt(s, "Vergleicht und verbessert mit Grün: alle fünf Absätze erfasst? eigene Worte, Präsens, keine Wertung?", { x: 0.5, y: 6.35, w: 12.3, h: 0.9, bold: true, color: GREEN, fontSize: 22 });
+  txt(s, D.EH_A1, { x: 0.8, y: 1.35, w: 11.8, h: 4.75, fontSize: 23, align: "justify" });
+  txt(s, "Vergleicht und verbessert mit Grün: TATTE vollständig? alle fünf Absätze? eigene Worte, Präsens, keine Wertung?", { x: 0.5, y: 6.35, w: 12.3, h: 0.9, bold: true, color: GREEN, fontSize: 22 });
   s.addNotes("Erst eine Schülerin/einen Schüler vorlesen lassen, Rückmeldung der Klasse am Operator („Ist das eine Zusammenfassung? Was fehlt?“), dann aufdecken.");
 }
 {

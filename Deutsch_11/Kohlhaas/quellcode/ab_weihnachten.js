@@ -14,6 +14,7 @@ const cell = (children, w, o = {}) => new TableCell({ children, width: { size: w
 const kopf = new Table({ width: { size: W, type: WidthType.DXA }, columnWidths: [W], rows: [new TableRow({ children: [cell([
   p(t("DEUTSCH 11 · SACHTEXT · WEIHNACHTEN UM 1800", { size: 17, bold: true, color: "B9C6E8" }), { after: 40 }),
   p(t(D.TITEL, { font: "Cambria", size: 34, bold: true, color: "FFFFFF" }), { after: 0, line: 340 }),
+  p(t(D.AUTOR + " · " + D.JAHR, { size: 20, italics: true, color: "DCE3F5" }), { before: 40, after: 0 }),
 ], W, { fill: NAVY, mt: 100, mb: 110, ml: 220 })] })] });
 
 const NW = 600;
