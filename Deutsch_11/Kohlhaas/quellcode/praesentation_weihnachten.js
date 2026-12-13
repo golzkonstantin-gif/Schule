@@ -44,15 +44,15 @@ const liste = (arr, o = {}) => arr.map((x, i) => ({ text: x, options: Object.ass
   txt(s, "Weihnachten um 1800", { x: 0.8, y: 2.3, w: 11.7, h: 1.2, fontFace: HEAD, fontSize: 46, bold: true, color: WHITE });
   txt(s, "Klausurrückgabe · Vorträge · Schleiermachers „Weihnachtsfeier“ · Gruppen für den 21.12.", { x: 0.8, y: 3.5, w: 11.7, h: 1.0, italic: true, color: "DCE3F5" });
   txt(s, "Deutsch · Klasse 11", { x: 0.8, y: 6.5, w: 11.7, h: 0.5, color: "B9C6E8" });
-  s.addNotes("Bereitlegen: Klausuren, Bewertungsbögen Stadtwache und Arzt, Textblatt (18×), Auftragsblatt und Gruppenkarten, Tablets. Seitentafel: Ziele und Ablauf.");
+  s.addNotes("Bereitlegen: Klausuren, Bewertungsbögen Stadtwache und Arzt, Textblatt (18×), Auftragsblatt (18×), Gruppenkarten, Zusatzquelle Schleiermacher (für Gruppen 1 und 5), Tablets. Seitentafel: Ziele und Ablauf.");
 }
 // 2 Überblick
 {
   const s = base("Heute: vier Teile");
-  [["Teil 1 · Klausurrückgabe", "15 Min.", "Ich verstehe die Korrekturzeichen und weiß, woran ich arbeiten muss.", "stift"],
+  [["Teil 1 · Klausurrückgabe", "10 Min.", "Ich verstehe die Korrekturzeichen und weiß, woran ich arbeiten muss.", "stift"],
    ["Teil 2 · Vorträge", "20 Min.", "Wir schließen die Rallye ab: Stadtwache und Arzt.", "praes"],
-   ["Teil 3 · Weihnachten um 1800", "35 Min.", D.ZIEL3, "baum"],
-   ["Teil 4 · Gruppen für den 21.12.", "15 Min.", D.ZIEL4, "gruppe"]].forEach(([k, z, ziel, ic], i) => {
+   ["Teil 3 · Weihnachten um 1800", "37 Min.", D.ZIEL3, "baum"],
+   ["Teil 4 · Gruppen für den 21.12.", "20 Min.", D.ZIEL4, "gruppe"]].forEach(([k, z, ziel, ic], i) => {
     const y = 1.15 + i * 1.48;
     rect(s, 0.5, y, 12.3, 1.4, i === 2 ? GOLDL : (i % 2 ? LIGHT2 : LIGHT), { line: i === 2 ? GOLD : "D5DCEC", lw: i === 2 ? 2 : 0.75 });
     s.addImage({ path: icon(ic), x: 0.7, y: y + 0.12, w: 0.5, h: 0.5 });
@@ -60,7 +60,7 @@ const liste = (arr, o = {}) => arr.map((x, i) => ({ text: x, options: Object.ass
     txt(s, z, { x: 10.3, y: y + 0.07, w: 2.3, h: 0.6, align: "right", valign: "middle", color: MUTED, fontSize: 24 });
     txt(s, ziel, { x: 0.7, y: y + 0.66, w: 11.9, h: 0.7, valign: "top", fontSize: 20, bold: i === 2 });
   });
-  s.addNotes("Ziele und Ablauf auch an der Seitentafel. Schwerpunkt der Stunde (Teil 3): WISSEN – Weihnachtsfeier des Bildungsbürgertums um 1800, Vergleich mit heute. Teil 4 schafft die Grundlage für die Präsentationen am 21.12.");
+  s.addNotes("Ziele und Ablauf auch an der Seitentafel. Schwerpunkt der Stunde (Teil 3): WISSEN – wie das Bürgertum um 1800 Weihnachten feierte und welche Werte sich darin zeigen. Kein Zielcheck in dieser Stunde; die Besprechung von A2 prüft das Ziel. Teil 4 schafft die Grundlage für die Präsentationen am 21.12.");
 }
 // Teil 1
 verlauf(0, "Ihr bekommt heute eure Klausuren zurück. Damit ihr eure Korrektur lesen könnt, schauen wir zuerst auf die Korrekturzeichen.");
@@ -97,7 +97,7 @@ verlauf(1, "Klausuren sind weggepackt. Jetzt schließen wir die Rallye ab: Stadt
   txt(s, [{ text: "Lektüre „Michael Kohlhaas“", options: { bold: true, breakLine: true } }, { text: "Wir beginnen im Januar. Bitte das Buch bis dahin besorgen – noch nicht vorauslesen." }], { x: 0.75, y: 4.15, w: 5.6, h: 2.0, fontSize: 24 });
   s.addNotes("Bewertung mit dem Bewertungsraster (Bögen Stadtwache, Arzt): je 10 Punkte Inhalt, Sprache, Flüssigkeit, Interaktion; danach an jeden einzeln eine Verständnis- und eine Quellenfrage. Hinweis Lektüre: Start verschoben auf Januar.");
 }
-// Teil 3 – Einstieg
+// Teil 3 – Einstieg und gemeinsames Lesen
 verlauf(2, "Die Rallye ist abgeschlossen. Ihr wisst, wie die Menschen um 1790 lebten und wer zum Bürgertum gehörte. Jetzt schauen wir, wie dieses Bürgertum ein Fest feierte, das wir alle kennen.");
 {
   const s = base("Weihnachten – heute", { icon: "baum", time: "1 Min." });
@@ -105,65 +105,69 @@ verlauf(2, "Die Rallye ist abgeschlossen. Ihr wisst, wie die Menschen um 1790 le
   [0, 1, 2].forEach((i) => { rect(s, 0.5 + i * 4.15, 2.9, 3.95, 1.6, LIGHT, { line: "D5DCEC", lw: 0.75 }); txt(s, String(i + 1), { x: 0.75 + i * 4.15, y: 3.0, w: 1, h: 0.6, bold: true, color: RED }); });
   rect(s, 0.5, 5.0, 12.3, 1.5, LIGHT2);
   txt(s, "Wie war das um 1800 – ausgerechnet bei den Bürgern, die wir gerade kennengelernt haben?", { x: 0.8, y: 5.0, w: 11.8, h: 1.5, valign: "middle", italic: true });
-  s.addNotes("Allein, 1 Minute, Stichworte ins Heft. Dann 5–6 Nennungen sammeln, Lehrkraft schreibt links an die Tafel unter „heute“ (z. B. Baum, Geschenke, Familie, Essen, Kirche/Gottesdienst, Lieder, Wunschliste, Ferien, Konsum). Nicht kommentieren – wird im Zielcheck gebraucht.");
+  s.addNotes("Allein, 1 Minute, Stichworte ins Heft. Dann 5–6 Nennungen sammeln, Lehrkraft schreibt links an die Tafel unter „heute“ (z. B. Baum, Geschenke, Familie, Essen, Gottesdienst, Lieder, Wunschliste, Konsum). Nicht kommentieren – wird beim Lesen von Absatz 5 und im Zusatz wieder gebraucht.");
 }
 {
-  const s = base("Um 1800: ein neues Fest", { icon: "buch", time: "4 Min." });
-  txt(s, [{ text: "Friedrich Schleiermacher (1768–1834)", options: { bold: true, breakLine: true } }, { text: "evangelischer Theologe und Philosoph in Berlin", options: { color: MUTED } }], { x: 0.5, y: 1.3, w: 7.6, h: 1.3 });
-  txt(s, [{ text: "„Die Weihnachtsfeier“ (1806)", options: { bold: true, breakLine: true } }, { text: "Freunde aus dem Bildungsbürgertum feiern gemeinsam Heiligabend.", options: {} }], { x: 0.5, y: 2.75, w: 7.6, h: 1.6 });
-  rect(s, 8.5, 1.3, 4.3, 5.2, LIGHT2);
-  txt(s, [{ text: "Wer feiert mit?", options: { bold: true, breakLine: true, fontSize: 22 } },
-    ...liste(["Ernestine und Eduard (Gastgeber) mit Tochter Sofie", "Agnes und Ernst mit zwei Söhnen", "Friederike", "Caroline und Leonhardt", "später: Josef"], { space: 8, opt: { bullet: true, fontSize: 20 } })], { x: 8.75, y: 1.45, w: 3.85, h: 4.9 });
-  rect(s, 0.5, 4.6, 7.6, 1.9, GOLDL, { line: GOLD, lw: 1.5 });
-  txt(s, [{ text: "Gemeinsam lesen: ", options: { bold: true } }, { text: "Z. 1–12 (Text oben)." , options: { breakLine: true } }, { text: "Worum geht es in dem Buch?", options: { italic: true } }], { x: 0.8, y: 4.7, w: 7.1, h: 1.7, valign: "middle" });
-  s.addNotes("Textblatt austeilen. Lehrkraft liest Z. 1–12 vor, alle lesen mit. Thema erfragen (Stichprobe, nicht vorgeben): Erwartung – die häusliche Weihnachtsfeier des Bildungsbürgertums entsteht um 1800; Schleiermacher stellt sie in einem Gespräch unter Freunden dar und prägt damit, wie bis heute gefeiert wird. An die Tafel (Mitte, oben): Thema in einem Satz.");
-}
-// Reihenarbeit
-verlauf(3, "Wir kennen jetzt das Thema und die Figuren. Jede Reihe erschließt einen Teil der Feier. Am Ende stehen im Heft eure Zusammenfassung und zwei Belege zu einer These.");
-{
-  const s = base("Reihenarbeit: Die Weihnachtsfeier", { icon: "buch", time: "12 Min." });
-  txt(s, "allein, Textblatt und Heft", { x: 0.5, y: 1.1, w: 5, h: 0.5, italic: true, color: MUTED, fontSize: 22 });
-  [[1, "Die Bescherung"], [2, "Erziehung, Frömmigkeit, Kunst"], [3, "Was Weihnachten bedeutet"]].forEach(([r, n], i) => {
-    const x = 0.5 + i * 4.15;
-    rect(s, x, 1.65, 3.95, 0.95, i === 1 ? LIGHT2 : LIGHT, { line: "D5DCEC", lw: 0.75 });
-    txt(s, [{ text: "Reihe " + r + " · " + D.bereich(r), options: { bold: true, breakLine: true, fontSize: 20, color: RED } }, { text: n, options: { fontSize: 20 } }], { x: x + 0.2, y: 1.7, w: 3.6, h: 0.85, valign: "middle" });
+  const s = base("Gemeinsam lesen", { icon: "buch", time: "9 Min." });
+  txt(s, D.TITEL, { x: 0.5, y: 1.15, w: 12.3, h: 0.9, bold: true, fontSize: 24 });
+  txt(s, "Wir lesen reihum je einen Absatz. Nach jedem Absatz: Was ist die Kernaussage – in einem Satz?", { x: 0.5, y: 2.05, w: 12.3, h: 0.95 });
+  [1, 2, 3, 4, 5].forEach((a, i) => {
+    const y = 3.1 + i * 0.75;
+    rect(s, 0.5, y, 12.3, 0.65, i % 2 ? WHITE : LIGHT, { line: "D5DCEC", lw: 0.75 });
+    txt(s, "(" + a + ")", { x: 0.7, y, w: 0.8, h: 0.65, bold: true, color: RED, valign: "middle", fontSize: 24 });
+    txt(s, D.absZ(a), { x: 1.5, y, w: 2.0, h: 0.65, color: MUTED, valign: "middle", fontSize: 20 });
   });
-  txt(s, D.AUFTRAG().map((x, i) => ({ text: (i + 1) + ". " + x, options: { breakLine: i < 2, paraSpaceAfter: 8 } })), { x: 0.6, y: 2.85, w: 12.1, h: 3.1 });
-  rect(s, 0.5, 6.05, 12.3, 0.9, GOLDL, { line: GOLD, lw: 1.5 });
-  txt(s, D.ZUSATZ, { x: 0.75, y: 6.05, w: 11.8, h: 0.9, valign: "middle", fontSize: 22 });
-  s.addNotes("Ansage: „Jetzt arbeitet ihr allein. Jede Reihe liest nur ihren Abschnitt.“ Reihen von der Lehrkraft aus festlegen (z. B. Fenster = 1, Mitte = 2, Wand = 3)." + AV + " Kein Muster: Zusammenfassen ist bekannt. Herumgehen: Zusammenfassungen ohne Wertung, im Präsens; bei der These auf „erläutern“ achten (Textstelle + Zeile + Erklärung, wie sie die These stützt). Nach 10 Minuten: „Noch zwei Minuten – beendet euren zweiten Beleg.“");
+  s.addNotes("Textblatt austeilen. Reihum vorlesen lassen (je Absatz eine Person). Nach jedem Absatz: „Kernaussage in einem Satz?“ – Stichprobe, Lehrkraft schreibt in die Tafelmitte. Erwartung: " + D.KERN.map((k, i) => "(" + (i + 1) + ") " + k).join(" ") + " Thema am Ende erfragen: „Worum geht es im ganzen Text?“");
 }
-// Sicherung + Zielcheck
-verlauf(4, "Jede Reihe kennt jetzt ihren Teil. Jetzt setzen wir die Feier zusammen: Die Reihen tragen vor, alle notieren mit. Danach vergleicht ihr die Feier um 1800 mit eurem Weihnachten.");
+// Operatoren + Aufgaben
+verlauf(3, "Aus euren Kernaussagen steht das Gerüst des Textes an der Tafel. Bevor ihr schreibt, klären wir, was die Operatoren genau verlangen. Am Ende stehen im Heft eine Zusammenfassung und eine Erläuterung.");
 {
-  const s = base("Sicherung: die Feier im Zusammenhang", { time: "10 Min." });
-  rect(s, 0.5, 1.2, 12.3, 1.0, GOLDL, { line: GOLD, lw: 2 });
-  txt(s, [{ text: "These: ", options: { bold: true, color: "9A5B00" } }, { text: D.THESE }], { x: 0.8, y: 1.2, w: 11.8, h: 1.0, valign: "middle" });
-  [[1, "Die Bescherung"], [2, "Erziehung, Frömmigkeit, Kunst"], [3, "Was Weihnachten bedeutet"]].forEach(([r, n], i) => {
-    const x = 0.5 + i * 4.15;
-    rect(s, x, 2.4, 3.95, 2.75, LIGHT2, { line: "D5DCEC", lw: 0.75 });
-    txt(s, [{ text: "Reihe " + r, options: { bold: true, breakLine: true } }, { text: n, options: { fontSize: 20, color: MUTED } }], { x: x + 0.2, y: 2.5, w: 3.6, h: 1.0 });
-    txt(s, "Belege (Zeile)", { x: x + 0.2, y: 3.7, w: 3.6, h: 0.5, italic: true, color: MUTED, fontSize: 20 });
+  const s = base("Was verlangt der Operator?", { icon: "fragen", time: "4 Min." });
+  D.OPERATOREN.forEach((o, i) => {
+    const y = 1.35 + i * 1.65;
+    rect(s, 0.5, y, 12.3, 1.45, i === 2 ? GOLDL : LIGHT2, { line: i === 2 ? GOLD : "D5DCEC", lw: i === 2 ? 1.5 : 0.75 });
+    txt(s, [{ text: o.op, options: { bold: true, breakLine: true } }, { text: o.afb + (i === 2 ? " · Zusatz" : ""), options: { color: MUTED, fontSize: 20 } }], { x: 0.8, y, w: 4.0, h: 1.45, valign: "middle" });
+    txt(s, "Was gehört dazu? Was nicht?", { x: 5.0, y, w: 7.6, h: 1.45, valign: "middle", italic: true, color: MUTED });
   });
-  rect(s, 0.5, 5.35, 12.3, 1.35, "FCEDEC", { line: RED, lw: 1.5 });
-  txt(s, [{ text: "Alle: ", options: { bold: true, color: RED } }, { text: "Notiert zu den anderen beiden Abschnitten je drei Stichpunkte." }], { x: 0.8, y: 5.35, w: 11.8, h: 1.35, valign: "middle" });
-  s.addNotes("Ablauf: Je Reihe trägt eine Person ihre Zusammenfassung vor (Stichprobe), eine zweite ergänzt; alle anderen notieren Stichpunkte. Danach je Reihe ein bis zwei Belege zur These – Lehrkraft schreibt Stelle + Zeile in die Spalte. Zum Schluss: „Stimmt die These?“ → Religion ja, Kirche nein (Zusatz). Erwartungshorizont im Tafelskript.");
+  s.addNotes("Erst fragen, dann aufdecken (nächste Folie): „Was verlangt ‚zusammenfassen‘? Was ist der Unterschied zu ‚erläutern‘? Was muss beim ‚erörtern‘ am Ende stehen?“ – zwei bis drei Antworten je Operator, dann die nächste Folie.");
 }
 {
-  const s = base("Zielcheck: um 1800 und heute", { icon: "check", time: "7 Min." });
+  const s = base("Das verlangen die Operatoren", { icon: "tipp" });
+  D.OPERATOREN.forEach((o, i) => {
+    const y = 1.2 + i * 1.95;
+    rect(s, 0.5, y, 12.3, 1.8, i === 2 ? GOLDL : LIGHT2, { line: i === 2 ? GOLD : "D5DCEC", lw: i === 2 ? 1.5 : 0.75 });
+    txt(s, [{ text: o.op, options: { bold: true, breakLine: true } }, { text: o.afb, options: { color: MUTED, fontSize: 20 } }], { x: 0.8, y, w: 3.0, h: 1.8, valign: "middle" });
+    txt(s, [{ text: "✓ ", options: { color: GREEN, bold: true } }, { text: o.soll, options: { breakLine: true } }, { text: "✗ ", options: { color: RED, bold: true } }, { text: o.nicht, options: { color: MUTED } }], { x: 3.9, y: y + 0.1, w: 8.7, h: 1.6, valign: "middle", fontSize: 21, paraSpaceAfter: 4 });
+  });
+  s.addNotes("Nach der Operatorenliste für das Abitur (sinngemäß). Kurz am Text zeigen: Erläutern heißt Stelle (Zeile) + Erklärung, wie sie die These stützt.");
+}
+{
+  const s = base("Aufgaben", { icon: "auftrag", time: "13 Min." });
   txt(s, "allein, im Heft", { x: 0.5, y: 1.1, w: 5, h: 0.5, italic: true, color: MUTED, fontSize: 22 });
-  txt(s, D.ZIELCHECK, { x: 0.5, y: 1.65, w: 12.3, h: 1.9, bold: true });
-  txt(s, D.ZIELCHECK_HILFE, { x: 0.5, y: 3.6, w: 12.3, h: 0.8, color: MUTED, fontSize: 22 });
-  rect(s, 0.5, 4.7, 12.3, 1.3, GOLDL, { line: GOLD, lw: 1.5 });
-  txt(s, [{ text: "Zusatz: ", options: { bold: true, color: "9A5B00" } }, { text: D.ZUSATZ_AFB3 }], { x: 0.8, y: 4.7, w: 11.8, h: 1.3, valign: "middle" });
-  s.addNotes("Ansage: „Jetzt schreibt ihr allein. Nutzt die Tafel: links heute, rechts um 1800.“" + AV + " Danach Lösungsfolie, Selbstkontrolle mit Grün. Wer keinen echten Vergleich (Gemeinsamkeit UND Unterschied) schafft, wird am Donnerstag in der Wiederholung aufgegriffen.");
+  txt(s, [{ text: "A1  ", options: { bold: true, color: RED } }, { text: D.A1, options: { breakLine: true } }, { text: " ", options: { fontSize: 10, breakLine: true } }, { text: "A2  ", options: { bold: true, color: RED } }, { text: D.A2 }], { x: 0.6, y: 1.7, w: 12.1, h: 3.4, paraSpaceAfter: 6 });
+  rect(s, 0.5, 5.2, 12.3, 1.6, GOLDL, { line: GOLD, lw: 1.5 });
+  txt(s, D.ZUSATZ, { x: 0.8, y: 5.2, w: 11.8, h: 1.6, valign: "middle", fontSize: 23 });
+  s.addNotes("Ansage: „Jetzt arbeitet ihr allein. Die Aufgaben stehen hier.“" + AV + " Hinweis: Für A1 hilft das Gerüst an der Tafel – aber in eigenen, verbundenen Sätzen. Herumgehen: A2 – Stelle mit Zeile UND Erklärung? Nach 11 Minuten: „Noch zwei Minuten – beendet euer zweites Beispiel.“");
+}
+// Besprechung
+verlauf(4, "Ihr habt zusammengefasst und erläutert. Jetzt prüfen wir beides: Zwei lesen vor, alle vergleichen mit der Lösung und verbessern mit Grün.");
+{
+  const s = base("A1 – so könnte es aussehen", { icon: "check" });
+  rect(s, 0.5, 1.2, 12.3, 5.0, GREENL, { line: GREEN, lw: 1.5 });
+  txt(s, D.EH_A1, { x: 0.8, y: 1.35, w: 11.8, h: 4.75, fontSize: 25, align: "justify" });
+  txt(s, "Vergleicht und verbessert mit Grün: alle fünf Absätze erfasst? eigene Worte, Präsens, keine Wertung?", { x: 0.5, y: 6.35, w: 12.3, h: 0.9, bold: true, color: GREEN, fontSize: 22 });
+  s.addNotes("Erst eine Schülerin/einen Schüler vorlesen lassen, Rückmeldung der Klasse am Operator („Ist das eine Zusammenfassung? Was fehlt?“), dann aufdecken.");
 }
 {
-  const s = base("Zielcheck – so könnte es aussehen", { icon: "check" });
-  rect(s, 0.5, 1.2, 12.3, 4.95, GREENL, { line: GREEN, lw: 1.5 });
-  txt(s, "Wie bei Schleiermacher ist Weihnachten heute in vielen Familien vor allem ein Fest zu Hause: Familie und Freunde feiern gemeinsam, die Kirche spielt bei der Feier selbst keine Rolle (" + D.Z("Der freundliche Saal", "die Feier auszurichten") + "). Anders ist dagegen der Blick auf die Geschenke. Bei Schleiermacher zählt die Absicht, den anderen zu erfreuen; jeder rät, wer sein Geschenk ausgesucht hat (" + D.Z("Der Wert der Geschenke", "Absicht zu erfreuen darin liegt") + "). Heute stehen oft Wunschlisten, Gutscheine und der Preis im Vordergrund. Außerdem verstehen die Figuren die Freude als religiöses Gefühl, während Weihnachten heute für viele ein Familienfest ohne Glauben ist.", { x: 0.8, y: 1.4, w: 11.8, h: 4.7, fontSize: 25, align: "justify" });
-  txt(s, "Vergleicht und verbessert mit Grün: Gemeinsamkeit und Unterschied genannt? Beides am Text belegt?", { x: 0.5, y: 6.3, w: 12.3, h: 0.9, bold: true, color: GREEN, fontSize: 23 });
-  s.addNotes("Andere Gesichtspunkte (Musik, Rollen von Frau und Mann, Kinder, Bildung) sind ebenso richtig, wenn Gemeinsamkeit bzw. Unterschied klar benannt und mit dem Text belegt sind. Zurück zum Ziel: „Könnt ihr die Feier um 1800 zusammenfassen und mit heute vergleichen?“");
+  const s = base("A2 – so könnte es aussehen", { icon: "check" });
+  txt(s, [{ text: "These: ", options: { bold: true, color: "9A5B00" } }, { text: D.THESE }], { x: 0.5, y: 1.1, w: 12.3, h: 0.7, fontSize: 22 });
+  D.EH_A2.slice(0, 3).forEach(([k, e, s1, s2], i) => {
+    const y = 1.85 + i * 1.6;
+    rect(s, 0.5, y, 12.3, 1.45, GREENL, { line: GREEN, lw: 1.2 });
+    txt(s, [{ text: k + " (" + D.Z(s1, s2) + "): ", options: { bold: true } }, { text: e }], { x: 0.75, y, w: 11.8, h: 1.45, valign: "middle", fontSize: 20 });
+  });
+  txt(s, "Auch richtig: Bildung (Hausmusik, " + D.Z(D.EH_A2[3][2], D.EH_A2[3][3]) + "), Abgrenzung nach unten (" + D.Z(D.EH_A2[4][2], D.EH_A2[4][3]) + ").", { x: 0.5, y: 6.7, w: 12.3, h: 0.6, color: MUTED, fontSize: 20 });
+  s.addNotes("Je ein Beispiel vorlesen lassen; Klasse prüft am Operator: Stelle mit Zeile + Erklärung, wie sie die These stützt? Zusatz (Erörterung): nur kurz würdigen, Erwartung im Tafelskript. Zurück zum Ziel: „Könnt ihr zusammenfassen, wie das Bürgertum feierte, und erläutern, dass die Feier bürgerliche Werte umsetzt?“");
 }
 // Teil 4 Gruppen
 verlauf(5, "Ihr wisst jetzt, wie das Bürgertum um 1800 feierte. Am 21.12. zeigt ihr das ganz konkret: zum Probieren, Spielen, Tanzen und Singen. Heute wählt ihr euer Thema und plant, wer was macht.");

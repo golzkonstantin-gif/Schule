@@ -1,17 +1,86 @@
 // Daten für Mo 14.12. (Doppelstunde): Klausurrückgabe – Vorträge (Stadtwache, Arzt) – Weihnachten um 1800 – Gruppenauftrag 21.12.
-// Text: Zusammenfassung von F. Schleiermacher, „Die Weihnachtsfeier“ (1806), aus: Sabine Häcker, „Geschenke und Besinnlichkeit:
-// Weihnachten feiert die Ideale der Aufklärung“, ZUM-Unterrichten, Lizenz CC BY-SA 4.0 – leicht bearbeitet
-// (Seitenangaben und Fußnoten weggelassen, Schreibweise „Sofie“ vereinheitlicht, Tipp- und Satzfehler berichtigt).
-// Schwerpunkt Teil 3: WISSEN (Weihnachtsfeier des Bildungsbürgertums um 1800, Vergleich mit heute).
+// Teil 3 (Schwerpunkt WISSEN): eigener Sachtext für alle, gemeinsam gelesen; Operatoren vorab klären; A1 zusammenfassen, A2 These erläutern,
+// Zusatz: These erörtern. Kein Zielcheck in dieser Stunde (Entscheidung der Lehrkraft 13.12.).
+// Zusatzquelle für die Gruppen: ZUM-Zusammenfassung von Schleiermachers „Die Weihnachtsfeier“ (CC BY-SA 4.0).
 
-const QUELLE = "Text: Zusammenfassung von F. Schleiermacher, „Die Weihnachtsfeier“ (1806), aus: Sabine Häcker, „Geschenke und Besinnlichkeit: Weihnachten feiert die Ideale der Aufklärung“, ZUM-Unterrichten (unterrichten.zum.de), CC BY-SA 4.0; leicht bearbeitet (Seitenangaben und Anmerkungen weggelassen, Schreibweise vereinheitlicht).";
+const { umbrechen: umbr } = require("./umbruch");
+const PT = 11.5, BREITE = 462;
 
-const ABSCHNITTE = [
-  { titel: "Alle: Ein neues Fest – und ein Buch darüber", reihe: 0, absaetze: [
+const TITEL = "Ein Fest für die Familie – wie das Bürgertum um 1800 Weihnachten neu erfand";
+const QUELLE = "Sachtext für den Unterricht (eigener Text). Zitate aus: F. Schleiermacher, „Die Weihnachtsfeier“ (1806), nach der Zusammenfassung von Sabine Häcker, ZUM-Unterrichten (CC BY-SA 4.0).";
+const TEXT = [
+  "Noch im 18. Jahrhundert war Weihnachten vor allem ein Fest der Kirche und der Straße. Man besuchte die Christmette, und in vielen Orten zogen in den Tagen um das Fest verkleidete Gruppen von Haus zu Haus, sangen, machten Lärm und baten um Essen und Trinken. Beschenkt wurden vor allem Kinder, oft mit Äpfeln und Nüssen. Gebildeten Bürgern erschienen viele dieser Bräuche als roh und abergläubisch.",
+  "Hinter dieser Ablehnung stand die Aufklärung. Ihre Anhänger wollten die Welt mit der Vernunft erklären und lehnten es ab, dass die Kirche über Denken und Leben der Menschen bestimmte. Religion sollte eine Sache des eigenen Gefühls und Gewissens sein, nicht der Formen und Vorschriften. Zugleich zog sich das Bürgertum, das politisch kaum mitbestimmen durfte, ins Private zurück. Die Familie, in der man aus Liebe heiratete, wurde zum Ort des Glücks. Kindheit galt stärker als eigener Lebensabschnitt, den man mit Zuwendung und Bildung fördern sollte.",
+  "Aus diesen Werten entstand eine neue Feier. Am Heiligabend versammelte sich die Familie, oft mit engen Freunden, in der festlich geschmückten Stube. Auf einem Gabentisch lagen für jeden die Geschenke bereit, beleuchtet von Kerzen. Erst nach und nach kam der geschmückte Tannenbaum hinzu, den sich zunächst nur wohlhabende Familien in den Städten leisteten. Geschenke sollten zeigen, dass man an den anderen gedacht hatte; vieles wurde selbst gemacht. Süßes Gebäck war ein Luxus, denn Zucker war teuer. Erst der Rübenzucker, den man ab 1801 in Preußen herzustellen begann, machte ihn im Laufe des 19. Jahrhunderts erschwinglich. Gemeinsames Singen und Hausmusik am Klavier gehörten dazu.",
+  "Wie diese Feier gemeint war, zeigt der Theologe Friedrich Schleiermacher in seinem Buch „Die Weihnachtsfeier“ (1806). Darin feiert eine Gruppe gebildeter Freunde den Heiligabend und spricht über Erziehung, Liebe und Glauben. Die Figuren sind sich einig, dass Frömmigkeit etwas Innerliches sein müsse und kein „kaltes Formelwesen“. Nicht Predigt und Lehre, sondern die gemeinsame Freude mache das Fest religiös. Ein Gast beendet alle Reden mit dem Satz: „Ich bin nicht gekommen, Reden zu halten, sondern mich zu freuen mit euch.“",
+  "Vieles davon ist uns heute vertraut: Heiligabend als Familienfest, die Bescherung, Baum, Lichter und Lieder. Doch die neue Feier war zunächst auch ein Zeichen der Abgrenzung. Wer sich Kerzen, Zucker und eine geheizte „gute Stube“ leisten konnte, zeigte, dass er zum Bürgertum gehörte. Tagelöhner, Dienstboten und arme Familien feierten anders oder kaum. Erst im Laufe des 19. Jahrhunderts setzte sich das bürgerliche Weihnachten in allen Schichten durch. Und während die Bürger um 1800 Innerlichkeit und Bescheidenheit betonten, ist Weihnachten heute die wichtigste Verkaufszeit des Handels.",
+];
+let nr = 0;
+const ABSAETZE = TEXT.map((txt, a) => umbr(txt, PT, BREITE - 22).map((z) => ({ nr: ++nr, z, abs: a + 1 })));
+const ALLE = ABSAETZE.flat();
+function zeile(stelle) {
+  let pos = 0; const flat = ALLE.map((x) => x.z).join(" "); const i = flat.indexOf(stelle);
+  if (i < 0) throw new Error("Stelle nicht gefunden: " + stelle);
+  for (const x of ALLE) { pos += x.z.length + 1; if (i < pos) return x.nr; }
+}
+const Z = (s, bis) => "Z. " + zeile(s) + (bis && zeile(bis) !== zeile(s) ? "–" + zeile(bis) : "");
+const absZ = (a) => { const b = ABSAETZE[a - 1]; return "Z. " + b[0].nr + "–" + b[b.length - 1].nr; };
+
+// Kernaussagen je Absatz (entstehen beim gemeinsamen Lesen an der Tafel – Erwartung)
+const KERN = [
+  "Vor 1800 war Weihnachten ein Fest der Kirche und der Straße; gebildete Bürger lehnten die Volksbräuche als roh und abergläubisch ab.",
+  "Grundlage der neuen Feier sind die Aufklärung (Vernunft, Religion als Gefühl statt kirchlicher Vorschrift) und der Rückzug des Bürgertums ins Private (Liebe, Familie, Kindheit).",
+  "Es entsteht die häusliche Feier: Bescherung am Gabentisch mit Kerzen, später der Baum, persönliche Geschenke, teures Gebäck und Hausmusik.",
+  "Schleiermacher deutet die Feier 1806: Religiös wird das Fest durch innere Freude und Gemeinschaft, nicht durch kirchliche Formen.",
+  "Die bürgerliche Feier prägt Weihnachten bis heute, war aber zunächst ein Zeichen sozialer Abgrenzung; heute ist das Fest stark kommerziell.",
+];
+
+const THESE = "Die Weihnachtsfeier um 1800 setzt die Werte des Bürgertums und der Aufklärung um.";
+const THESE_E = "Unser heutiges Weihnachten wurde um 1800 erfunden.";
+const ZIEL3 = "Ich kann zusammenfassen, wie das Bürgertum um 1800 Weihnachten feierte, und an Beispielen erläutern, dass die Feier bürgerliche Werte umsetzt.";
+const ZIEL4 = "Ich weiß, was ich am 21.12. präsentiere, und habe mit der Recherche begonnen.";
+
+const VERLAUF = [
+  ["Klausurrückgabe und Korrekturzeichen", "10 Min."],
+  ["Vorträge: Stadtwache und Arzt", "20 Min."],
+  ["Weihnachten heute – und um 1800: gemeinsam lesen", "12 Min."],
+  ["Operatoren klären, A1 und A2 bearbeiten", "17 Min."],
+  ["Besprechung: Zusammenfassung und These", "8 Min."],
+  ["Gruppen für den 21.12.: wählen, planen, starten", "20 Min."],
+];
+
+// Operatoren (nach der Operatorenliste für das Abitur, sinngemäß)
+const OPERATOREN = [
+  { op: "zusammenfassen", afb: "AFB I", soll: "die wesentlichen Aussagen knapp, geordnet und in eigenen Worten wiedergeben; im Präsens", nicht: "Zitate, Einzelheiten, eigene Meinung" },
+  { op: "erläutern", afb: "AFB II", soll: "eine These verständlich machen: Beispiel aus dem Text (mit Zeile) nennen und erklären, wie es die These stützt („Das zeigt …, weil …“)", nicht: "nur Beispiele aufzählen oder die These wiederholen" },
+  { op: "erörtern", afb: "AFB III", soll: "Argumente für und gegen eine These abwägen und zu einem begründeten Urteil kommen", nicht: "nur eine Seite darstellen; Urteil ohne Begründung" },
+];
+
+const A1 = "Fasse den Text in fünf bis sechs Sätzen zusammen.";
+const A2 = "Erläutere an zwei Beispielen aus dem Text die These: „" + THESE + "“";
+const ZUSATZ = "Zusatz: Erörtere die These „" + THESE_E + "“ Absatz 5 liefert Argumente für beide Seiten.";
+
+// Erwartungshorizont
+const EH_A1 = "Der Sachtext beschreibt, wie das Bürgertum um 1800 die häusliche Weihnachtsfeier entwickelte. Vor 1800 war Weihnachten ein kirchliches und öffentliches Fest mit Volksbräuchen, die gebildete Bürger als roh und abergläubisch ablehnten. Grundlage der neuen Feier waren die Ideen der Aufklärung und der Rückzug des politisch machtlosen Bürgertums in Familie und Privatleben. So entstand die Bescherung im Familienkreis mit Gabentisch, Kerzen, später dem Weihnachtsbaum, persönlichen Geschenken, teurem Gebäck und Hausmusik. Schleiermacher deutet diese Feier 1806 als religiös, weil sie innere Freude und Gemeinschaft statt kirchlicher Formen in den Mittelpunkt stellt. Die bürgerliche Feier prägt Weihnachten bis heute, war aber zunächst ein Zeichen sozialer Abgrenzung.";
+const EH_A2 = [
+  ["Familie und Privatleben", "Gefeiert wird nicht in Kirche oder Straße, sondern im Familienkreis in der Stube. Das setzt den bürgerlichen Rückzug ins Private um, in dem die Familie als Ort des Glücks gilt.", "Am Heiligabend versammelte sich", "festlich geschmückten Stube"],
+  ["Gefühl und Zuwendung", "Geschenke sollen zeigen, dass man an den anderen gedacht hat, und sind oft selbst gemacht. Das entspricht der Liebe und Zuwendung, die in der bürgerlichen Familie zählt.", "Geschenke sollten zeigen", "selbst gemacht"],
+  ["Religion ohne Kirche (Aufklärung)", "Bei Schleiermacher macht innere Freude das Fest religiös, nicht Predigt und Lehre. Das setzt die aufklärerische Forderung um, Religion sei Gefühl und Gewissen statt kirchlicher Vorschrift.", "Die Figuren sind sich einig", "das Fest religiös"],
+  ["Bildung", "Hausmusik am Klavier gehört zur Feier; Musik und Bildung sind Kennzeichen des Bildungsbürgertums.", "Gemeinsames Singen", "gehörten dazu"],
+  ["Abgrenzung nach unten", "Kerzen, Zucker und die „gute Stube“ zeigen, dass man zum Bürgertum gehört – die Feier ist auch ein Standeszeichen.", "Wer sich Kerzen", "zum Bürgertum gehörte"],
+];
+const EH_E = {
+  pro: [["Familienfest, Bescherung, Baum, Lichter und Lieder stammen aus der bürgerlichen Feier.", "Vieles davon ist uns heute", "Lichter und Lieder"], ["Die häusliche Feier „entstand“ erst aus den Werten um 1800.", "Aus diesen Werten entstand"]],
+  contra: [["Weihnachten als christliches Fest (Christmette) gab es schon vorher.", "Man besuchte die Christmette"], ["Für alle Schichten setzte es sich erst im 19. Jahrhundert durch.", "Erst im Laufe des 19. Jahrhunderts setzte"], ["Heute ist Weihnachten stark kommerziell – das widerspricht der bürgerlichen Bescheidenheit.", "Und während die Bürger", "Verkaufszeit des Handels"]],
+  urteil: "Nicht das Fest, aber seine Form als Familienfest mit Bescherung wurde um 1800 im Bürgertum geprägt; allgemein und in seiner heutigen, kommerziellen Gestalt ist es jünger.",
+};
+
+const ZUM_ABSCHNITTE = [
+  { titel: "Ein neues Fest – und ein Buch darüber", reihe: 0, absaetze: [
     "Zu Schleiermachers Zeit entstand die häusliche Weihnachtsfeier. Er war begeistert von dieser neuen Mode und schrieb ein Buch darüber, wie und wieso dieses neue Fest gefeiert wird. Sein Buch prägte die Art, wie das Bildungsbürgertum Weihnachten feierte – und wie es noch heute in vielen Familien gefeiert wird. Denn so wie viele Ideen der Aufklärung derart überzeugend waren, dass sie bis heute die Grundlage unserer Kultur und unserer freiheitlich-demokratischen Grundordnung bilden, ist auch die Weihnachtsfeier aus dieser Zeit in vielen Familien Teil ihrer Kultur.",
     "In seinem Buch beschreibt Schleiermacher, wie eine Gruppe von Freunden miteinander den Heiligabend feiert. Gastgeber sind Ernestine und Eduard mit ihrer Tochter Sofie. Zu Besuch sind die schwangere Agnes mit ihrem Mann Ernst und den beiden Söhnen sowie Friederike und das Ehepaar Caroline und Leonhardt. Sie alle gehören zum Bildungsbürgertum und sind evangelisch, vertreten aber unterschiedliche Positionen zu verschiedenen Themen. Indem Schleiermacher die Figuren miteinander diskutieren lässt, stellt er die Haltungen und Argumente des damaligen gesellschaftspolitischen Diskurses vor.",
   ] },
-  { titel: "Reihe 1: Die Bescherung", reihe: 1, absaetze: [
+  { titel: "Die Bescherung", reihe: 1, absaetze: [
     "Der freundliche Saal ist festlich geschmückt. Alle Blumen aus dem ganzen Haus sind geholt worden und die Vorhänge sind offen, damit der hereinleuchtende Schnee an die Jahreszeit erinnert. Die Flammen der zahlreichen Lampen verbreiten ein feierliches Licht.",
     "Ernestine, die Gastgeberin, hat zur Bescherung alles hübsch arrangiert: Die Geschenke liegen für jeden an einem Platz, hübsch mit Efeu dekoriert und in weißen oder bunten Tüchern verhüllt. Die kleinen Gaben liegen auf dem Tisch, die größeren stehen unter der Tafel. An den Namensschildchen sind essbare Süßigkeiten angebracht.",
     "Die Gesellschaft, ein eng verbundener Kreis, wartet ungeduldig nebenan. Dann öffnet Ernestine die Tür und schaut auf ihre Familie und Freunde. Sofie umfasst ihre Mutter liebevoll, ihr Mann Eduard küsst sie auf das Augenlid und alle bedanken sich herzlich, dass sie es dieses Jahr übernommen hatte, die Feier auszurichten.",
@@ -21,14 +90,14 @@ const ABSCHNITTE = [
     "Die Krippenszene veranlasst Sofie, ihre Mutter zu fragen: „O Mutter, ist es nicht wegen des göttlichen Kindleins, dass die Mütter Knaben lieber haben?“ Die Mutter hebt sie auf und küsst sie. Etwas später sagt Ernestine verneinend, sie könne in der Tochter die gleiche Offenbarung des Göttlichen verehren wie Maria in dem Sohn, und drückt damit aus, dass sie keinesfalls einen Sohn vorziehen würde.",
     "Die Gesellschaft versammelt sich zum Tee. Ernst spricht darüber, wie dankbar er ist, dass er und Agnes ein drittes Kind erwarten, und sagt zu seiner Frau: „Ich schließe dich aufs Neue wie ein Geschenk des heutigen Tags in meine Arme, du Geliebte!“ Ernst spricht über die Liebe und meint, dass die Liebe, wie jede echte Begeisterung, nie veraltet. Er verweist auf Ernestines Gefühl gegenüber Sofie. Ernestine gesteht, wie sehr sie ihre Tochter liebt: Sie fühle sich überschüttet mit der Fülle des Schönen und Liebenswürdigen.",
   ] },
-  { titel: "Reihe 2: Erziehung, Frömmigkeit und Kunst", reihe: 2, absaetze: [
+  { titel: "Erziehung, Frömmigkeit und Kunst", reihe: 2, absaetze: [
     "Die Freundesgruppe kommt nun auf Kindererziehung zu sprechen und ist sich einig darin, dass man mit Kindern liebevoll und zärtlich umgehen soll. Betont wird, dass die Mütter eine engere Bindung zu Kindern haben. Kritisiert wird, dass die Väter oft mehr auf Tapferkeit und Tüchtigkeit, besonders bei den Jungen, achten, verbunden mit Anstrengung und Versagung; sie können sich aber an dem mütterlichen Tun fleißig orientieren, um eine unrichtige Ansicht zu korrigieren. Eduard betont anerkennend, dass die Aufgabe der Mütter ein heiliger Dienst sei.",
     "Leonhardt, der sich bewusst ist, dass die anderen ihn als Ungläubigen verspotten, kommt nun auf die religiöse Erziehung von Kindern zu sprechen und sagt, dass ihn Sofies kindliche Frömmigkeit rührt und besorgt. Man ist sich einig, dass Frömmigkeit positiv zu sehen ist, Frömmlinge jedoch werden kritisch gesehen. Denn Religion solle nichts Förmliches sein, kein Gebet zu bestimmten Zeiten, keine festen Andachtsstunden – sondern dem Gefühl folgen, wenn es jemandem so zu Mute ist. Frömmigkeit muss ein Innerliches sein, kein kaltes Formelwesen mit leeren Worten und eingedorrten Gebräuchen. In Bezug auf Sofies Beziehung zur Religion beruhigt Eduard seinen Freund mit dem Argument, dass das Mädchen gar nicht gern zur Kirche gehe.",
     "Leonhardt ist nicht überzeugt und kritisiert, dass die Eltern ihrer Tochter sogar die Bibel zu lesen geben: Wunderlich verworrene Bilder könnten sich festsetzen und das Mirakulöse könnte den Aberglauben nähren. Die Bibel den Kindern in die Hände zu geben, für welche sie niemals gemacht war, dies ist das Ärgste, meint Leonhardt. Wieder beruhigt Eduard ihn und erzählt, dass Sofie die Weihnachtsgeschichte wie ein Märchen sieht und die Bibelgeschichten keinesfalls buchstäblich glaubt.",
     "Caroline fügt hinzu, dass Sofie gern malt, von Kunst im Protestantismus aber oft nicht viel gehalten wird. Ein Kunstverständnis fehle im Protestantismus leider, wird beklagt. Dem Katholizismus wird zugutegehalten, dass dort die Künste auf die Religion angewendet werden. Zum Thema Kunst vertritt Leonhardt eine eigene Meinung: Die Künste sollen unabhängig für sich leben, sich ihre eigene Welt bildend. „Ich bin als Christ sehr unkünstlerisch, und als Künstler sehr unchristlich“, erklärt er.",
     "Eduard sagt, dass die Religion am besten mit Musik ausgedrückt werden könne. Musik mache, sehr viel besser als Worte, Religion erlebbar. Und Musik brauche keine Worte, um verstanden zu werden. Es ist auch gewiss wahr, was jemand gesagt hat, dass die Kirchenmusik nicht des Gesanges, wohl aber der Worte entbehren könnte. Sie ist verständlich genug durch ihren Charakter. Friederike beteiligt sich nicht mit Worten an dem Gespräch, sondern begleitet die Erzählungen gekonnt improvisierend auf dem Klavier.",
   ] },
-  { titel: "Reihe 3: Was Weihnachten bedeutet", reihe: 3, absaetze: [
+  { titel: "Was Weihnachten bedeutet", reihe: 3, absaetze: [
     "Eduard kommt auf Weihnachten zu sprechen: „Was ist die schöne Sitte der Wechselgeschenke wohl anderes als reine Darstellung der religiösen Freude?“ Der Weihnachtsabend erzeuge das Zurückgehen in das Gefühl der Kindheit, die heitere Freude an der neuen Welt, die wir dem gefeierten Kinde verdanken. Der Wert der Geschenke liege darin, dass die Absicht zu erfreuen darin liegt, bestätigt Caroline. Das religiöse Gefühl könne nicht durch Worte erzeugt werden, sondern durch das Erlebnis reiner Heiterkeit. Agnes bestätigt, dass jede heitere Freude Religion ist.",
     "Die Frauen und Mädchen werden als die Seele von Festen wie Weihnachten bezeichnet, denn sie halten die Tradition und auch die Religion aufrecht. Es wird von der besonderen Mutterliebe und dem besonderen Mutterschmerz gesprochen. Caroline erzählt die berührende Geschichte von einer Freundin, deren Kind an Weihnachten sterbenskrank war, und welchen Trost die tief religiöse Mutter in dem Glauben fand, dass ihr kleiner Sohn in den Himmel kommen würde.",
     "Das Gespräch wird unterbrochen, als einige Bekannte vorbeischauen, die sich als Weihnachtsknechte* verkleidet haben. Sie bringen Kleinigkeiten für die Kinder, bekommen von Sofie deren Spielwerk gezeigt und dann einen kleinen Imbiss.",
@@ -39,70 +108,9 @@ const ABSCHNITTE = [
   ] },
 ];
 const ANMERKUNG = "* Weihnachtsknechte: Bekannte, die sich als Knecht Ruprecht, Josef o. Ä. verkleiden, am Weihnachtsabend von Haus zu Haus ziehen, einen Spruch oder Segen aufsagen und dafür bewirtet werden.";
-
-// Umbruch nach echter Schriftbreite (Calibri 11 pt, Textspalte ≈ 470 pt) – Blocksatz mit festen Zeilen
-const { umbrechen: umbr } = require("./umbruch");
-const PT = 11, BREITE = 470;
-let nr = 0;
-const BLOECKE = ABSCHNITTE.map((a) => ({ ...a, absaetze: a.absaetze.map((txt) => umbr(txt, PT, BREITE).map((z) => ({ nr: ++nr, z }))) }));
-const ALLE = BLOECKE.flatMap((b) => b.absaetze.flat());
-function zeile(stelle) {
-  let pos = 0; const flat = ALLE.map((x) => x.z).join(" "); const i = flat.indexOf(stelle);
-  if (i < 0) throw new Error("Stelle nicht gefunden: " + stelle);
-  for (const x of ALLE) { pos += x.z.length + 1; if (i < pos) return x.nr; }
-}
-const Z = (s, bis) => "Z. " + zeile(s) + (bis && zeile(bis) !== zeile(s) ? "–" + zeile(bis) : "");
-const bereich = (r) => { const b = BLOECKE.find((x) => x.reihe === r).absaetze.flat(); return "Z. " + b[0].nr + "–" + b[b.length - 1].nr; };
-
-const THESE = "Bei Schleiermacher ist Weihnachten ein Fest des Bürgertums – nicht der Kirche.";
-const ZIEL3 = "Ich kann die Weihnachtsfeier des Bildungsbürgertums um 1800 zusammenfassen und mit heutigen Feiern vergleichen.";
-const ZIEL4 = "Ich weiß, was ich am 21.12. präsentiere, und habe mit der Recherche begonnen.";
-
-// Verlauf (Verlaufsfolien)
-const VERLAUF = [
-  ["Klausurrückgabe und Korrekturzeichen", "15 Min."],
-  ["Vorträge: Stadtwache und Arzt", "20 Min."],
-  ["Weihnachten heute – und um 1800?", "5 Min."],
-  ["Reihenarbeit: zusammenfassen und These erläutern", "12 Min."],
-  ["Sicherung und Zielcheck: um 1800 und heute", "18 Min."],
-  ["Gruppen für den 21.12.: wählen, planen, starten", "15 Min."],
-];
-
-const AUFTRAG = (r) => [
-  "Lies den Abschnitt deiner Reihe.",
-  "Fasse ihn in drei bis vier Sätzen im Heft zusammen.",
-  "Erläutere die These „" + THESE + "“ an zwei Stellen deines Abschnitts (mit Zeile).",
-];
-const ZUSATZ = "Zusatz: Prüfe, an welcher Stelle dein Abschnitt der These widerspricht oder sie einschränkt.";
-
-// Erwartungshorizont je Reihe: Zusammenfassung (Beispiel) + Belege zur These
-const EH = [
-  { reihe: 1, summe: "Die Gastgeberin Ernestine hat die Bescherung im festlich geschmückten Saal liebevoll vorbereitet; jeder hat seinen Platz mit verhüllten Geschenken und süßen Namenszeichen. Beim Auspacken raten alle, wer das Geschenk ausgesucht hat – Anlass für ein Gespräch über Frauen und Männer. Sofie freut sich am meisten über Klaviernoten statt Handarbeitsmuster; ihre Mutter betont, dass sie eine Tochter nicht geringer schätzt als einen Sohn. Beim Tee sprechen Ernst und Ernestine über die Liebe in Ehe und Familie.",
-    belege: [
-      ["Gefeiert wird zu Hause im Saal, ausgerichtet von der Gastgeberin – kein Gottesdienst, keine Kirche.", "Der freundliche Saal", "die Feier auszurichten"],
-      ["Geschenke drücken persönliche Zuwendung aus (raten, wer es ausgesucht hat und warum).", "Die Bescherung beginnt", "wer es wohl ausgesucht hat"],
-      ["Bildung auch für Mädchen: Klaviernoten statt Handarbeit.", "Am meisten freut das Mädchen", "kein lieberes Geschenk"],
-      ["Liebe und Gefühl in Ehe und Familie stehen im Mittelpunkt (bürgerliche Kleinfamilie).", "Die Gesellschaft versammelt sich", "Liebenswürdigen"],
-    ], gegen: "Religiöse Motive bleiben (Krippenszene, Kirchenmusik) – die Feier ist religiös, aber nicht kirchlich." },
-  { reihe: 2, summe: "Die Freunde sind sich einig, dass Kinder liebevoll erzogen werden sollen, und kritisieren Väter, die nur auf Härte und Tüchtigkeit achten. Leonhardt sorgt sich um Sofies Frömmigkeit; man einigt sich darauf, dass Religion innerlich sein und dem Gefühl folgen soll statt festen Formen und Gebräuchen. Eduard beruhigt ihn: Sofie gehe nicht gern zur Kirche und lese die Bibel nicht wörtlich. Am Ende geht es um Kunst und Musik, die Religion besser ausdrücke als Worte.",
-    belege: [
-      ["Religion soll innerlich sein, kein Formelwesen mit festen Gebetszeiten und Gebräuchen.", "Denn Religion solle nichts Förmliches", "eingedorrten Gebräuchen"],
-      ["Das Mädchen geht nicht gern zur Kirche – das gilt als beruhigend.", "In Bezug auf Sofies Beziehung", "gern zur Kirche gehe"],
-      ["Die Bibel wird nicht wörtlich genommen (historisch-kritisch, gegen Aberglauben).", "Wieder beruhigt Eduard", "buchstäblich glaubt"],
-      ["Musik und Kunst statt Worte; Hausmusik am Klavier als bürgerliche Bildung.", "Eduard sagt, dass die Religion", "improvisierend auf dem Klavier"],
-    ], gegen: "Frömmigkeit gilt als positiv, Kirchenmusik wird geschätzt – Religion wird nicht abgelehnt, nur die kirchliche Form." },
-  { reihe: 3, summe: "Eduard deutet die Geschenke als Ausdruck religiöser Freude; ihr Wert liege in der Absicht zu erfreuen, nicht in Worten. Frauen gelten als Seele des Festes, weil sie Tradition und Religion bewahren. Nach dem Besuch der Weihnachtsknechte halten die Männer Reden: Das Fest bewahre das Andenken an Christi Geburt besser als die Schrift, die Freude gehe auf die Geschenke über, und es gehe um das Göttliche im Menschen. Der Gast Josef beendet die Reden: Man solle sich gemeinsam freuen.",
-    belege: [
-      ["Religiöses Gefühl entsteht durch Freude und Geschenke, nicht durch Predigt und Worte.", "Der Wert der Geschenke", "jede heitere Freude Religion ist"],
-      ["Das Fest selbst (Gebräuche) bewahrt die Erinnerung besser als die Schrift – ohne Kirche.", "Leonhardt stellt in seiner Rede", "als durch die Schrift"],
-      ["Es geht um das Göttliche in der menschlichen Natur, nicht um die biblischen Details.", "Nun ist Eduard an der Reihe", "menschlichen Natur"],
-      ["Gemeinschaft und Freude statt Debatte und Lehre (Josef).", "Josef setzt dem Debattieren", "mich zu freuen mit euch"],
-    ], gegen: "Frauen halten auch „die Religion“ aufrecht; Jesus Christus bleibt Quelle der Freude – die These gilt für die Kirche, nicht für den Glauben." },
-];
-
-const ZIELCHECK = "Vergleiche die Weihnachtsfeier bei Schleiermacher mit einer heutigen Weihnachtsfeier hinsichtlich zweier Gesichtspunkte. Schreibe einen zusammenhängenden Absatz (ca. 6 Sätze).";
-const ZIELCHECK_HILFE = "Gesichtspunkte z. B.: Geschenke · Rolle der Kirche · Familie und Rollen · Musik · Kinder";
-const ZUSATZ_AFB3 = "Erörtere die These: „Unser heutiges Weihnachten wurde um 1800 erfunden.“";
+const ZUM_QUELLE = "Text: Zusammenfassung von F. Schleiermacher, „Die Weihnachtsfeier“ (1806), aus: Sabine Häcker, „Geschenke und Besinnlichkeit: Weihnachten feiert die Ideale der Aufklärung“, ZUM-Unterrichten (unterrichten.zum.de), CC BY-SA 4.0; leicht bearbeitet (Seitenangaben und Anmerkungen weggelassen, Schreibweise vereinheitlicht).";
+let znr = 0;
+const ZUM_BLOECKE = ZUM_ABSCHNITTE.map((a) => ({ ...a, absaetze: a.absaetze.map((txt) => umbr(txt, 11, 470).map((z) => ({ nr: ++znr, z }))) }));
 
 // Korrekturzeichen (MBJS, Anlage 3, 08.06.2023)
 const KZ_INHALT = [
@@ -126,7 +134,7 @@ const GRUPPEN = [
     "Welche Rolle spielten Kirchgang, Christkind, Knecht Ruprecht und die Weihnachtsknechte?",
     "Wie feierten einfache Leute auf dem Land oder in der Stadt – im Unterschied zum Bürgertum?",
   ], konkret: "einen Gabentisch oder einen Ablauf um 1800 anschaulich nachstellen (Gegenstände, Bilder, kleine Szene)",
-    such: "Bescherung · Weihnachtsbaum (Geschichte) · Christkind · Knecht Ruprecht · Weihnachten im Biedermeier" },
+    such: "Bescherung · Weihnachtsbaum (Geschichte) · Christkind · Knecht Ruprecht · Weihnachten im Biedermeier · Zusatzquelle: Schleiermacher-Zusammenfassung (Blatt)" },
   { nr: 2, icon: "essen", titel: "Essen, Gebäck und Süßigkeiten", fragen: [
     "Was kam um 1800 zu Weihnachten auf den Tisch – in reichen und in armen Familien?",
     "Welches Weihnachtsgebäck gab es schon (z. B. Lebkuchen, Stollen, Springerle, Pfeffernüsse)?",
@@ -154,7 +162,7 @@ const GRUPPEN = [
     "Was ist das Besondere an einem der Lieder (Entstehung, Text, Melodie)?",
     "Warum gibt es so viele Lieder zu Weihnachten, aber kaum zu Ostern?",
   ], konkret: "ein Lied vorstellen und mit der Klasse singen (Text austeilen oder zeigen; vorspielen, wer ein Instrument spielt)",
-    such: "Vom Himmel hoch, da komm ich her · Es ist ein Ros entsprungen · Stille Nacht · Hausmusik · Weihnachtslied" },
+    such: "Vom Himmel hoch, da komm ich her · Es ist ein Ros entsprungen · Stille Nacht · Hausmusik · Weihnachtslied · Zusatzquelle: Schleiermacher-Zusammenfassung (Blatt)" },
 ];
 
 const RAHMEN = [
@@ -176,4 +184,5 @@ const KRIT = [
 ];
 const BANDS = ["10–9 sehr gut erfüllt", "8–6 überwiegend erfüllt", "5–3 teilweise erfüllt", "2–0 kaum erfüllt"];
 
-module.exports = { QUELLE, ABSCHNITTE, ANMERKUNG, BLOECKE, ALLE, zeile, Z, bereich, PT, THESE, ZIEL3, ZIEL4, VERLAUF, AUFTRAG, ZUSATZ, EH, ZIELCHECK, ZIELCHECK_HILFE, ZUSATZ_AFB3, KZ_INHALT, KZ_SPRACHE, GRUPPEN, RAHMEN, KRIT, BANDS };
+module.exports = { TITEL, QUELLE, TEXT, ABSAETZE, ALLE, zeile, Z, absZ, PT, KERN, THESE, THESE_E, ZIEL3, ZIEL4, VERLAUF, OPERATOREN, A1, A2, ZUSATZ, EH_A1, EH_A2, EH_E,
+  ZUM_ABSCHNITTE, ZUM_BLOECKE, ANMERKUNG, ZUM_QUELLE, KZ_INHALT, KZ_SPRACHE, GRUPPEN, RAHMEN, KRIT, BANDS };
