@@ -10,6 +10,7 @@ Gilt für alle Oberstufenklassen.
 
 - **Nicht unterfordern** („Beleidige nicht die Intelligenz der Schlauen“): Differenzierung auch nach oben (Zusatzaufgabe im Anforderungsbereich III).
 - **Komplexe Originaltexte**, gemeinsam gelesen und **in Teile aufgeteilt** (z. B. je Sitzreihe ein Abschnitt).
+  - **Textauswahl-Probe (D11, 14.12., Rückmeldung der Mentorin + Lehrkraft):** Textgrundlage ist die **Originalquelle** (z. B. Schleiermacher 1806), **keine Zusammenfassung und kein eigener Sachtext** – auch nicht „nach …“. Faustregel der Lehrkraft: ein Text, bei dem **auch die Lehrkraft auf den ersten Blick nicht alles versteht**. Versteht man ihn sofort, ist er für die Oberstufe zu leicht. Die Hilfe liegt im Erschließen (gemeinsam lesen, Teile, Operatoren klären), nicht im Text.
 - **Aufgaben mit Operatoren** aus allen Anforderungsbereichen (zusammenfassen – erläutern – erörtern/beurteilen) statt W- oder Ja/Nein-Fragen; das Ziel vorab klären.
   - **Keine versteckten W-Fragen (D11, 13.12., Lehrkraft):** „Erläutere, welche/wie/warum …“ ist nur eine umformulierte W-Frage. Stattdessen eine **These oder einen Gegenstand mit Gesichtspunkt** vorgeben, die der Operator bearbeitet (z. B. „Erläutere die These ‚…‘ an zwei Textstellen“, „Vergleiche … hinsichtlich …“, „Erörtere die These …“).
 - **Thema beim Text erfragen,** inhaltliche Punkte von den SuS nennen lassen statt vorgeben.

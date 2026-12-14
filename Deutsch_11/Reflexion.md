@@ -246,6 +246,13 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 - **TATTE (13.12.):** Die Klasse kennt den Einleitungssatz nach TATTE = **Textsorte, Autor, Titel, Thema, Erscheinungsjahr** (ohne Ort; schon oft geübt, kein Muster nötig). A1 beginnt mit einem TATTE-Satz; der Sachtext steht als „nach Sabine Häcker“, 2026.
 - Text: Zusammenfassung von Schleiermachers „Die Weihnachtsfeier“ (1806) von ZUM-Unterrichten (S. Häcker, CC BY-SA 4.0), leicht bearbeitet, nach Sitzreihen in drei Abschnitte geteilt; Auftrag: zusammenfassen + These erläutern; Zielcheck: vergleichen (Feier um 1800 – heute). Material in `Kohlhaas/Weihnachten_1800/`.
 
+### Weihnachten um 1800 + Klausurrückgabe + Vorträge + Gruppenwahl (Mo 14.12., Doppelstunde) – Rückmeldung
+- **Material:** `Kohlhaas/Weihnachten_1800/` (eigener Sachtext „nach Sabine Häcker“, gemeinsam gelesen; Operatoren geklärt; A1 Zusammenfassung mit TATTE, A2 These erläutern, Zusatz erörtern; Gruppenkarten für den 21.12.).
+- **Rückmeldung der Mentorin:** Der Unterricht war **zu einfach**.
+- **Einschätzung der Lehrkraft:** Besser wäre die **Quelle von Schleiermacher** selbst gewesen. Künftig Textgrundlagen wählen, **bei denen auch die Lehrkraft auf den ersten Blick nicht alles versteht**.
+- **Einordnung:** Gleiche Ursache wie am 7.12.: Der Text war erneut eine Bearbeitung (erst die ZUM-Zusammenfassung, dann ein eigener, glatter Sachtext) statt der Originalquelle. Die Bedenken „kein Originaltext“ wurden in der Planung zwar genannt, aber nicht deutlich genug als Widerspruch zur Regel vom 7.12. markiert. Übertragbar → `Methoden/Planungsgrundsaetze.md` (Textauswahl-Probe) und `CLAUDE.md`.
+- **Folge für die Planung:** Vor jeder Oberstufenstunde den Text prüfen: Original? Sprache und Gedankengang anspruchsvoll? Versteht die Lehrkraft ihn auf Anhieb vollständig → zu leicht. Wenn der Text nur online verfügbar ist (z. B. Deutsches Textarchiv, Projekt Gutenberg), die Lehrkraft um den Auszug bitten oder die Seite freischalten lassen, statt auf eine Zusammenfassung auszuweichen.
+
 ## Hospitationsfeedback (gesammelt)
 
 ### Schriftliches Feedback der Ausbilderin zur Planung „Was ist das für ein Mensch?“ (Kleist-Einstieg, Stand 6.12.; Hospitation am 3.12. entfallen)
