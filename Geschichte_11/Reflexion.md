@@ -150,6 +150,13 @@
 ## Vorlage für neue Einträge
 
 ```
+
+### Wem können wir trauen? – Glaubwürdigkeit bepunkten (Einzelstunde, Fortsetzung, geplant)
+- Anlass: In der Doppelstunde fehlte die finale Auswertung. Idee der Lehrkraft (14.12.): Glaubwürdigkeit **bepunkten** – Stellung beziehen, überlegen, was fehlt. Raster bestätigt („Raster passt“).
+- Schwerpunkt Kompetenz: Sachurteil 4a kriteriengeleitet. Raster = TATTEA in Punkten (Abstand, Haltung, Absicht, Tatsachen je 0–2; „Was fehlt?“ 0/−1; max. 8).
+- Material: `Stunde_Glaubwuerdigkeit_Bepunkten/` – Raster_Glaubwuerdigkeit (2 × A5 quer), 11 Folien (je Phase eine Folie, Moderation in den Notizen), Handreichung mit Erwartung (D 7 · B 3 · A 2 · C 1), Impulsen und Tafelskizze.
+- Ablauf: Wiederholung (4 Falschbehauptungen zu den Autoren) 6 – Raster + Modell Pseudo-Xenophon (3/8) 5 – Gruppe bepunktet A–D, Ranking, Begründungssatz 15 – Auswerten: Summen an die Tafel, Unterschiede begründen, mögliche Bepunktung, Rat allein 17. Ersetzt das gemeinsame Urteil zur Aussage.
+- Rückmeldung der Lehrkraft: *(steht noch aus)*
 ### <Stundenthema> (<Datum>)
 - Material: <Ordner>
 - Was hat funktioniert:
