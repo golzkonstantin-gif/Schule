@@ -7,7 +7,7 @@ const OUT = process.argv[2];
 const R = (t, o = {}) => new TextRun({ text: t, font: o.font || "Calibri", size: o.size || 22, bold: o.bold, italics: o.italics, color: o.color || C.dark });
 const P = (runs, o = {}) => new Paragraph({ suppressLineNumbers: true, alignment: o.align, spacing: { after: o.after ?? 0, before: o.before ?? 0, line: o.line },
   shading: o.fill ? { type: ShadingType.CLEAR, color: "auto", fill: o.fill } : undefined, border: o.border, children: Array.isArray(runs) ? runs : [R(runs, o)] });
-const absatz = zeilen => new Paragraph({ alignment: AlignmentType.LEFT, spacing: { after: 0, before: 100, line: 310 },
+const absatz = zeilen => new Paragraph({ alignment: AlignmentType.JUSTIFIED, spacing: { after: 0, before: 100, line: 310 },
   children: zeilen.map((t, i) => new TextRun({ text: t, font: "Calibri", size: 23, color: C.dark, break: i ? 1 : 0 })) });
 const box = { top: { style: BorderStyle.SINGLE, size: 1, color: C.sand, space: 4 }, bottom: { style: BorderStyle.SINGLE, size: 1, color: C.sand, space: 4 }, left: { style: BorderStyle.SINGLE, size: 1, color: C.sand, space: 4 }, right: { style: BorderStyle.SINGLE, size: 1, color: C.sand, space: 4 } };
 const auf = { top: { style: BorderStyle.SINGLE, size: 12, color: C.terra, space: 6 }, bottom: { style: BorderStyle.SINGLE, size: 12, color: C.terra, space: 6 }, left: { style: BorderStyle.SINGLE, size: 12, color: C.terra, space: 6 }, right: { style: BorderStyle.SINGLE, size: 12, color: C.terra, space: 6 } };

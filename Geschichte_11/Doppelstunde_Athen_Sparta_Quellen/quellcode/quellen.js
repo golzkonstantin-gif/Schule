@@ -25,7 +25,7 @@ const absatz = (zeilen, k, text) => {
           underline: v === 1 ? { type: "single", color: "1F4E79" } : v === 2 ? { type: "wave", color: C.terra } : undefined, break: i && start === 0 ? 1 : 0 }));
         start = j; } }
     pos += t.length + 1; });
-  return new Paragraph({ alignment: AlignmentType.LEFT, spacing: { after: 0, before: 100, line: 310 }, children: runs }); };
+  return new Paragraph({ alignment: AlignmentType.JUSTIFIED, spacing: { after: 0, before: 100, line: 310 }, children: runs }); };
 
 const sections = Object.entries(D.QUELLEN).map(([k, q]) => ({
   properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 650, bottom: 500, left: 1250, right: 992 } },
