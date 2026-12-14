@@ -4,12 +4,10 @@ module.exports = {
   titel: "Wem können wir trauen? – Glaubwürdigkeit bepunkten",
   schwerpunkt: "Kompetenz: Glaubwürdigkeit kriteriengeleitet beurteilen (Sachurteil, Schritt 4a)",
   ziel: "Ich kann die Glaubwürdigkeit antiker Quellen mit Kriterien bewerten und mein Urteil begründen.",
-  phasen: [["Wiederholung: die vier Autoren", "6"], ["Werkzeug: das Raster", "5"], ["Gruppe: bepunkten", "15"], ["Auswerten: dein Rat", "17"]],
+  phasen: [["Wiederholung: die Autoren", "4"], ["Kriterien: Thukydides", "10"], ["Gruppe: bepunkten", "15"], ["Auswerten: dein Rat", "14"]],
   falsch: [
     ["Plutarch war Augenzeuge der spartanischen Erziehung.", "Nein: Er schrieb rund 500 Jahre später – aus zweiter Hand (Xenophon, Aristoteles)."],
-    ["Xenophon war als Athener ein Gegner Spartas.", "Nein: Er bewunderte Sparta und lebte von einem Landgut der Spartaner."],
     ["Die Perikles-Rede gibt genau wieder, was Perikles sagte.", "Nein: Den Wortlaut hat Thukydides gestaltet – eine Lobrede im Krieg."],
-    ["Aristoteles schrieb, um Sparta zu loben.", "Nein: Er prüfte Verfassungen und kritisierte Sparta mit Zahlen."],
   ],
   // Raster: Kriterium, TATTEA-Bezug, Stufen
   kriterien: [
