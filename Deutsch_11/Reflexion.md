@@ -251,6 +251,9 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 - **Rückmeldung der Mentorin:** Der Unterricht war **zu einfach**.
 - **Einschätzung der Lehrkraft:** Besser wäre die **Quelle von Schleiermacher** selbst gewesen. Künftig Textgrundlagen wählen, **bei denen auch die Lehrkraft auf den ersten Blick nicht alles versteht**.
 - **Einordnung:** Gleiche Ursache wie am 7.12.: Der Text war erneut eine Bearbeitung (erst die ZUM-Zusammenfassung, dann ein eigener, glatter Sachtext) statt der Originalquelle. Die Bedenken „kein Originaltext“ wurden in der Planung zwar genannt, aber nicht deutlich genug als Widerspruch zur Regel vom 7.12. markiert. Übertragbar → `Methoden/Planungsgrundsaetze.md` (Textauswahl-Probe) und `CLAUDE.md`.
+- **Weitere Rückmeldung der Mentorin:** Die **Aufgaben waren nicht sinnvoll, weil der Text alles beantwortet** (A2-These stand praktisch im Text, A1 wurde durch die Kernaussagen vorweggenommen). „Die Stunde hätte inhaltlich auch nach 10 Minuten vorbei sein können.“ Übertragbar → Planungsgrundsätze, `CLAUDE.md`.
+- **Sonst:** Klausurrückgabe, Vorträge und Gruppenwahl liefen. **Do 17.12.: Die SuS sollen noch mehr Informationen zum 21.12. bekommen.**
+- **Netz (14.12.):** Deutsches Textarchiv und Projekt Gutenberg freigeschaltet, damit Originalquellen direkt geholt werden können.
 - **Folge für die Planung:** Vor jeder Oberstufenstunde den Text prüfen: Original? Sprache und Gedankengang anspruchsvoll? Versteht die Lehrkraft ihn auf Anhieb vollständig → zu leicht. Wenn der Text nur online verfügbar ist (z. B. Deutsches Textarchiv, Projekt Gutenberg), die Lehrkraft um den Auszug bitten oder die Seite freischalten lassen, statt auf eine Zusammenfassung auszuweichen.
 
 ## Hospitationsfeedback (gesammelt)
