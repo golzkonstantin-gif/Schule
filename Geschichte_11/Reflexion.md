@@ -124,7 +124,7 @@
 - Planungsentscheidungen: Wissens-Check als fünf Falschbehauptungen; DI zur Methode in zwei Portionen (Kästen / Pfeile mit Wort) + Vormachen VV → Strategen „wählt“; Schaubild allein, Partnercheck; Solon als Gelenk mit Prüffragen; Stufen der Demokratisierung (Solon – Kleisthenes – Themistokles – Ephialtes/Perikles); Abschluss (Änderung 2.12., Wunsch der Lehrkraft): Sachurteil aus der Sicht von Philon, einem adligen Fünfhundertscheffler um 450 v. Chr. – „Hatte mein Urgroßvater unter Solon mehr Macht als ich heute? Welche Verfassung wäre für mich besser?“; Aha: Was ihm missfällt, zeigt die Demokratisierung. Vergleich mit heute entfällt vorerst.
 - Rückmeldung der Lehrkraft: *(steht noch aus)*
 
-### Athen und Sparta – wem können wir trauen? (Mi 9.12., Doppelstunde)
+### Athen und Sparta – wem können wir trauen? (Mi 9.12., Doppelstunde – gehalten)
 - Schwerpunkt **Kompetenz:** Glaubwürdigkeit einer Quelle beurteilen = **Sachurteil, Schritt 4a** des Fachschafts-Schemas (so auch auf der Folie benennen, Lehrkraft 8.12.). Kein neuer Stoff; offene Baustelle „Schritte 3 und 4 vertiefen“.
 - Form: **Gruppenpuzzle** (Lehrkraft: „sehr ertragreiches Format“). Bei 14 Schülern 4 Expertengruppen: A Xenophon, Lak. Pol. (3), B Plutarch, Lykurgos (4), C Thukydides, Perikles-Rede 2,37–41 + 1,22 (3), D Aristoteles, Politik 2,9 (4) → 3 Stammgruppen (5/5/4, B- und D-Doppelexperten). Absicherung: Expertencheck durch die Lehrkraft vor dem Wechsel.
 - Leitfrage: „Sparta und Athen – wem können wir trauen?“ Je Gruppe eigene Leitfrage; gemeinsame Expertenkarte: 1 Beschreibe das Bild – 2 Erläutere Herkunft, Abstand, Absicht – 3 Beurteile die Glaubwürdigkeit (Tatsache vs. Wertung, mit Sachwissen). Operator jeweils vorher erklären.
@@ -139,7 +139,7 @@
 - **9.12.: Modell deutlicher** (Lehrkraft: „So geht's – ein Beispiel ist mir nicht deutlich genug“): drei Folien parallel zur Expertenkarte – „Beispiel 1: Wer schreibt?“ (wie Aufgabe b: Autor → parteiisch, Entstehungszeit → Augenzeuge, Textsorte → abwerten), „Beispiel 2: Was glaube ich?“ (wie Aufgabe c: Stelle 1 unterstrichen = Tatsache ✓, Stelle 2 Wellenlinie = Wertung ✗), „Beispiel 3: das Urteil“. Dazu Lehrerfassung der markierten Quellen und ausgefülltes Raster. 18 Folien.
 - **9.12.: Phase 5 vereinfacht** (Lehrkraft: „verstehe ich nicht“): kein Tafelbild mehr (alle Gruppen haben dieselbe Tabelle) – 1 Tabelle mit Lösung abgleichen (3) · 2 eine Gruppe liest ihr Urteil vor, Muster (4) · 3 Auflösung (3) · 4 Rat allein (7); 6 Min. Puffer.
 - **Entscheidungen der Lehrkraft (8.12.):** Prüfraster für die Glaubwürdigkeit ist **TATTEA** statt W-Fragen (Autor → Haltung, Entstehungszeit/-ort → Abstand, Textsorte/Adressat → Absicht, + Tatsache oder Wertung?); Merksatz „TATTEA ist das Werkzeug für das Sachurteil“. Modell: Lehrkraft denkt nur Schritt 4a an Pseudo-Xenophon laut (ca. 4 Min.), danach Musterurteil auf Folie. Markieren mit zwei Zeichen: unterstreichen = Aussage über Sparta/Athen, Wellenlinie = Wertung des Verfassers.
-- Rückmeldung der Lehrkraft: *(steht noch aus)*
+- **Rückmeldung der Lehrkraft (14.12.):** Die Gruppen haben die Quellen besprochen; eine **finale Auswertung gab es noch nicht** (Phase 5 nicht erreicht). Idee der Lehrkraft für die Fortsetzung: Aufgabe erweitern – die Schüler **bepunkten die Glaubwürdigkeit** der Quellen; so müssen sie Stellung nehmen und überlegen, was fehlt.
 
 ## Hospitationsfeedback (gesammelt)
 
