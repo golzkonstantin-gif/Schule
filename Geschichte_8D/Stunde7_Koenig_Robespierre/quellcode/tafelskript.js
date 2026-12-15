@@ -1,0 +1,56 @@
+const fs = require("fs");
+const { Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, BorderStyle, ShadingType, AlignmentType, Footer } = require("docx");
+const KL = process.argv[2] || "8C";
+const DATUM = KL === "8C" ? "Freitag, 11.12." : "Mittwoch, 16.12.";
+const NAVY = "1E2761", MUTED = "5B6B8C", ACC = "8C1D18", L1 = "F4F7FD", W = 10700;
+const t = (x, o = {}) => new TextRun({ text: x, font: o.font || "Calibri", size: o.size || 21, bold: o.bold, italics: o.italics, color: o.color || "000000" });
+const p = (r, o = {}) => new Paragraph({ children: Array.isArray(r) ? r : [r], spacing: { before: o.before ?? 0, after: o.after ?? 50 }, keepNext: o.keepNext, indent: o.indent });
+const sd = (c, s = 6) => ({ style: BorderStyle.SINGLE, size: s, color: c });
+const bx = (c) => ({ top: sd(c), bottom: sd(c), left: sd(c), right: sd(c) });
+const cell = (ch, w, o = {}) => new TableCell({ children: Array.isArray(ch) ? ch : [ch], width: { size: w, type: WidthType.DXA }, shading: o.fill ? { fill: o.fill, type: ShadingType.CLEAR, color: "auto" } : undefined, borders: bx("C5CEE6"), margins: { top: 60, bottom: 60, left: 120, right: 120 } });
+const table = (ws, rows) => new Table({ width: { size: ws.reduce((a, b) => a + b, 0), type: WidthType.DXA }, columnWidths: ws, rows: rows.map((r) => new TableRow({ children: r })) });
+const h = (x) => p(t(x, { font: "Cambria", bold: true, size: 26, color: NAVY }), { before: 140, after: 50, keepNext: true });
+const say = (x) => p([t("Ansage: ", { bold: true, color: ACC }), t("„" + x + "“", { italics: true })], { after: 30 });
+const li = (x, b) => p([t((b ? b + " " : "• ")), t(x)], { indent: { left: 200 }, after: 25 });
+const warum = (x) => p([t("Warum: ", { bold: true, color: MUTED, size: 19 }), t(x, { size: 19, color: MUTED, italics: true })], { after: 30 });
+const dient = (x) => p([t("Dient: ", { bold: true, color: MUTED, size: 19 }), t(x, { size: 19, color: MUTED })], { after: 30 });
+const d = [];
+d.push(p(t("Tafelskript · Geschichte " + KL + " · Stunde 7 · " + DATUM, { size: 17, bold: true, color: MUTED }), { after: 10 }));
+d.push(p(t("Von der Verfassung bis zum Sturz Robespierres", { font: "Cambria", size: 36, bold: true, color: ACC }), { after: 60 }));
+d.push(table([2200, 8500], [
+  [cell(p(t("Ziel", { bold: true }), { after: 0 }), 2200, { fill: L1 }), cell(p(t("Ich kann den Weg von der Verfassung 1791 bis zum Sturz Robespierres wiedergeben, in einem Brief aus Sicht eines Handwerkers Hoffnungen und Enttäuschungen belegen und den Terror an den Menschenrechten von 1789 beurteilen. (Ziele 1 bis 4, Ziel 4 mit Stern)", { size: 20 }), { after: 0 }), 8500)],
+  [cell(p(t("Woran erkenne ich es?", { bold: true }), { after: 0 }), 2200, { fill: L1 }), cell(p(t("Der Zeitstrahl ist ausgefüllt, Stichproben bei drei bis vier Personen. Der Brief nach Raster (20 Punkte, freiwillig). Mündliche Antwort auf den Satz der Revolution.", { size: 20 }), { after: 0 }), 8500)],
+  [cell(p(t("Beitrag zur Reihe", { bold: true }), { after: 0 }), 2200, { fill: L1 }), cell(p(t("Der Weg erklärt, warum aus der Revolution der Terror wurde, und zeigt, wie sehr der Terror die eigenen Menschenrechte brach. Stunde 8 vertieft (Statistik, Karikatur, Sach- und Werturteil).", { size: 20 }), { after: 0 }), 8500)],
+  [cell(p(t("Mindestziel", { bold: true }), { after: 0 }), 2200, { fill: L1 }), cell(p(t("Zeitstrahl ausgefüllt und Brief mit Anlass, Verlauf, Hoffnungen und Gruß. Der Absatz „Urteil“ ist mit * markiert und entfällt bei Zeitnot.", { size: 20 }), { after: 0 }), 8500)],
+  [cell(p(t("Material", { bold: true }), { after: 0 }), 2200, { fill: L1 }), cell(p(t("Folien (18), Vorlesetext, Zeitstrahl-Blatt (je Person), Schnipsel „Formulierungshilfen für deinen Brief“ (zwei pro A4), Brief-Blatt oder Heft, Erwartungshorizont, Lösung Zeitstrahl.", { size: 20 }), { after: 0 }), 8500)],
+]));
+d.push(h("Verlauf (45 Minuten)"));
+const rows = [
+  ["3 Min.", "A + V", "Folie 1 und 2: Ziele und Ablauf (an der Seitentafel). Folie 3: Falschbehauptung, allein ins Heft („stimmt nicht, weil …“), zwei bis drei Stichproben. Folie 4: Auflösung (maximal 1 Minute).", "Stifte liegen. Ihr hört nur zu. / Lest die Aussage. Schreibt ins Heft: stimmt oder stimmt nicht, und warum.", "Z1 (Vorwissen). Lösung: falsch, der König behält Macht (Regierung, aufschiebendes Veto). Gelenkstelle: „Das war 1791. Wie lange hält dieser Kompromiss?“"],
+  ["15 Min.", "I", "Folie 5: Wörter (13 Wörter, kein Ablenker). Fünf Abschnitte vorlesen (Vorlesetext), nach jedem etwa 40 Sekunden Eintragen. Folie 6 bis 10: Kontrolle, je Folie 30 Sekunden (Lücken mit Grün verbessern, eine Person liest vor). Folie 11 und 12: Hoffnungen und Enttäuschungen erfragen, dann auflösen (1 Minute, Partner, Stichproben). Folie 13 und 14: Welche Menschenrechte hat der Terror verletzt? Erfragen, dann auflösen (1 Minute, Partner, zwei bis drei Stichproben).", "Stifte liegen. Ihr hört nur zu. / Ich lese vor. Danach tragt ihr die Wörter ein. / Vergleicht und verbessert mit Grün. / Besprecht es kurz mit eurem Partner. Flüsterstufe.", "Z1, Z3, Z4. Warum: Direktes Vorgehen, weil das Vorwissen zu Krieg, Republik und Terror gering ist; Hilfen: Wortspeicher ohne Ablenker, Datum vorgegeben, Lückenwörter gut schreibbar. Der Terror steht ausführlich im Text (Abschnitt 4 und 5) und wird an den Menschenrechten von 1789 gemessen (Artikel 6, 7, 9). Bei Zeitnot: Folie 11 und 12 mündlich zusammenfassen, nicht die Kontrolle und nicht die Menschenrechte."],
+  ["4 Min.", "V", "Folie 15 und 16: Auftrag (die fünf Operatoren nacheinander vorlesen), Kriterien. Schnipsel „Formulierungshilfen“ austeilen und einkleben.", "Jetzt arbeitet ihr allein. Die Aufgabe steht auf der Folie. / Ich zeige euch, woran ich den Brief bewerte.", "Z2, Z3. Raster mit drei Stufen vorstellen, Punkte nur auf Wunsch. Warum: Selbstständig, weil Verlauf, Hoffnungen und Menschenrechte jetzt angewendet werden."],
+  ["17 Min.", "V", "Brief schreiben. Lehrkraft geht durch die Reihen (Heft-Stichprobe, Formalia prüfen, Hilfen auf dem Schnipsel). Wer fertig ist, liest den Brief anhand der Kriterienfolie durch (stille Kontrolle).", "Jetzt arbeitet ihr allein. Fertig? Stift hinlegen.", "Z2, Z3, Z4*. Übungsphase endet 5 Minuten vor Schluss, auch wenn nicht alle fertig sind. Abgabe darf bis zur nächsten Stunde mitgenommen werden."],
+  ["6 Min.", "A", "Folie 17: Zitat „Die Revolution frisst ihre eigenen Kinder.“ mündlich (4 Personen). Folie 18: Ziele prüfen, Abgabe freiwillig mit Name.", "Stifte liegen. Ihr hört nur zu. / Passt der Satz auf Robespierre? Ich finde, …, weil …", "Z4, Rückgriff auf alle Ziele. Auswerten wird nie gestrichen. Argumente: Terror eingeführt, am Ende traf es ihn; Danton; die Revolution brach die eigenen Menschenrechte; ‚Rettung der Revolution‘ als Begründung beider Hinrichtungen. Wirksam heißt nicht gerechtfertigt."],
+];
+d.push(table([900, 700, 3500, 2800, 2800], [[cell(p(t("Zeit", { bold: true, color: "FFFFFF", size: 19 }), { after: 0 }), 900, { fill: NAVY }), cell(p(t("Phase", { bold: true, color: "FFFFFF", size: 19 }), { after: 0 }), 700, { fill: NAVY }), cell(p(t("Was die Klasse tut", { bold: true, color: "FFFFFF", size: 19 }), { after: 0 }), 3500, { fill: NAVY }), cell(p(t("Wörtliche Ansage", { bold: true, color: "FFFFFF", size: 19 }), { after: 0 }), 2800, { fill: NAVY }), cell(p(t("Ziel, Warum", { bold: true, color: "FFFFFF", size: 19 }), { after: 0 }), 2800, { fill: NAVY })],
+  ...rows.map((r, i) => r.map((x, j) => cell(p(t(x, { size: 18, bold: j === 1 }), { after: 0 }), [900, 700, 3500, 2800, 2800][j], { fill: i % 2 ? undefined : L1 })))]));
+d.push(h("Vorlesetext und Lösung des Zeitstrahls"));
+d.push(li("Der Vorlesetext (fünf Abschnitte) liegt als eigenes Blatt vor (Vorlesetext_Stunde7). Leise und mit Pausen lesen, Stimmung betonen (Hoffnung, Angst, Aufatmen); der Abschnitt 4 (Terror und Menschenrechte) ist der Kern, hier langsam lesen."));
+d.push(li("Lösung des Zeitstrahls: Abgeordneten, Verfassung · Österreich · Schloss, König · Republik · Paris · Terror · Gericht, Menschenrechte · Danton · Verteidiger · Abgeordneten, hingerichtet. Schwere Namen (Robespierre) sind bewusst keine Lücken. Die Wörter stehen auf Blatt und Folie."));
+d.push(h("Brief: Hinweise für die Lehrkraft"));
+d.push(li("Maßstab (Urteil): Die Menschenrechte von 1789 sind vorgegeben (unschuldig bis zum Beweis der Schuld, keine willkürliche Verhaftung, Gleichheit vor dem Gesetz). Wirksam heißt nicht gerechtfertigt; Gewalt wird beschrieben, nicht gutgeheißen."));
+d.push(li("Die Hoffnungen von 1789 (Brot, gleiche Rechte, Mitsprache, Sicherheit) stehen im Vorlesetext und auf Folie 12, nicht auf dem Schnipsel (nur Formulierungen). Erfüllt: König weg, Republik, Mitsprache (fast alle Männer wählen den Konvent). Enttäuscht: Brot knapp, Krieg und Terror. Dazu der Beispielbrief im Erwartungshorizont."));
+d.push(h("Prüfhinweise (Vereinfachungen)"));
+d.push(li("Der Brief ist eine fiktive Quelle, keine Quelle der Zeit. Die Lückensätze verkürzen Ursachen („Weil der König als Verräter gilt, wird Frankreich zur Republik“ ist stark vereinfacht: Die Republik folgt aus der Absetzung des Königs und der neuen Lage nach dem 10. August)."));
+d.push(li("Der Wohlfahrtsausschuss entsteht im April 1793, Robespierre kommt im Sommer dazu. Das Gesetz über die Verdächtigen (17.9.1793) und das Gesetz vom 22. Prairial (10.6.1794) sind auf das Wesentliche verkürzt. „Etwa 17.000 Hingerichtete“ ist ein gerundeter Forschungswert, bitte mit dem Lehrbuch abgleichen; formal waren die Verdächtigengesetze Gesetze, verletzten aber den Geist der Artikel 7 und 9. „Sechs von zehn Opfern“ nach der Statistik im Lehrbuch (S. 121: Lohnempfänger 31,25 %, Bauern 28,5 %). Die Flucht nach Varennes steht nur als Nebensatz in Abschnitt 1."));
+d.push(li("Das Zitat wird oft Pierre Vergniaud zugeschrieben, bekannt wurde es durch Büchners „Dantons Tod“. Nur als „oft zugeschrieben“ nennen."));
+d.push(h("Notfallplan und Zeit"));
+d.push(li("Kommt die Klasse mit dem Eintragen nicht mit: Wortspeicher stehen lassen, nach Abschnitt 3 Kontrolle anschließen. Zeitnot in „Informieren“: Folie 11 und 12 zusammenfassen. Zeitstrahl hat Vorrang vor dem Brief."));
+d.push(li("Fehlt Zeit für den Brief: Absatz 4 (Urteil) entfällt (Stern). Abgabe darf zur nächsten Stunde mitgebracht werden. Die Auswertung (Folie 17 und 18) bleibt immer."));
+d.push(li("Laute Klasse: Aufträge nur schriftlich auf der Folie, Flüsterstufe beim Vergleichen („Nur dein Partner hört dich.“)."));
+d.push(h("So sieht das Heft am Ende aus"));
+d.push(li("Datum, Überschrift, Zeile zur Falschbehauptung (stimmt nicht, weil …), eingeklebter Zeitstrahl und Schnipsel „Formulierungshilfen für deinen Brief“, Brief (Blatt oder Heft)."));
+(async () => {
+  const doc = new Document({ styles: { default: { document: { run: { font: "Calibri", size: 21 } } } }, sections: [{ properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 600, bottom: 600, left: 600, right: 600 } } }, footers: { default: new Footer({ children: [new Paragraph({ alignment: AlignmentType.RIGHT, children: [new TextRun({ font: "Calibri", size: 16, color: MUTED, children: ["Tafelskript · Geschichte " + KL + " · Stunde 7"] })] })] }) }, children: d }] });
+  fs.writeFileSync("../Tafelskript_Stunde7_" + KL + ".docx", await Packer.toBuffer(doc)); console.log("ok");
+})();
