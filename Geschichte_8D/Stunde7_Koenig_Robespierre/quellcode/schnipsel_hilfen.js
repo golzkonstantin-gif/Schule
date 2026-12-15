@@ -12,7 +12,7 @@ const rows = [
   ["1", "Anlass", "2 Sätze", ["Ich schreibe dir, weil …", "Du hast gefragt, wie es …", "In den letzten Monaten …"], ""],
   ["2", "Verlauf", "4 Sätze", ["Zuerst …", "Danach …", "Das hatte zur Folge, dass …", "Später …", "Schließlich …"], ""],
   ["3", "Hoffnungen und Enttäuschungen", "3 Sätze", ["1789 hoffte ich auf …", "Erfüllt hat sich, dass …, denn …", "Enttäuscht hat mich, dass …, denn …"], ""],
-  ["4", "Urteil über den Terror", "2 Sätze", ["Der Terror war (nicht) mit den Menschenrechten vereinbar, weil …", "Ein Beispiel dafür ist …, denn …", "Das zeigt, dass …"], ""],
+  ["4", "Urteil über den Terror", "2 Sätze", ["Der Terror war (nicht) vertretbar, weil …", "Mein Maßstab ist …, denn …", "Ein Beispiel dafür ist …"], ""],
   ["5", "Schluss", "1 Satz", ["Ich hoffe, dass …", "Schreib mir bald, …", "Es grüßt dich herzlich dein …"], ""],
 ];
 const chips = (items) => new Table({ width: { size: C2 - 340, type: WidthType.DXA }, columnWidths: [C2 - 340], borders: { top: nb, bottom: nb, left: nb, right: nb, insideHorizontal: nb, insideVertical: nb }, rows: items.map((x) => new TableRow({ cantSplit: true, children: [new TableCell({ width: { size: C2 - 340, type: WidthType.DXA }, shading: { fill: "FFFFFF", type: ShadingType.CLEAR, color: "auto" }, borders: { top: sd("C5CEE6", 6), bottom: sd("C5CEE6", 6), right: sd("C5CEE6", 6), left: sd(ACC, 24) }, margins: { top: 15, bottom: 15, left: 140, right: 100 }, children: [p(t(x, { size: 22 }), { after: 0 })] })] })) });
