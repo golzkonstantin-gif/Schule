@@ -56,12 +56,11 @@ const sym = { "H": "2E9E6B", "E": ACC, "H/E": "B7791F" };
   }
 
   // ---------- Brief-Blatt ----------
-  const b = [...kopf("Dein Brief aus Paris, August 1794", "Schreibe einen Brief aus der Sicht eines Pariser Handwerkers an einen Verwandten auf dem Land. Mindestens 12 Sätze in fünf Absätzen.", true, "")];
+  const b = [...kopf("Dein Brief aus Paris, August 1794", "Mindestens 12 Sätze in fünf Absätzen.", true, "")];
   const L = [{ type: TabStopType.RIGHT, position: W - 300, leader: LeaderType.UNDERSCORE }];
-  const aufg = [["1", "Nenne den Anlass deines Briefes.", "2 Sätze"], ["2", "Berichte, wie die Revolution seit 1791 verlief.", "4 Sätze"], ["3", "Erkläre, welche Hoffnungen von 1789 sich erfüllt haben und welche nicht.", "3 Sätze"], ["4", "Beurteile den Terror: War er mit den Menschenrechten vereinbar? Begründe mit einem Beispiel.*", "2 Sätze"], ["5", "Schließe mit einer Hoffnung und einem Gruß.", "1 Satz"]];
-  b.push(table([W], [[cell(aufg.map(([n, x, z]) => p([t(n + "   ", { bold: true, size: 23, color: ACC }), t(x, { size: 21, bold: true, color: NAVY }), t("  (" + z + ")", { size: 19, color: MUTED })], { after: 50 })), W, { fill: L1, b: { top: nb, bottom: nb, right: nb, left: sd(ACC, 24) }, m: 100 })]]));
-  b.push(p(t("", { size: 8 }), { after: 40 }));
-  for (let i = 0; i < 17; i++) b.push(p(t("\t"), { tabs: L, before: 190, after: 0 }));
+  b.push(table([W], [[cell(p([t("Schreibe als Pariser Handwerker einen Brief an einen Verwandten auf dem Land: ", { bold: true, size: 23, color: ACC }), t("Berichte, wie die Revolution seit 1791 verlief, erkläre, welche Hoffnungen sich erfüllten und welche nicht, und beurteile den Terror an den Menschenrechten.", { size: 23, bold: true, color: NAVY })], { after: 40, line: 300 }), W, { fill: L1, b: { top: nb, bottom: nb, right: nb, left: sd(ACC, 24) }, m: 100 })]]));
+  b.push(p(t("Absätze: 1 Anlass (2 Sätze) · 2 Verlauf (4) · 3 Hoffnungen (3) · 4 Urteil* (2) · 5 Schluss (1)", { size: 19, color: MUTED }), { before: 50, after: 60 }));
+  for (let i = 0; i < 19; i++) b.push(p(t("\t"), { tabs: L, before: 190, after: 0 }));
   await save("Brief_Blatt_Stunde7_" + KL + ".docx", b, "Brief");
 
   // ---------- Vorlesetext ----------
