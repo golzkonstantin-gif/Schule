@@ -9,22 +9,22 @@ const H=(t)=>new Paragraph({spacing:{before:160,after:80},children:[new TextRun(
 const P=(t,o={})=>new Paragraph({spacing:{after:60},children:[new TextRun({text:t,size:20,font:"Calibri",color:o.color,bold:o.bold})]});
 const W=[1000,1300,1700,1700,1700,1800];
 const key=new Table({width:{size:9200,type:WidthType.DXA},columnWidths:W,rows:[
- new TableRow({children:["Note","ab %","AFB I (/18)","AFB II (/10)","AFB III (/10)","Gesamt (/38)"].map((t,i)=>cell(t,W[i],{bold:true,color:NAVY}))}),
- ...G.map(([n,p])=>new TableRow({children:[n,p+" %",th(18,p),th(10,p),th(10,p),th(38,p)].map((t,i)=>cell(t,W[i],{bold:i==0}))}))]});
+ new TableRow({children:["Note","ab %","AFB I (/18)","AFB II (/20)","AFB III (/20)","Gesamt (/58)"].map((t,i)=>cell(t,W[i],{bold:true,color:NAVY}))}),
+ ...G.map(([n,p])=>new TableRow({children:[n,p+" %",th(18,p),th(20,p),th(20,p),th(58,p)].map((t,i)=>cell(t,W[i],{bold:i==0}))}))]});
 const W2=[900,900,900,900,1000,1000,1000,1200,1400];
-const hd=["Arbeit","AFB I /18","AFB II /10","AFB III /10","Summe /38","Note AFB I","Note AFB II","Note AFB III","Gesamtnote"];
+const hd=["Arbeit","AFB I /18","AFB II /20","AFB III /20","Summe /58","Note AFB I","Note AFB II","Note AFB III","Gesamtnote"];
 const rows=[];for(let i=1;i<=10;i++)rows.push(new TableRow({height:{value:520,rule:"atLeast"},children:["S"+i,"","","","","","","",""].map((t,j)=>cell(t,W2[j],{bold:j==0}))}));
 const eval_=new Table({width:{size:9200,type:WidthType.DXA},columnWidths:W2,rows:[new TableRow({children:hd.map((t,i)=>cell(t,W2[i],{bold:true,color:NAVY,size:17}))}),...rows]});
 const doc=new Document({sections:[{properties:{page:{size:{width:11906,height:16838},margin:{top:800,bottom:700,left:1300,right:1300}}},children:[
  new Paragraph({children:[new TextRun({text:"Geschichte · Klausur Solon, Fragment 36",size:18,font:"Calibri",color:MUTED})]}),
  new Paragraph({spacing:{after:80},children:[new TextRun({text:"Notenschlüssel je Anforderungsbereich",bold:true,size:36,font:"Cambria",color:NAVY})]}),
- P("Punktegrenzen aus dem Prozentschlüssel, aufgerundet auf ganze Punkte. Max. 18 P (AFB I), 10 P (AFB II), 10 P (AFB III), zusammen 38 P."),
+ P("Punktegrenzen aus dem Prozentschlüssel, aufgerundet auf ganze Punkte. Max. 18 P (AFB I), 20 P (AFB II), 20 P (AFB III), zusammen 58 P."),
  key,
  H("So kommt das Gesamtergebnis zustande"),
  P("1.  Jeden AFB einzeln bepunkten und mit der Tabelle in eine AFB-Note übersetzen."),
- P("2.  Gesamtergebnis (Standard): Punkte der drei AFB addieren (max. 38 P) und in der Spalte „Gesamt“ ablesen."),
+ P("2.  Gesamtergebnis (Standard): Punkte der drei AFB addieren (max. 58 P) und in der Spalte „Gesamt“ ablesen."),
  P("3.  Gesamtergebnis gewichtet (nur wenn so gewollt): Prozent je AFB × Gewicht, also AFB I zu 30 %, AFB II zu 40 %, AFB III zu 30 %, dann „ab %“ ablesen."),
- P("Hinweis: Bei 4+ und 4 sind die Grenzen in AFB I–III gleich (9 / 5 / 5). Dort entscheidet die Gesamtpunktzahl.",{color:MUTED}),
+ P("Hinweis: Bei 4+ und 4 ist die Grenze in AFB I gleich (9 P). Dort entscheidet die Gesamtpunktzahl.",{color:MUTED}),
  new Paragraph({pageBreakBefore:true,spacing:{after:80},children:[new TextRun({text:"Auswertungsliste",bold:true,size:32,font:"Cambria",color:NAVY})]}),
  P("Punkte der Arbeiten hier eintragen (die Vorschläge stehen im jeweiligen EWH)."),
  eval_

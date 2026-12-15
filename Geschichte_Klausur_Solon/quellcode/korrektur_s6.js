@@ -188,13 +188,13 @@ const ewh = table(ew, [
     [NO, "Angemessenes Recht für alle (Z.8ff.): nicht genannt", ""],
     [OK, "Frieden / Schlichter (Z.10ff.): Zitat „zwischen die streitenden Parteien wie ein Grenzstein“ (Z.11–12), Krieg um die Macht verhindern", "S.1 Z.26–S.2 Z.2"],
   ], 10, 5),
-  head("AFB II: Sach- und Problemanalyse (40 %)", "10 P"),
+  head("AFB II: Sach- und Problemanalyse (40 %)", "20 P"),
   crit("(D) Position des Verfassers, Richtigkeit, Absichten", [
     [OK, "Positive Selbstdarstellung: „überzeugt und zufrieden“, „Retter und Held“ (Zitat Z.1–2)", "S.1 Z.6–11"],
     [HALF, "Absicht: Reformen sollen das Volk zufrieden stellen und Krieg verhindern (Absicht der Reformen, nicht des Verfassers)", "S.1 Z.24–26; S.2 Z.6–8"],
     [NO, "Hervorhebung gegenüber anderen (Z.10)", ""],
     [NO, "Kritische Betrachtung der Richtigkeit; Rechtfertigung", ""],
-  ], 4, 2),
+  ], 8, 4),
   crit("(A/B/C/F) Historischer Kontext", [
     [OK, "Timokratie: „wer mehr Besitz hat, hat auch die meiste Macht“", "S.2 Z.16–18"],
     [HALF, "Vier Vermögensklassen genannt, nur die Fünfhundertscheffler benannt; Ernte nicht erklärt", "S.1 Z.18, Z.21"],
@@ -202,21 +202,21 @@ const ewh = table(ew, [
     [OK, "Schuldknechtschaft abgeschafft, Versklavte freigekauft", "S.1 Z.15–17"],
     [NO, "Schuldenerlass; Neuverteilung des Landes", ""],
     [OK, "Zeitliche Einordnung: etwa 594 v. Chr.", "S.1 Z.2"],
-  ], 6, 4),
-  head("AFB III: Urteil (30 %)", "10 P"),
+  ], 12, 8),
+  head("AFB III: Urteil (30 %)", "20 P"),
   crit("Urteil unter Einbezug von Quelle und Kontext", [
     [HALF, "Kontext einbezogen (Timokratie, Adel, Ausgeschlossene); Quellenbezug im Urteil fehlt", "S.2 Z.3–22"],
-  ], 2, 1),
+  ], 4, 2),
   crit("Begründetes Urteil zur Themenfrage", [
     [OK, "Eindeutig: „kein Reformer im Zeichen der Gleichberechtigung“, dazu „erster Schritt in Richtung Demokratie“ und Werturteil „aus heutiger Sicht“", "S.2 Z.3–22"],
-  ], 2, 2),
+  ], 4, 4),
   crit("Mind. 3 ausgeführte Argumente", [
     [OK, "Pro: erster Schritt in Richtung Demokratie, Bürger dürfen mitbestimmen", "S.1 Z.19; S.2 Z.4–5"],
     [OK, "Contra: Adel behält die Macht, Ämter nur für Fünfhundertscheffler", "S.1 Z.20–24; S.2 Z.8–9"],
     [OK, "Contra: Timokratie, Rechte und Macht nach Besitz", "S.2 Z.15–18"],
     [OK, "Contra: Frauen, Sklaven und Fremde ohne Rechte", "S.2 Z.12–14"],
     [NO, "Pro: Schuldknechtschaft / Gesetze für Mächtige und Schwache im Urteil nicht genutzt", ""],
-  ], 6, 5),
+  ], 12, 10),
 ]);
 
 // ---------- Dokument ----------
@@ -254,7 +254,7 @@ const children = [
   p(t("Name: S6", { color: MUTED }), { after: 40 }),
   p([mk(OK), t(" erfüllt   ", { size: 18 }), mk(HALF), t(" teilweise   ", { size: 18 }), mk(NO), t(" fehlt   ", { size: 18 }), t("Fundstellen in grau: S. = Seite des Originals, Z. = Heftzeile. Das Punktefeld bleibt für deine Eintragung frei, der Vorschlag steht klein darunter.", { size: 16, color: MUTED })], { after: 80 }),
   ewh,
-  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 11/18 · AFB II 6/10 · AFB III 8/10 = ", { size: 20 }), t("25/38 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
+  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 11/18 · AFB II 12/20 · AFB III 16/20 = ", { size: 20 }), t("39/58 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
 ];
 
 const ONLY = process.env.EWH_ONLY === "1";

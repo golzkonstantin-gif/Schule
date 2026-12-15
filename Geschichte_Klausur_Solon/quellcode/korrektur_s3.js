@@ -206,13 +206,13 @@ const ewh = table(ew, [
     [OK, "Angemessenes Recht für alle (Z.8ff.): Gesetze für jeden (Z.9–10), Gewalt und Recht (Z.7–8)", "S.1 Z.9–13"],
     [OK, "Frieden / Schlichter (Z.10ff.): beide Parteien (Z.12), „Schlichter“", "S.1 Z.14–15, Z.22"],
   ], 10, 7),
-  head("AFB II: Sach- und Problemanalyse (40 %)", "10 P"),
+  head("AFB II: Sach- und Problemanalyse (40 %)", "20 P"),
   crit("(D) Position des Verfassers, Richtigkeit, Absichten", [
     [OK, "Positive Selbstdarstellung: „politisches Selbstverständnis“, „selbstüberzeugt“", "S.1 Z.9–10, Z.15"],
     [OK, "Hervorhebung gegenüber anderen: „ein anderer hätte das nicht hinbekommen“ (Beleg fehlt)", "S.1 Z.16"],
     [NO, "Kritische Betrachtung: Schluss „aus 594 v. Chr., also zuverlässig“ ist ein Fehlschluss (subjektive Quelle)", "S.1 Z.5–6"],
     [NO, "Rechtfertigung seines Handelns; Absicht nicht ausdrücklich benannt", ""],
-  ], 4, 2),
+  ], 8, 4),
   crit("(A/B/C/F) Historischer Kontext", [
     [OK, "Timokratie erklärt („Herrschaft des Besitzes“), Scheffel-Grenzen (500: Archont; unter 200: abstimmen, klagen)", "S.1 Z.23–S.2 Z.3; S.2 Z.23–28"],
     [HALF, "Vier Klassen: nur „4 Klassen nach Scheffel“, die Klassen sind nicht benannt", "S.1 Z.24"],
@@ -220,21 +220,21 @@ const ewh = table(ew, [
     [HALF, "Neuverteilung des Landes: „den Bauern fehlte immer noch ihr Land“", "S.2 Z.17"],
     [OK, "Zeitliche Einordnung 594 v. Chr.; Vorgeschichte (Drakon, Unzufriedenheit des Volkes)", "S.1 Z.5, Z.20–22"],
     [OK, "Zusätzlich: Exportwirtschaft (Wein, Olivenöl), Unzufriedenheit der Gruppen", "S.2 Z.12–18"],
-  ], 6, 5),
-  head("AFB III: Urteil (30 %)", "10 P"),
+  ], 12, 10),
+  head("AFB III: Urteil (30 %)", "20 P"),
   crit("Urteil unter Einbezug von Quelle und Kontext", [
     [HALF, "Kontext stark einbezogen (Timokratie, Besitz, Frauen); Quellenbezug im Urteil fehlt", "S.2 Z.19–28; S.3"],
-  ], 2, 1),
+  ], 4, 2),
   crit("Begründetes Urteil zur Themenfrage", [
     [OK, "Differenziert: damals Reformer der Gleichberechtigung, am heutigen Maßstab „teilweise versagt“", "S.2 Z.19; S.3 Z.1–2"],
-  ], 2, 2),
+  ], 4, 4),
   crit("Mind. 3 ausgeführte Argumente", [
     [OK, "Pro: Mitbestimmung des Volkes, Aristokratie wird Timokratie", "S.2 Z.20–28"],
     [OK, "Contra: Rechte hängen weiter vom Besitz ab", "S.3 Z.3–6"],
     [OK, "Contra: Frauen ausgeschlossen (mit Begründung)", "S.3 Z.6–10"],
     [HALF, "Pro: Schuldknechtschaft / Schulden (nur im Kontext, nicht im Urteil)", "S.2 Z.8–11"],
     [NO, "Contra: Ausschluss von Sklaven / Metöken; Pro: Interessenausgleich", ""],
-  ], 6, 5),
+  ], 12, 10),
 ]);
 
 // ---------- Dokument ----------
@@ -275,7 +275,7 @@ const children = [
   p(t("Name: S3", { color: MUTED }), { after: 40 }),
   p([mk(OK), t(" erfüllt   ", { size: 18 }), mk(HALF), t(" teilweise   ", { size: 18 }), mk(NO), t(" fehlt   ", { size: 18 }), t("Fundstellen in grau: S. = Seite des Originals, Z. = Heftzeile. Das Punktefeld bleibt für deine Eintragung frei, der Vorschlag steht klein darunter.", { size: 16, color: MUTED })], { after: 80 }),
   ewh,
-  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 13/18 · AFB II 7/10 · AFB III 8/10 = ", { size: 20 }), t("28/38 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
+  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 13/18 · AFB II 14/20 · AFB III 16/20 = ", { size: 20 }), t("43/58 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
 ];
 
 const ONLY = process.env.EWH_ONLY === "1";

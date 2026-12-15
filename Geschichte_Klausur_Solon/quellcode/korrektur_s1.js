@@ -101,14 +101,14 @@ const ewhRows = [
     [OK, "Angemessenes Recht für alle (Z. 8ff.): Zitat (Z. 9–10). Aber „gleiche Rechte“ ist ungenau."],
     [HALF, "Frieden durch seine Regierung (Z. 10ff.): nur „Streitschlichter“ im Kontext, ohne Zeile / Zitat"],
   ], "7 / 10"),
-  head("AFB II: Sach- und Problemanalyse (40 %)", "10 P"),
+  head("AFB II: Sach- und Problemanalyse (40 %)", "20 P"),
   crit("(D) Position des Verfassers, Richtigkeit, Absichten", [
     [OK, "Positive Selbstdarstellung: „wie gut er Athens Politik nach vorne bringt“"],
     [HALF, "Betonung eigener Leistungen / Erfolge (Abs. 4, knapp)"],
     [HALF, "Kritische Betrachtung: nur „was er auch zum Teil tat“, ohne Hinweis auf die Subjektivität der Quelle"],
     [NO, "Rechtfertigung seines Handelns und seiner Reformen"],
     [NO, "Hervorhebung gegenüber anderen Machthabern (Z. 10)"],
-  ], "2 / 4"),
+  ], "4 / 8"),
   crit("(A/B/C/F) Historischer Kontext", [
     [HALF, "Timokratie genannt, mit Vermögensaufteilung verknüpft. Vier Steuerklassen fehlen, Begründung fehlerhaft (Lg)."],
     [OK, "Aufhebung der Schuldknechtschaft erklärt"],
@@ -116,21 +116,21 @@ const ewhRows = [
     [NO, "Neuverteilung des Landes"],
     [OK, "Zeitliche Einordnung: ca. 594 v. Chr."],
     [HALF, "Zusätzlich: Rat der 400, Areopag, Archonten, Geschworenengerichte (teils unscharf: I/f, ug)"],
-  ], "4 / 6"),
-  head("AFB III: Urteil (30 %)", "10 P"),
+  ], "8 / 12"),
+  head("AFB III: Urteil (30 %)", "20 P"),
   crit("Urteil unter Einbezug von Quelle und Kontext", [
     [HALF, "Timokratie, Adel gegen Bauern und Frauen einbezogen. Quellenbezug im Urteil dünn."],
-  ], "1 / 2"),
+  ], "2 / 4"),
   crit("Begründetes Urteil zur Themenfrage", [
     [HALF, "„guter Schritt in Richtung Demokratie, aber es fehlt viel zur Gleichberechtigung“: erkennbar, aber nicht an der Themenfrage formuliert (Th)."],
-  ], "1 / 2"),
+  ], "2 / 4"),
   crit("Mind. 3 ausgeführte Argumente", [
     [OK, "Pro: Mitbestimmung für Bauern, Fortschritt gegenüber dem Adel (Abs. 3–4)"],
     [NO, "Pro: Aufhebung der Schuldknechtschaft / Gesetze für Mächtige und Schwache (im Urteil nicht genutzt)"],
     [OK, "Contra: Adel behält mehr Einfluss"],
     [HALF, "Contra: Ausschluss von Gruppen (nur Frauen; Sklaven und Metöken fehlen)"],
     [HALF, "Contra: Mitbestimmung nach Vermögen (nur angedeutet)"],
-  ], "4 / 6"),
+  ], "8 / 12"),
 ];
 const ewhTable = table(ewhW, ewhRows);
 
@@ -208,8 +208,8 @@ const children = [
   p([mark(OK), t(" erfüllt   ", { size: 19 }), mark(HALF), t(" teilweise   ", { size: 19 }), mark(NO), t(" fehlt", { size: 19 }), t("     Punkte sind Vorschläge der Korrektur, die Entscheidung liegt bei der Lehrkraft.", { size: 17, color: MUTED })], { after: 100 }),
   ewhTable,
   p([t("Summe (Vorschlag):  ", { bold: true, color: NAVY, size: 24 }),
-     t("AFB I 12 / 18  ·  AFB II 6 / 10  ·  AFB III 6 / 10  =  ", { size: 22 }),
-     t("24 / 38 P", { bold: true, size: 24 })], { before: 140, after: 60 }),
+     t("AFB I 12 / 18  ·  AFB II 12 / 20  ·  AFB III 12 / 20  =  ", { size: 22 }),
+     t("36 / 58 P", { bold: true, size: 24 })], { before: 140, after: 60 }),
   p(t("Bewertung der Sprachverwendung nach Korrekturzeichen: siehe Abschnitt 2. Ein Punktabzug dafür ist hier nicht berechnet.", { size: 18, color: MUTED }), { after: 0 }),
 ];
 

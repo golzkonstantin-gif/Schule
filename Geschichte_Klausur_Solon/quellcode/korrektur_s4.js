@@ -196,13 +196,13 @@ const ewh = table(ew, [
     [HALF, "Angemessenes Recht für alle (Z.8ff.): „ein angemessenes Recht erhielten“, ohne Zeilenbeleg", "S.1 Z.26–27"],
     [OK, "Frieden / Schlichter (Z.10ff.): „Grenzstein“ (Z.11–12)", "S.1 Z.15–17"],
   ], 10, 6),
-  head("AFB II: Sach- und Problemanalyse (40 %)", "10 P"),
+  head("AFB II: Sach- und Problemanalyse (40 %)", "20 P"),
   crit("(D) Position des Verfassers, Richtigkeit, Absichten", [
     [HALF, "Positive Darstellung: „viele gute Sachen“ (Begriff „Selbstverständlichkeit“ statt Selbstverständnis); Distanz durch „Laut Solon“", "S.1 Z.7–9, Z.15"],
     [NO, "Hervorhebung gegenüber anderen Machthabern (Z.10)", ""],
     [NO, "Kritische Betrachtung der Richtigkeit (subjektive Quelle)", ""],
     [NO, "Absicht / Rechtfertigung nicht benannt", ""],
-  ], 4, 1),
+  ], 8, 2),
   crit("(A/B/C/F) Historischer Kontext", [
     [HALF, "Vermögensklassen: alle vier benannt (500 Scheffler, Ritter, Hopliten, Theten). Der Begriff „Timokratie“ fehlt. Ernte/Steuer nicht erklärt.", "S.1 Z.13, Z.25–27"],
     [OK, "Vermögen = Beteiligung (Volksversammlung für Arme; Areopag / Archonten nur Reiche)", "S.1 Z.27–S.2 Z.3; S.2 Z.15–18"],
@@ -210,21 +210,21 @@ const ewh = table(ew, [
     [OK, "Schuldenerlass", "S.1 Z.22"],
     [NO, "Neuverteilung des Landes; Rückkauf von Sklaven", ""],
     [NO, "Zeitliche Einordnung ca. 594 v. Chr. fehlt", ""],
-  ], 6, 3),
-  head("AFB III: Urteil (30 %)", "10 P"),
+  ], 12, 6),
+  head("AFB III: Urteil (30 %)", "20 P"),
   crit("Urteil unter Einbezug von Quelle und Kontext", [
     [OK, "Quelle (Schulden, Schuldknechtschaft) und Kontext (Klassen, Areopag, Archonten) einbezogen", "S.2 Z.7–18"],
-  ], 2, 2),
+  ], 4, 4),
   crit("Begründetes Urteil zur Themenfrage", [
     [OK, "Sachurteil „richtiger Schritt zur Gleichberechtigung“, Werturteil „aus heutiger Sicht kein Reformer im Zeichen der Gleichberechtigung“", "S.2 Z.19–28"],
-  ], 2, 2),
+  ], 4, 4),
   crit("Mind. 3 ausgeführte Argumente", [
     [OK, "Pro: Vermögensklassen, Arme in der Volksversammlung, Adel bestimmt nicht mehr allein", "S.2 Z.7–10"],
     [OK, "Pro: Schulden gestrichen, Schuldknechtschaft abgeschafft, Adel kann niemanden mehr versklaven", "S.2 Z.11–14"],
     [OK, "Contra: Adel behält Einfluss (Areopag, Archonten nur für Reiche)", "S.2 Z.15–18"],
     [OK, "Contra: Einteilung nach Vermögen ist keine Gleichberechtigung", "S.2 Z.21–23, Z.26–28"],
     [NO, "Contra: Ausschluss von Frauen / Sklaven / Metöken; Pro: Gesetze für Mächtige und Schwache", ""],
-  ], 6, 6),
+  ], 12, 12),
 ]);
 
 // ---------- Dokument ----------
@@ -262,7 +262,7 @@ const children = [
   p(t("Name: S4", { color: MUTED }), { after: 40 }),
   p([mk(OK), t(" erfüllt   ", { size: 18 }), mk(HALF), t(" teilweise   ", { size: 18 }), mk(NO), t(" fehlt   ", { size: 18 }), t("Fundstellen in grau: S. = Seite des Originals, Z. = Heftzeile. Das Punktefeld bleibt für deine Eintragung frei, der Vorschlag steht klein darunter.", { size: 16, color: MUTED })], { after: 80 }),
   ewh,
-  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 10/18 · AFB II 4/10 · AFB III 10/10 = ", { size: 20 }), t("24/38 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
+  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 10/18 · AFB II 8/20 · AFB III 20/20 = ", { size: 20 }), t("38/58 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
 ];
 
 const ONLY = process.env.EWH_ONLY === "1";

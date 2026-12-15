@@ -201,34 +201,34 @@ const ewh = table(ew, [
     [OK, "Angemessenes Recht für alle (Z.8ff.): Zeilenangabe, Paraphrase", "S.1 Z.25–S.2 Z.2"],
     [OK, "Frieden / Schlichter (Z.10ff.): Zeilenangabe (Z.12), Paraphrase", "S.2 Z.7–10"],
   ], 10, 8),
-  head("AFB II: Sach- und Problemanalyse (40 %)", "10 P"),
+  head("AFB II: Sach- und Problemanalyse (40 %)", "20 P"),
   crit("(D) Position des Verfassers, Richtigkeit, Absichten", [
     [OK, "Positive Selbstdarstellung: bevorzugt seine Taten, weil er vielen geholfen hat", "S.1 Z.8–10"],
     [OK, "Absicht: Bürgerkrise beseitigen", "S.1 Z.14–16"],
     [NO, "Hervorhebung gegenüber anderen (Z.10)", ""],
     [NO, "Kritische Betrachtung der Richtigkeit; Rechtfertigung", ""],
-  ], 4, 2),
+  ], 8, 4),
   crit("(A/B/C/F) Historischer Kontext", [
     [HALF, "Timokratie genannt („sogenannt eine Timokratie“), nicht erklärt", "S.1 Z.16"],
     [HALF, "Vier Vermögensklassen genannt, nicht benannt; Ernte, Ämter nicht erklärt", "S.1 Z.13–15"],
     [OK, "Schuldknechtschaft abgeschafft; Rückführung der Verkauften", "S.1 Z.10–25"],
     [NO, "Schuldenerlass; Neuverteilung des Landes", ""],
     [OK, "Zeitliche Einordnung: um 594 v. Chr.; Bürgerkonflikt Arm gegen Reich", "S.1 Z.5; S.2 Z.10–14"],
-  ], 6, 3),
-  head("AFB III: Urteil (30 %)", "10 P"),
+  ], 12, 6),
+  head("AFB III: Urteil (30 %)", "20 P"),
   crit("Urteil unter Einbezug von Quelle und Kontext", [
     [HALF, "Kontext einbezogen (Bürgerkonflikt, Ausschluss von Frauen und Sklaven); Quellenbezug im Fazit gering", "S.2 Z.3–14, Z.24–S.3 Z.8"],
-  ], 2, 1),
+  ], 4, 2),
   crit("Begründetes Urteil zur Themenfrage", [
     [HALF, "Fazit: Reformen schufen „positive Ereignisse“; Bezug zur Themenfrage (Reformer im Zeichen der Gleichberechtigung) fehlt", "S.2 Z.24–S.3 Z.8"],
-  ], 2, 1),
+  ], 4, 2),
   crit("Mind. 3 ausgeführte Argumente", [
     [OK, "Pro: niemand wird mehr für Schulden versklavt, Bauern wird geholfen", "S.3 Z.1–3"],
     [OK, "Pro: Bürgerkrise beruhigt", "S.3 Z.4"],
     [HALF, "Contra: Frauen, Sklaven und Fremde ohne Wahlrecht (im Kontext genannt, nicht als Argument gewertet)", "S.2 Z.3–7"],
     [HALF, "Vergleich mit heute (Demokratie, gleiche Rechte), Urteil „würde heute nicht mehr funktionieren“", "S.2 Z.15–23; S.3 Z.5–8"],
     [NO, "Contra: Mitbestimmung nach Vermögen, Adel behält Einfluss", ""],
-  ], 6, 3),
+  ], 12, 6),
 ]);
 
 // ---------- Dokument ----------
@@ -268,7 +268,7 @@ const children = [
   p(t("Name: S7", { color: MUTED }), { after: 40 }),
   p([mk(OK), t(" erfüllt   ", { size: 18 }), mk(HALF), t(" teilweise   ", { size: 18 }), mk(NO), t(" fehlt   ", { size: 18 }), t("Fundstellen in grau: S. = Seite des Originals, Z. = Heftzeile. Das Punktefeld bleibt für deine Eintragung frei, der Vorschlag steht klein darunter.", { size: 16, color: MUTED })], { after: 80 }),
   ewh,
-  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 12/18 · AFB II 5/10 · AFB III 5/10 = ", { size: 20 }), t("22/38 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
+  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 12/18 · AFB II 10/20 · AFB III 10/20 = ", { size: 20 }), t("32/58 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
 ];
 
 const ONLY = process.env.EWH_ONLY === "1";

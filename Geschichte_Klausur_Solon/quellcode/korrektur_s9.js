@@ -178,33 +178,33 @@ const ewh = table(ew, [
     [OK, "Angemessenes Recht für alle (Z.8ff.): Z.9–10", "S.1 Z.20–21"],
     [OK, "Frieden / Schlichter (Z.10ff.): „Grenzstein zwischen die streitenden Parteien“, Z.10–12 (M1)", "S.1 Z.13–16"],
   ], 10, 9),
-  head("AFB II: Sach- und Problemanalyse (40 %)", "10 P"),
+  head("AFB II: Sach- und Problemanalyse (40 %)", "20 P"),
   crit("(D) Position des Verfassers, Richtigkeit, Absichten", [
     [OK, "Positive Selbstdarstellung: „sehr überzeugt“, erfüllte, was er versprochen hatte", "S.1 Z.8, Z.19–20"],
     [OK, "Hervorhebung gegenüber anderen: „kein anderer hätte es besser hinbekommen“ (Z.10–12)", "S.1 Z.9, Z.13–16"],
     [HALF, "Absicht: „vielleicht nur Macht gewinnen wollte“ (nur angedeutet)", "S.2 Z.4–5"],
     [HALF, "Kritische Betrachtung: „arrogant“, ohne Beleg und ohne Prüfung der Richtigkeit", "S.1 Z.27–S.2 Z.1"],
-  ], 4, 3),
+  ], 8, 6),
   crit("(A/B/C/F) Historischer Kontext", [
     [NO, "Timokratie / vier Vermögensklassen nicht genannt", ""],
     [NO, "Ämter nach Einkommen / Ernte nicht genannt", ""],
     [OK, "Schuldknechtschaft abgeschafft; Verkaufte zurückgeführt", "S.1 Z.10–12, Z.18–19"],
     [NO, "Neuverteilung des Landes, Adel und Mitbestimmung nicht genannt", ""],
     [OK, "Zeitliche Einordnung: 594 v. Chr., griechische Antike", "S.1 Z.1, Z.4"],
-  ], 6, 2),
-  head("AFB III: Urteil (30 %)", "10 P"),
+  ], 12, 4),
+  head("AFB III: Urteil (30 %)", "20 P"),
   crit("Urteil unter Einbezug von Quelle und Kontext", [
     [HALF, "Quelle einbezogen (Verweis auf oben), Kontext (Adel, Vermögensklassen, Ausgeschlossene) fehlt", "S.1 Z.22–28"],
-  ], 2, 1),
+  ], 4, 2),
   crit("Begründetes Urteil zur Themenfrage", [
     [HALF, "Eindeutiges Teilurteil, Begründung über Solons Art („arrogant“) statt über Gleichberechtigung", "S.2 Z.2–5, Z.8–11"],
-  ], 2, 1),
+  ], 4, 2),
   crit("Mind. 3 ausgeführte Argumente", [
     [OK, "Pro: Schuldknechtschaft abgeschafft, Versklavte befreit, Gutes für die Bürger", "S.1 Z.23–26"],
     [HALF, "Contra: arrogante Art, Macht gewinnen (persönliches, kein Sachargument)", "S.1 Z.27–S.2 Z.5"],
     [HALF, "Vergleich mit heute: Satz unklar", "S.2 Z.6–7"],
     [NO, "Contra: Mitbestimmung nach Vermögen, Ausschluss von Frauen, Sklaven, Metöken, Adel behält Einfluss", ""],
-  ], 6, 2),
+  ], 12, 4),
 ]);
 
 // ---------- Dokument ----------
@@ -242,7 +242,7 @@ const children = [
   p(t("Name: S9", { color: MUTED }), { after: 40 }),
   p([mk(OK), t(" erfüllt   ", { size: 18 }), mk(HALF), t(" teilweise   ", { size: 18 }), mk(NO), t(" fehlt   ", { size: 18 }), t("Fundstellen in grau: S. = Seite des Originals, Z. = Heftzeile. Das Punktefeld bleibt für deine Eintragung frei, der Vorschlag steht klein darunter.", { size: 16, color: MUTED })], { after: 80 }),
   ewh,
-  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 15/18 · AFB II 5/10 · AFB III 4/10 = ", { size: 20 }), t("24/38 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
+  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 15/18 · AFB II 10/20 · AFB III 8/20 = ", { size: 20 }), t("33/58 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
 ];
 
 const ONLY = process.env.EWH_ONLY === "1";

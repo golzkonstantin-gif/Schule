@@ -207,13 +207,13 @@ const ewh = table(ew, [
     [OK, "Angemessenes Recht für alle (Z.8ff.): „für jeden ein passendes Recht“ (Fn. 2: Z.7–8)", "S.2 Z.5–7"],
     [HALF, "Frieden / Konflikte gelöst (Z.10ff.): „das Volk aufhielt, bevor ein anderer …“ (vgl. Z.11), ohne Hinweis auf Schlichtung", "S.2 Z.19–21"],
   ], 10, 9),
-  head("AFB II: Sach- und Problemanalyse (40 %)", "10 P"),
+  head("AFB II: Sach- und Problemanalyse (40 %)", "20 P"),
   crit("(D) Position des Verfassers, Richtigkeit, Absichten", [
     [OK, "Selbstdarstellung: „sieht nur seine Erfolge“, Text aus seiner Sicht", "S.2 Z.13–15"],
     [OK, "Hervorhebung gegenüber anderen („bevor ein anderer alles …“)", "S.2 Z.19–21"],
     [OK, "Kritische Betrachtung: „In Wahrheit nicht so fair“, „erkennt die Ungleichheit nicht“, „in Frage setzen“", "S.2 Z.7–8, Z.13–15, Z.21"],
     [NO, "Absicht / Rechtfertigung nicht ausdrücklich benannt", ""],
-  ], 4, 3),
+  ], 8, 6),
   crit("(A/B/C/F) Historischer Kontext", [
     [HALF, "Timokratie: Rechte nach Besitz richtig, aber „Timokratie war ein Gesetz“ (Df)", "S.2 Z.3–5"],
     [OK, "Scheffel bestimmen den Platz: Geschworenengericht, Rat der 400, Archont, Areopag", "S.2 Z.9–12"],
@@ -221,14 +221,14 @@ const ewh = table(ew, [
     [OK, "Schuldknechtschaft aufgehoben, Schuldenerlass, Rückkauf von Sklaven", "S.1 Z.14–23; S.3 Z.5–6"],
     [NO, "Neuverteilung des Landes", ""],
     [OK, "Zeitliche Einordnung 594 v. Chr.; zusätzlich Drakon", "S.1 Z.2, Z.19–20; S.3 Z.3–4"],
-  ], 6, 5),
-  head("AFB III: Urteil (30 %)", "10 P"),
+  ], 12, 10),
+  head("AFB III: Urteil (30 %)", "20 P"),
   crit("Urteil unter Einbezug von Quelle und Kontext", [
     [OK, "Argumente stützen sich auf Quelle (Z.7–8, Z.11) und Kontext (Scheffel, Ämter, Theten)", "S.1 Z.12–S.3 Z.10"],
-  ], 2, 2),
+  ], 4, 4),
   crit("Begründetes Urteil zur Themenfrage", [
     [HALF, "Fazit nur allgemein („essentiell für unser heutiges Leben“, „einiges nicht richtig gemacht“); Gleichberechtigung wird nicht beantwortet", "S.3 Z.11–14"],
-  ], 2, 1),
+  ], 4, 2),
   crit("Mind. 3 ausgeführte Argumente", [
     [OK, "Pro: Schuldensteine entfernt, neue Chance, Gerechtigkeit", "S.1 Z.13–16"],
     [OK, "Pro: Versklavte freigekauft, Schuldknechtschaft beendet, neuer Weg", "S.1 Z.17–23, Z.27–S.2 Z.1"],
@@ -236,7 +236,7 @@ const ewh = table(ew, [
     [OK, "Contra: Text einseitig, Ungleichheit wird nicht erkannt", "S.2 Z.13–15"],
     [OK, "Contra: Theten haben nicht die gleichen Ämter wie die Ritter", "S.3 Z.7–10"],
     [NO, "Contra: Ausschluss von Frauen / Sklaven / Metöken", ""],
-  ], 6, 5),
+  ], 12, 10),
 ]);
 
 // ---------- Dokument ----------
@@ -276,7 +276,7 @@ const children = [
   p(t("Name: S5", { color: MUTED }), { after: 40 }),
   p([mk(OK), t(" erfüllt   ", { size: 18 }), mk(HALF), t(" teilweise   ", { size: 18 }), mk(NO), t(" fehlt   ", { size: 18 }), t("Fundstellen in grau: S. = Seite des Originals, Z. = Heftzeile. Das Punktefeld bleibt für deine Eintragung frei, der Vorschlag steht klein darunter.", { size: 16, color: MUTED })], { after: 80 }),
   ewh,
-  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 16/18 · AFB II 8/10 · AFB III 8/10 = ", { size: 20 }), t("32/38 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
+  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 16/18 · AFB II 16/20 · AFB III 16/20 = ", { size: 20 }), t("48/58 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
 ];
 
 const ONLY = process.env.EWH_ONLY === "1";
