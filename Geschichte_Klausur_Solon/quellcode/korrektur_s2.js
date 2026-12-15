@@ -283,12 +283,14 @@ const children = [
   p(t("Sprachverwendung: siehe Auswertung der Korrekturzeichen. Ein Punktabzug dafür ist nicht berechnet.", { size: 16, color: MUTED }), { after: 0 }),
 ];
 
+const ONLY = process.env.EWH_ONLY === "1";
+if (ONLY) { const i = children.map(c => c instanceof Paragraph && c.options && 0).length; }
 const doc = new Document({
   styles: { default: { document: { run: { font: "Calibri", size: 20 } } } },
   sections: [{
     properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 700, bottom: 700, left: 850, right: 850 } } },
     footers: { default: new Footer({ children: [p([t("Arbeit S2 · Solon, Fragment 36 · Seite ", { size: 16, color: MUTED }), new TextRun({ children: [PageNumber.CURRENT], size: 16, color: MUTED, font: "Calibri" })], { align: AlignmentType.CENTER, after: 0 })] }) },
-    children,
+    children: ONLY ? children.slice(children.length - 7) : children,
   }],
 });
-Packer.toBuffer(doc).then(buf => { fs.writeFileSync(path.join(OUT, "Korrektur_S2_Solon.docx"), buf); console.log("ok", JSON.stringify(counts), sumF, sumS); });
+Packer.toBuffer(doc).then(buf => { fs.writeFileSync(path.join(OUT, ONLY ? "EWH_S2_Solon.docx" : "Korrektur_S2_Solon.docx"), buf); console.log("ok", JSON.stringify(counts), sumF, sumS); });
