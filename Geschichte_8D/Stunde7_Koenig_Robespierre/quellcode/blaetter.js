@@ -38,18 +38,18 @@ const sym = { "H": "2E9E6B", "E": ACC, "H/E": "B7791F" };
     z.push(p(t(loes ? "Lösung (Lehrkraft): Die Lückenwörter stehen fett und grün." : "Höre zu und trage in jede Lücke das passende Wort ein. Jedes Wort aus dem Kasten wird gebraucht.", { size: 19, color: MUTED }), { after: 70 }));
     if (!loes) {
       const alle = [...D.woerter].sort((a, b) => a.localeCompare(b, "de"));
-      while (alle.length % 5) alle.push("");
-      const cw = W / 5, rows = [];
-      for (let i = 0; i < alle.length; i += 5) rows.push(alle.slice(i, i + 5).map((w) => cell(p(t(w, { size: 24, bold: true, color: NAVY }), { align: AlignmentType.CENTER, after: 0 }), cw, { fill: L1, b: { top: nb, bottom: nb, left: nb, right: nb }, m: 50 })));
+      while (alle.length % 6) alle.push("");
+      const cw = W / 6, rows = [];
+      for (let i = 0; i < alle.length; i += 6) rows.push(alle.slice(i, i + 6).map((w) => cell(p(t(w, { size: 19, bold: true, color: NAVY }), { align: AlignmentType.CENTER, after: 0 }), cw, { fill: L1, b: { top: nb, bottom: nb, left: nb, right: nb }, m: 50 })));
       z.push(p(t("Wörter zur Auswahl (jedes Wort passt genau einmal, „Abgeordneten“ brauchst du zweimal)", { bold: true, size: 20, color: ACC }), { after: 30, keepNext: true }));
-      z.push(table(Array(5).fill(cw), rows));
+      z.push(table(Array(6).fill(cw), rows));
       z.push(p(t("", { size: 8 }), { after: 60 }));
     }
     D.gruppen.forEach(([i0, i1], k) => {
       const [n, tit] = D.vorlese[k];
-      z.push(table([W], [[cell(p([t("Abschnitt " + n + "  ", { font: "Cambria", bold: true, size: 23, color: "FFFFFF" }), t(tit, { bold: true, size: 21, color: "FFFFFF" })], { after: 0 }), W, { fill: NAVY, b: NB, m: 55 })]]));
-      const body = D.zs.slice(i0, i1).map(([dat, satz], j, arr) => p([t(dat + "  ", { bold: true, size: 24, color: ACC }), ...runsFor(satz, loes)], { align: AlignmentType.BOTH, line: 330, after: j < arr.length - 1 ? 60 : 0 }));
-      z.push(table([W], [[cell(body, W, { fill: L1, b: { top: nb, bottom: nb, right: nb, left: sd(ACC, 24) }, m: 100 })]]));
+      z.push(table([W], [[cell(p([t("Abschnitt " + n + "  ", { font: "Cambria", bold: true, size: 23, color: "FFFFFF" }), t(tit, { bold: true, size: 21, color: "FFFFFF" })], { after: 0 }), W, { fill: NAVY, b: NB, m: 40 })]]));
+      const body = D.zs.slice(i0, i1).map(([dat, satz], j, arr) => p([t(dat + "  ", { bold: true, size: 22, color: ACC }), ...runsFor(satz, loes)], { align: AlignmentType.BOTH, line: 300, after: j < arr.length - 1 ? 60 : 0 }));
+      z.push(table([W], [[cell(body, W, { fill: L1, b: { top: nb, bottom: nb, right: nb, left: sd(ACC, 24) }, m: 70 })]]));
       z.push(p(t("", { size: 6 }), { after: 40 }));
     });
     await save((loes ? "Loesung_Zeitstrahl_Stunde7_" : "Zeitstrahl_Stunde7_") + KL + ".docx", z, "Zeitstrahl");

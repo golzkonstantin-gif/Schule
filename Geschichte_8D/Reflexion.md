@@ -190,3 +190,4 @@
 
 ### Stunde 7 (8D, 16.12.): Planung nach Rückmeldung der 8C
 - Material: `Geschichte_8D/Stunde7_Koenig_Robespierre/` (18 Folien, Vorlesetext in fünf Abschnitten, Zeitstrahl-Lückentext mit zehn Sätzen, Schnipsel nur mit Satzanfängen, Brief mit präzisen Operatoren, Erwartungshorizont, Druckpakete). Änderungen gegenüber der 8C: Terror ausführlich und an den Menschenrechten gemessen, kein Unterstreichen, nur Formulierungen als Hilfe. Zeit: 3 + 15 + 4 + 17 + 6 Minuten. Rückmeldung zur Stunde folgt.
+- Nachbesserung (Stunde 7, 8D, vor dem 16.12.): Rückmeldung der Lehrkraft: Jakobiner noch zu wenig im Text, mehr Details dazu, warum der König hingerichtet wurde (Verrat). Vorlesetext erweitert (Flucht 1791, geheime Briefe, Verratsanklage, knappe Abstimmung; Jakobiner als Club, Robespierre, Machtübernahme Juni 1793). Lückentext auf zwölf Sätze mit neuen Lücken (Briefe, Verrats, Jakobiner). Kontrolle auf sechs Folien; Zeit: 3 + 16 + 4 + 16 + 6 Minuten, 19 Folien.
