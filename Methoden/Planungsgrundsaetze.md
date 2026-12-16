@@ -31,7 +31,7 @@ Gilt für alle Oberstufenklassen.
 ## Aufgaben und Arbeitsaufträge
 
 - **Aufgaben ohne Dopplungen:** Jede Aufgabe hat eine eigene Denkleistung (finden – ordnen – bewerten – übertragen). Was schon gefragt wurde, wird weiterverarbeitet, nicht erneut abgefragt. *(D11, Kafka-Appell)*
-- **Keine organisatorischen Floskeln – Fokus auf Aufgaben (alle Klassen, 16.12., Lehrkraft):** keine Sozial-/Arbeitsform-Hinweise („allein, im Heft“), kein „Fertig? Stift hinlegen“, keine Ansagen wie „Stifte liegen“ – weder auf Arbeitsblättern noch auf Folien noch im Tafelskript. Aufgabe = Nummer, Operator, Auftrag. *(ersetzt: Keine Klammerzusätze hinter Aufgaben, D11, 11.11.)*
+- **Keine organisatorischen Floskeln – Fokus auf Aufgaben (alle Klassen, 16.12., Lehrkraft):** keine Sozial-/Arbeitsform-Hinweise („allein, im Heft“), kein „Fertig? Stift hinlegen“, keine Ansagen wie „Stifte liegen“ – weder auf Arbeitsblättern noch auf Folien noch im Tafelskript. Aufgabe = Nummer, Operator, Auftrag. Zeitangaben auf den Aufgabenfolien bleiben. *(ersetzt: Keine Klammerzusätze hinter Aufgaben, D11, 11.11.)*
 - **Arbeitsblätter mit Aufträgen nur mit Schreiblinien;** sonst möglichst nur Text. *(D11)*
 - **Rollenspiele kriteriengeleitet:** klarer Auftrag, Kriterien für die Szene, dieselben Kriterien als Beobachtungsbogen. Ohne Unterbrechung spielen, danach auswerten. *(D11, Kommunikationsstörungen)*
 - **„Fragen an den Text“ gelenkt:** feste Anzahl, mindestens eine je Abschnitt, Muster mit Frageanfängen (Warum, Welche, Wodurch …). Überschriften im Text als Aussagen, nicht als Fragen – sonst werden sie abgeschrieben. *(D11, 6.12.)*
