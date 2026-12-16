@@ -66,3 +66,6 @@ Gilt für alle Oberstufenklassen.
 - **Gesamtnote aus Inhalt und Sprache** im Verhältnis 2 : 1 (bisher 20 + 10 Punkte); Sprache = Rechtschreibung, Grammatik, Zeichensetzung. *(D11; für alle freigegeben 6.12.)*
 - **Rechtschreibung:** Fehlertexte statt langer Diktate (Lehrkraft macht den ersten Satz laut denkend vor); bei Schreibaufgaben eine Schreibhilfe mit inhaltsunabhängigen Satzmustern zu den Fehlerquellen. *(D11)*
 - **Keine Hausaufgaben.** Was nicht fertig wird, wird in der nächsten Stunde nachgeholt. *(D11; für alle freigegeben 6.12.)*
+
+## Gestaltung von Material
+- **Abwechslungsreich und thematisch (D11, 16.12., Lehrkraft):** Arbeitsblätter nicht immer im gleichen Layout; Gestaltung aus dem Thema ableiten (Farben, Kopf, Bild der Originalquelle). Grundregeln (Schriften, Blocksatz, Zeilennummern, Lesbarkeit) bleiben.
