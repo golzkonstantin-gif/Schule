@@ -261,6 +261,7 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 - **Quelle:** Schleiermacher, „Die Weihnachtsfeier“ (Halle 1806), S. 3–7, gekürzt (Sofie/Anton-Passage) → `Kohlhaas/Weihnachten_1800/Quelle_Schleiermacher_1806`.
 - **Aufgaben (Entscheidung der Lehrkraft):** A1 Merkmale herausarbeiten **ohne Zeilenangaben**; A2 **ohne vorgegebene These**, Operator angepasst (einordnen in den Kontext des Bürgertums); **kein Zusatz**.
 - **Kein Operator-Klären** (Operatoren bekannt); **keine Sicherung an der Tafel** (dauert zu lange) – stattdessen Stichproben und Lösungsfolie.
+- A2-Operator: **„Ordne die Merkmale in den historischen Zusammenhang des Bildungsbürgertums um 1800 ein.“** Lesen: **gemeinsam („wir lesen“)**.
 
 ## Hospitationsfeedback (gesammelt)
 
