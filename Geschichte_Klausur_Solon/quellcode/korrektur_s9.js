@@ -162,7 +162,7 @@ const ewh = table(ew, [
   crit("(A) Inhaltlicher Bezugsrahmen / Themenfrage", [
     [OK, "Themenfrage benannt: „ob Solon ein Reformer im Zeichen der Gleichberechtigung sei“", "S.1 Z.6–7"],
     [OK, "Aufsatz greift sie im Fazit wieder auf („trifft die Themenfrage nur zum Teil zu“)", "S.2 Z.8–11"],
-  ], 2, 2),
+  ], 2, "2"),
   crit("(B) Formale Merkmale (TATTEA)", [
     [OK, "Titel: Fragment 36 (nach West), V. 1–27", "S.1 Z.2–3"],
     [OK, "Autor: Solon", "S.1 Z.1"],
@@ -170,41 +170,41 @@ const ewh = table(ew, [
     [HALF, "Textsorte: „Gedicht aus der griechischen Antike“ (Elegie / subjektive Quelle fehlt)", "S.1 Z.4"],
     [OK, "Entstehung: 594 v. Chr.", "S.1 Z.1"],
     [NO, "Adressat nicht genannt", ""],
-  ], 6, 4),
+  ], 6, "4"),
   crit("(C) Inhalt der Quelle (mit Belegen)", [
     [OK, "Schulden erlassen (Z.2): „Schuldsteine entfernt“, Z.2", "S.1 Z.17"],
     [OK, "Rückführung von Sklaven (Z.4): Z.3–6 bzw. Z.3", "S.1 Z.10–12, Z.18"],
     [OK, "Abschaffung der Schuldknechtschaft (Z.5f.): Z.6", "S.1 Z.19"],
     [OK, "Angemessenes Recht für alle (Z.8ff.): Z.9–10", "S.1 Z.20–21"],
     [OK, "Frieden / Schlichter (Z.10ff.): „Grenzstein zwischen die streitenden Parteien“, Z.10–12 (M1)", "S.1 Z.13–16"],
-  ], 10, 9),
-  head("AFB II: Sach- und Problemanalyse (40 %)", "20 P"),
+  ], 10, "6"),
+  head("AFB II: Sach- und Problemanalyse (40 %)", "10 P"),
   crit("(D) Position des Verfassers, Richtigkeit, Absichten", [
     [OK, "Positive Selbstdarstellung: „sehr überzeugt“, erfüllte, was er versprochen hatte", "S.1 Z.8, Z.19–20"],
     [OK, "Hervorhebung gegenüber anderen: „kein anderer hätte es besser hinbekommen“ (Z.10–12)", "S.1 Z.9, Z.13–16"],
     [HALF, "Absicht: „vielleicht nur Macht gewinnen wollte“ (nur angedeutet)", "S.2 Z.4–5"],
     [HALF, "Kritische Betrachtung: „arrogant“, ohne Beleg und ohne Prüfung der Richtigkeit", "S.1 Z.27–S.2 Z.1"],
-  ], 8, 6),
+  ], 4, "0"),
   crit("(A/B/C/F) Historischer Kontext", [
     [NO, "Timokratie / vier Vermögensklassen nicht genannt", ""],
     [NO, "Ämter nach Einkommen / Ernte nicht genannt", ""],
     [OK, "Schuldknechtschaft abgeschafft; Verkaufte zurückgeführt", "S.1 Z.10–12, Z.18–19"],
     [NO, "Neuverteilung des Landes, Adel und Mitbestimmung nicht genannt", ""],
     [OK, "Zeitliche Einordnung: 594 v. Chr., griechische Antike", "S.1 Z.1, Z.4"],
-  ], 12, 4),
-  head("AFB III: Urteil (30 %)", "20 P"),
+  ], 6, "0"),
+  head("AFB III: Urteil (30 %)", "10 P"),
   crit("Urteil unter Einbezug von Quelle und Kontext", [
     [HALF, "Quelle einbezogen (Verweis auf oben), Kontext (Adel, Vermögensklassen, Ausgeschlossene) fehlt", "S.1 Z.22–28"],
-  ], 4, 2),
+  ], 2, "1"),
   crit("Begründetes Urteil zur Themenfrage", [
     [HALF, "Eindeutiges Teilurteil, Begründung über Solons Art („arrogant“) statt über Gleichberechtigung", "S.2 Z.2–5, Z.8–11"],
-  ], 4, 2),
+  ], 2, "1"),
   crit("Mind. 3 ausgeführte Argumente", [
     [OK, "Pro: Schuldknechtschaft abgeschafft, Versklavte befreit, Gutes für die Bürger", "S.1 Z.23–26"],
     [HALF, "Contra: arrogante Art, Macht gewinnen (persönliches, kein Sachargument)", "S.1 Z.27–S.2 Z.5"],
     [HALF, "Vergleich mit heute: Satz unklar", "S.2 Z.6–7"],
     [NO, "Contra: Mitbestimmung nach Vermögen, Ausschluss von Frauen, Sklaven, Metöken, Adel behält Einfluss", ""],
-  ], 12, 4),
+  ], 6, "1"),
 ]);
 
 // ---------- Dokument ----------
@@ -240,9 +240,9 @@ const children = [
   kicker("Erwartungshorizont"),
   h1("Ausgefüllter EWH (Punkte zum Eintragen)"),
   p(t("Name: S9", { color: MUTED }), { after: 40 }),
-  p([mk(OK), t(" erfüllt   ", { size: 18 }), mk(HALF), t(" teilweise   ", { size: 18 }), mk(NO), t(" fehlt   ", { size: 18 }), t("Fundstellen in grau: S. = Seite des Originals, Z. = Heftzeile. Das Punktefeld bleibt für deine Eintragung frei, der Vorschlag steht klein darunter.", { size: 16, color: MUTED })], { after: 80 }),
+  p([mk(OK), t(" erfüllt   ", { size: 18 }), mk(HALF), t(" teilweise   ", { size: 18 }), mk(NO), t(" fehlt   ", { size: 18 }), t("Fundstellen in grau: S. = Seite des Originals, Z. = Heftzeile. Das Punktefeld bleibt für deine Eintragung frei, der Vorschlag steht klein darunter. Vorschläge nach Regel der Kollegin: nur Erklärtes zählt.", { size: 16, color: MUTED })], { after: 80 }),
   ewh,
-  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 15/18 · AFB II 10/20 · AFB III 8/20 = ", { size: 20 }), t("33/58 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
+  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 12/18 · AFB II 0/10 · AFB III 3/10 = ", { size: 20 }), t("15/38 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
 ];
 
 const ONLY = process.env.EWH_ONLY === "1";

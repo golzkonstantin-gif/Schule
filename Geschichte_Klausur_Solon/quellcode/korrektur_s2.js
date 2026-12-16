@@ -194,7 +194,7 @@ const ewh = table(ew, [
   crit("(A) Inhaltlicher Bezugsrahmen / Themenfrage", [
     [OK, "Themenfrage benannt: „Solon – ein Reformer im Zeichen der Gleichberechtigung?“", "S.1 Z.3–5"],
     [OK, "Krisen in Athen als Rahmen; Aufsatz bleibt bei der Frage", "S.1 Z.1–3; S.2"],
-  ], 2, 2),
+  ], 2, "2"),
   crit("(B) Formale Merkmale (TATTEA)", [
     [OK, "Titel: Fragment 36 (nach der Zählung von West)", "S.1 Z.9–10"],
     [OK, "Autor: Solon", "S.1 Z.6, Z.10"],
@@ -202,21 +202,21 @@ const ewh = table(ew, [
     [HALF, "Textsorte: politische Elegie / Gedicht; „subjektive Quelle“ fehlt", "S.1 Z.5–6"],
     [OK, "Entstehung: 594 v. Chr., Ort Athen", "S.1 Z.7–8, Z.11"],
     [HALF, "Adressat: „gebildete und historisch interessierte Leser“ (erwartet: Nachwelt)", "S.1 Z.11–12"],
-  ], 6, 5),
+  ], 6, "5"),
   crit("(C) Inhalt der Quelle (mit Belegen)", [
     [NO, "Schulden erlassen (Z.2): nicht genannt („freigekauft“ ist kein Schuldenerlass)", "S.2 Z.2–3"],
     [OK, "Rückführung von Sklaven (Z.4): Z.3 und Z.4–5", "S.1 Z.14–17"],
     [HALF, "Abschaffung der Schuldknechtschaft (Z.5f.): „beenden konnte“ ohne Beleg; Zitat „Zuvor war sie versklavt …“ ohne Zeile", "S.2 Z.1; S.1 Z.26–31"],
     [OK, "Angemessenes Recht für alle (Z.8ff.): gleiche Gesetze, Recht und Gewalt (Z.6–9)", "S.1 Z.18–20"],
     [OK, "Frieden / Schlichter (Z.10ff.): Z.11, „Grenzstein“ Z.12; Bürgerkrieg verhindert", "S.1 Z.21–24; S.2 Z.8–9"],
-  ], 10, 7),
-  head("AFB II: Sach- und Problemanalyse (40 %)", "20 P"),
+  ], 10, "6,5"),
+  head("AFB II: Sach- und Problemanalyse (40 %)", "10 P"),
   crit("(D) Position des Verfassers, Richtigkeit, Absichten", [
     [OK, "Positive Selbstdarstellung: „der einzige“, „nur er … kein anderer“", "S.1 Z.13–14, Z.32"],
     [OK, "Hervorhebung gegenüber anderen Machthabern (Z.10–12)", "S.1 Z.32"],
     [NO, "Kritische Betrachtung der Richtigkeit (subjektive Quelle)", ""],
     [NO, "Rechtfertigung seines Handelns; Absicht wird nicht ausdrücklich benannt", ""],
-  ], 8, 4),
+  ], 4, "1"),
   crit("(A/B/C/F) Historischer Kontext", [
     [OK, "Timokratie: wer mehr Geld/Besitz hat, darf mehr", "S.2 Z.3–7"],
     [HALF, "Vier Klassen genannt, aber „Staatsklassen“; Kriterium Ernte/Steuer fehlt", "S.3 Z.1–2"],
@@ -225,21 +225,21 @@ const ewh = table(ew, [
     [NO, "Schuldenerlass; Neuverteilung des Landes", ""],
     [OK, "Zeitliche Einordnung ca. 594 v. Chr.", "S.1 Z.7"],
     [HALF, "Zusätzlich: Archont/Areopag (S.3 Z.3–4), Krise/Bürgerkrieg (S.2 Z.7–9)", ""],
-  ], 12, 8),
-  head("AFB III: Urteil (30 %)", "20 P"),
+  ], 6, "4"),
+  head("AFB III: Urteil (30 %)", "10 P"),
   crit("Urteil unter Einbezug von Quelle und Kontext", [
     [HALF, "Kontext einbezogen (Timokratie, Frauen, heute); Quellenbezug im Urteil dünn", "S.2 Z.16–31"],
-  ], 4, 2),
+  ], 2, "1,5"),
   crit("Begründetes Urteil zur Themenfrage", [
     [HALF, "Nur implizit („Krise nicht lösen, aber entschärfen“; Gesetze nur für Adel und Bauern). Kein ausdrückliches Fazit zur Themenfrage.", "S.2 Z.16–19, Z.22–25"],
-  ], 4, 2),
+  ], 2, "0,5"),
   crit("Mind. 3 ausgeführte Argumente", [
     [OK, "Pro: Bauern erhalten mehr Rechte / Macht; Schuldknechtschaft beendet", "S.2 Z.1–3, Z.9–10, Z.19–20"],
     [OK, "Contra: Frauen ausgeschlossen (mit Vergleich zu heute: Wahlrecht)", "S.2 Z.10–13, Z.22–25, Z.29–31"],
     [OK, "Contra: Mitbestimmung nach Vermögen (auch heute: Macht, aber nicht mehr Rechte)", "S.2 Z.4–7, Z.25–28"],
     [HALF, "Contra: nur manche Bürger können Archont werden (Vorrechte, ungenau)", "S.3 Z.3–5"],
     [NO, "Pro: Gesetze für Mächtige und Schwache (nur im Inhalt, nicht im Urteil genutzt)", ""],
-  ], 12, 10),
+  ], 6, "5"),
 ]);
 
 // ---------- Dokument ----------
@@ -277,9 +277,9 @@ const children = [
   kicker("Erwartungshorizont"),
   h1("Ausgefüllter EWH (Punkte zum Eintragen)"),
   p(t("Name: S2", { color: MUTED }), { after: 40 }),
-  p([mk(OK), t(" erfüllt   ", { size: 18 }), mk(HALF), t(" teilweise   ", { size: 18 }), mk(NO), t(" fehlt   ", { size: 18 }), t("Fundstellen in grau: S. = Seite des Originals, Z. = Heftzeile. Das Punktefeld bleibt für deine Eintragung frei, der Vorschlag steht klein darunter.", { size: 16, color: MUTED })], { after: 80 }),
+  p([mk(OK), t(" erfüllt   ", { size: 18 }), mk(HALF), t(" teilweise   ", { size: 18 }), mk(NO), t(" fehlt   ", { size: 18 }), t("Fundstellen in grau: S. = Seite des Originals, Z. = Heftzeile. Das Punktefeld bleibt für deine Eintragung frei, der Vorschlag steht klein darunter. Vorschläge nach Regel der Kollegin: nur Erklärtes zählt.", { size: 16, color: MUTED })], { after: 80 }),
   ewh,
-  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 14/18 · AFB II 12/20 · AFB III 14/20 = ", { size: 20 }), t("40/58 P", { bold: true, size: 22 })], { before: 100, after: 40 }),
+  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 13/18 · AFB II 5/10 · AFB III 7/10 = ", { size: 20 }), t("25/38 P", { bold: true, size: 22 })], { before: 100, after: 40 }),
   p(t("Sprachverwendung: siehe Auswertung der Korrekturzeichen. Ein Punktabzug dafür ist nicht berechnet.", { size: 16, color: MUTED }), { after: 0 }),
 ];
 

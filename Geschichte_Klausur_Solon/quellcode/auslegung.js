@@ -7,34 +7,31 @@ const cell=(t,w,o={})=>new TableCell({width:{size:w,type:WidthType.DXA},borders:
 const W=[1750,2650,3300,1500];
 const hd=(t)=>new TableRow({children:t.map((x,i)=>cell(x,W[i],{bold:true,color:NAVY}))});
 const rows=[
-["(A) Themenfrage\n2 P","Themenfrage steht in Einleitung und wird im Urteil aufgegriffen","1 P Einleitung, 1 P Bezug im Urteil. Steht sie nur im Urteil: 1 P.","Beide Stellen zählen getrennt."],
-["(B) TATTEA\n6 × 1 P","Merkmal genannt, aber unvollständig","Voll = 1, teilweise = 0,5, falsch oder fehlt = 0. Summe aufrunden.","Titel: „Fragment 36“ = voll, nur Quellenname = halb."],
-["","Textsorte","„Gedicht“ oder „Elegie“ ohne „politisch / subjektiv“ = 0,5. „Erzählung“, „informierender Text“ = 0.","Falsche Textsorte gibt keinen Punkt."],
-["","Adressat","Nachwelt / heutige Leser = 1. „Gebildete / adlige Leser“ = 0,5.","Zeitgenossen nur teilweise."],
-["(C) Inhalt\n5 × 2 P","Aspekt genannt","Mit Zeilenangabe oder Zitat = 2. Ohne Beleg = 1. Fehlt = 0.","Paraphrase mit richtiger Zeile = Zitat."],
+["(A) Themenfrage\n2 P","Themenfrage steht in der Einleitung und wird im Urteil aufgegriffen","1 P Einleitung, 1 P Bezug im Urteil. Steht sie nur im Urteil: 1 P.","Beide Stellen zählen getrennt."],
+["(B) TATTEA\n6 × 1 P","Merkmal genannt, aber unvollständig","Voll = 1. Teilweise, falsch oder fehlt = 0.","Titel „Fragment 36“ = 1, nur Quellenname = 0."],
+["","Textsorte","„Politisches Gedicht / Elegie“ oder „subjektive Quelle“ = 1. „Gedicht“ allein, „Erzählung“, „informierender Text“ = 0.","Falsche Textsorte gibt keinen Punkt."],
+["","Adressat","Nachwelt / spätere Leser = 1. „Gebildete / adlige Leser“ = 0.","Zeitgenossen zählen nicht."],
+["(C) Inhalt\n5 × 2 P","Aspekt mit Beleg und Erklärung","1 P Beleg (Zeile oder Zitat) + 1 P Erklärung in eigenen Worten (Bedeutung, Grund oder Folge). Aspekt fehlt = 0.","Was sich selbst erklärt, zählt."],
+["","Nur Zitat oder Umschreibung","Zitat ohne Erklärung = 1. Umschreibung nah am Wortlaut ohne Erklärung = Beleg 1 + 0,5.","Abschreiben gibt keinen Erklärungspunkt."],
 ["","Zeilenangabe ungenau","Bis ± 2 Zeilen gilt der Beleg als erbracht.","Handschrift, Zählweise."],
-["","Frieden / Schlichter (Z.10ff.)","Inhalt richtig, Zeile abweichend = 2. Fehlt der Aspekt = 0.","Bild „Grenzstein“ ist kein Muss."],
-["(D) Verfasser\n4 × 2 P","Absicht","Absicht des Verfassers = 2. Nur Absicht der Reformen („Volk zufrieden stellen“) = 1.","Verfasser ≠ Reformen."],
-["","Selbstdarstellung / Hervorhebung (Z.10)","Je Aspekt 2, wenn mit Textstelle belegt, sonst 1.","Hervorhebung ist ein eigener Aspekt."],
-["","Kritische Betrachtung","Richtigkeit oder Subjektivität der Quelle geprüft = 2. Nur Behauptung („arrogant“) = 1.","Beleg nötig."],
-["Kontext\n6 × 2 P","Timokratie","Benannt und erklärt = 2. Nur benannt = 1. Erklärt ohne Begriff = 1.","„Timokratie“ ist Fachbegriff."],
-["","Vermögensklassen","Alle vier benannt = 2. Genannt („vier Klassen“) = 1. Nur Teile (z. B. nur Fünfhundertscheffler) = 1.","Namen: Pentakosiomedimnoi, Hippeis, Zeugiten, Theten."],
-["","Fachbegriff falsch, Inhalt richtig","Inhalt zählt voll. Fehler wird als Fs markiert, kein Inhaltsabzug.","Z. B. „Steuerklassen“, „Hopliten“, „herrschte“."],
-["","Ämter, Ernte, Land, Schuldenerlass","Je Aspekt 2 (genannt und erklärt) oder 1 (genannt).","Ernte-Staffel, Land und Schuldenerlass einzeln."],
-["Urteil\n4 + 4 P","Quelle + Kontext","Beide genutzt = 4. Nur eines = 2.","Quelle allein reicht nicht."],
-["","Begründetes Urteil","Eindeutig und begründet = 4. Teilurteil („teilweise“) ist gleichwertig, wenn begründet. Widerspruch im Fazit = höchstens 2.","Kein Pluspunkt für eine Seite."],
-["Argumente\n3 × 4 P","Ausgeführtes Argument","Behauptung + Begründung + Beleg/Beispiel = 4. Ohne Beleg = 3. Nur Behauptung = 1 bis 2.","Beleg: Quelle oder Kontext."],
-["","Persönliche Eigenschaften","„Solon ist arrogant“ zählt höchstens 1, wenn kein Bezug zur Gleichberechtigung hergestellt wird.","Themenbezug nötig."],
-["","Pro / Contra, Wiederholung","Für 12 P mindestens ein Pro und ein Contra. Wiederholte Argumente zählen einmal. Vergleich mit heute zählt, wenn er Gleichberechtigung betrifft.","Ohne beide Seiten höchstens 8 P."],
+["(D) Absichten\n4 P","Absicht des Textes","Je ausdrücklich erklärte Absicht 1 P: sich rechtfertigen, den Leser überzeugen, sich der Taten rühmen, Kritik ausblenden. Nur angedeutet = 0,5.","Absicht des Verfassers, nicht der Reformen."],
+["","Haltung statt Absicht","„Solon ist überzeugt“, „arrogant“, „Absicht der Reformen (Volk zufrieden stellen)“ = 0.","Beschreiben ist keine Absichtsanalyse."],
+["Kontext\n6 P","Timokratie als System","Nur gewertet, wenn erklärt wird, wie Vermögen die Rechte bestimmt: Timokratie 2, Vermögensklassen 1,5 (alle vier benannt; Teile 0,5), Ämter und Rechte je Klasse 1,5, zeitliche Einordnung / Krise 1.","Einzelfakten ohne System = 0."],
+["","Nicht gewertet","Schuldenerlass und Rückkauf von Sklaven (kursiv im EWH) zählen im Kontext nicht.","Wurde nicht unterrichtet."],
+["","Fachbegriff falsch, Inhalt richtig","Inhalt zählt. Fehler wird als Fs markiert, kein Inhaltsabzug.","Z. B. „Steuerklassen“, „Hopliten“."],
+["Urteil\n2 + 2 P","Quelle + Kontext","Beide im Urteil erklärt genutzt = 2. Nur eines = 1.","Quelle allein reicht nicht."],
+["","Begründetes Urteil","Eindeutig, begründet, auf die Themenfrage bezogen = 2. Teilurteil („teilweise“) gleichwertig, wenn begründet. Kein Bezug zur Themenfrage oder Widerspruch = 1.","Kein Pluspunkt für eine Seite."],
+["Argumente\n3 × 2 P","Ausgeführtes Argument","2 P: Behauptung + Begründung + Bezug zur Gleichberechtigung (mit Beleg). Nur genannt = 1. Ohne Bezug zur Gleichberechtigung (z. B. „Solon ist arrogant“) = 0.","Genannt heißt nicht ausgeführt."],
+["","Pro / Contra, Wiederholung","Für 6 P mindestens ein Pro und ein Contra. Ohne beide Seiten höchstens 4 P. Wiederholte Argumente zählen einmal. Vergleich mit heute zählt, wenn er Gleichberechtigung betrifft.","Bezug zur Themenfrage nötig."],
 ];
 const tbl=new Table({width:{size:9200,type:WidthType.DXA},columnWidths:W,rows:[hd(["Kriterium","Fall","Entscheidung (Vorschlag)","Hinweis"]),...rows.map(r=>new TableRow({children:r.map((x,i)=>cell(x,W[i],{bold:i==0}))}))]});
 const H=(t,s)=>new Paragraph({spacing:{before:s||160,after:70},children:[run(t,{bold:true,size:24,color:NAVY})]});
 const doc=new Document({sections:[{properties:{page:{size:{width:11906,height:16838},margin:{top:700,bottom:650,left:1100,right:1100}}},children:[
  new Paragraph({children:[run("Geschichte · Klausur Solon, Fragment 36",{size:17,color:MUTED})]}),
  new Paragraph({spacing:{after:60},children:[new TextRun({text:"Auslegung des EWH: Entscheidungen für alle Arbeiten",bold:true,size:34,font:"Cambria",color:NAVY})]}),
- new Paragraph({spacing:{after:80},children:[run("Vorschläge, die du vorab festlegst und dann bei jeder Arbeit gleich anwendest. Punkte: AFB I 18, AFB II 20, AFB III 20, zusammen 58.",{size:19})]}),
+ new Paragraph({spacing:{after:80},children:[run("Vorschläge, die du vorab festlegst und dann bei jeder Arbeit gleich anwendest. Punkte: AFB I 18, AFB II 10, AFB III 10, zusammen 38. Grundsatz (Regel der Parallelklasse): Punkte gibt es nur für das, was sich ohne Nachfrage selbst erklärt. Genannte Begriffe, Zitate und Behauptungen ohne Erklärung zählen 0.",{size:19})]}),
  tbl,
  H("Allgemeine Entscheidungen"),
- ...["Teilpunkte: nur ganze oder halbe Punkte. Gesamt je Kriterium aufrunden.","Sprache: im EWH gibt es keinen Sprachabzug. Entscheide, ob die Sprache getrennt (Teilnote oder Abzug nach Fachvorgabe) einfließt, und wende das bei allen an.","Doppelungen: Was zweimal geschrieben steht, zählt nur einmal.","Unleserliche Stellen: im Zweifel zugunsten der Schülerin oder des Schülers, aber nicht als Fehler zählen.","Dokumentation: Jede Abweichung von dieser Liste kurz am Rand vermerken, damit die Note erklärbar bleibt."].map(t=>new Paragraph({spacing:{after:40},indent:{left:280,hanging:200},children:[run("•  "+t)]}))
+ ...["Teilpunkte: Halbpunkte je Kriterium erlaubt, die Summe je AFB wird abgerundet.","Sprache: im EWH gibt es keinen Sprachabzug. Entscheide, ob die Sprache getrennt (Teilnote oder Abzug nach Fachvorgabe) einfließt, und wende das bei allen an.","Doppelungen: Was zweimal geschrieben steht, zählt nur einmal.","Unleserliche Stellen: im Zweifel zugunsten der Schülerin oder des Schülers, aber nicht als Fehler zählen.","Dokumentation: Jede Abweichung von dieser Liste kurz am Rand vermerken, damit die Note erklärbar bleibt."].map(t=>new Paragraph({spacing:{after:40},indent:{left:280,hanging:200},children:[run("•  "+t)]}))
 ]}]});
 Packer.toBuffer(doc).then(x=>{fs.writeFileSync("Auslegung_EWH.docx",x);console.log("ok")});

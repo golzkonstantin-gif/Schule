@@ -185,7 +185,7 @@ const ewh = table(ew, [
   crit("(A) Inhaltlicher Bezugsrahmen / Themenfrage", [
     [NO, "Themenfrage wird in der Einleitung nicht benannt", "S.1 Z.1–7"],
     [NO, "Das Fazit ist nicht auf die Themenfrage bezogen (nur „positive Ereignisse“)", "S.2 Z.24–S.3 Z.8"],
-  ], 2, 0),
+  ], 2, "0"),
   crit("(B) Formale Merkmale (TATTEA)", [
     [HALF, "Titel: „Solon, Fragment 36“ (als „Erzählung“ bezeichnet)", "S.1 Z.1"],
     [HALF, "Autor: „athenischer Gesetzgeber“, Solon wird erst später genannt", "S.1 Z.3–5"],
@@ -193,42 +193,42 @@ const ewh = table(ew, [
     [HALF, "Textsorte: „politische Elegien“ richtig, aber „informierender Text“ und „Erzählung“ falsch", "S.1 Z.1–3"],
     [OK, "Entstehung: um 594 v. Chr.", "S.1 Z.5–6"],
     [HALF, "Adressat: „gebildete Leser“ (erwartet: Nachwelt)", "S.1 Z.6–7"],
-  ], 6, 4),
+  ], 6, "3"),
   crit("(C) Inhalt der Quelle (mit Belegen)", [
     [NO, "Schulden erlassen (Z.2): nicht genannt", ""],
     [OK, "Rückführung von Sklaven (Z.4): Zeilenangabe, Paraphrase", "S.1 Z.17–20"],
     [OK, "Abschaffung der Schuldknechtschaft (Z.5f.): Zeilenangabe, Paraphrase", "S.1 Z.21–25"],
     [OK, "Angemessenes Recht für alle (Z.8ff.): Zeilenangabe, Paraphrase", "S.1 Z.25–S.2 Z.2"],
     [OK, "Frieden / Schlichter (Z.10ff.): Zeilenangabe (Z.12), Paraphrase", "S.2 Z.7–10"],
-  ], 10, 8),
-  head("AFB II: Sach- und Problemanalyse (40 %)", "20 P"),
+  ], 10, "6,5"),
+  head("AFB II: Sach- und Problemanalyse (40 %)", "10 P"),
   crit("(D) Position des Verfassers, Richtigkeit, Absichten", [
     [OK, "Positive Selbstdarstellung: bevorzugt seine Taten, weil er vielen geholfen hat", "S.1 Z.8–10"],
     [OK, "Absicht: Bürgerkrise beseitigen", "S.1 Z.14–16"],
     [NO, "Hervorhebung gegenüber anderen (Z.10)", ""],
     [NO, "Kritische Betrachtung der Richtigkeit; Rechtfertigung", ""],
-  ], 8, 4),
+  ], 4, "1"),
   crit("(A/B/C/F) Historischer Kontext", [
     [HALF, "Timokratie genannt („sogenannt eine Timokratie“), nicht erklärt", "S.1 Z.16"],
     [HALF, "Vier Vermögensklassen genannt, nicht benannt; Ernte, Ämter nicht erklärt", "S.1 Z.13–15"],
     [OK, "Schuldknechtschaft abgeschafft; Rückführung der Verkauften", "S.1 Z.10–25"],
     [NO, "Schuldenerlass; Neuverteilung des Landes", ""],
     [OK, "Zeitliche Einordnung: um 594 v. Chr.; Bürgerkonflikt Arm gegen Reich", "S.1 Z.5; S.2 Z.10–14"],
-  ], 12, 6),
-  head("AFB III: Urteil (30 %)", "20 P"),
+  ], 6, "1,5"),
+  head("AFB III: Urteil (30 %)", "10 P"),
   crit("Urteil unter Einbezug von Quelle und Kontext", [
     [HALF, "Kontext einbezogen (Bürgerkonflikt, Ausschluss von Frauen und Sklaven); Quellenbezug im Fazit gering", "S.2 Z.3–14, Z.24–S.3 Z.8"],
-  ], 4, 2),
+  ], 2, "1"),
   crit("Begründetes Urteil zur Themenfrage", [
     [HALF, "Fazit: Reformen schufen „positive Ereignisse“; Bezug zur Themenfrage (Reformer im Zeichen der Gleichberechtigung) fehlt", "S.2 Z.24–S.3 Z.8"],
-  ], 4, 2),
+  ], 2, "1"),
   crit("Mind. 3 ausgeführte Argumente", [
     [OK, "Pro: niemand wird mehr für Schulden versklavt, Bauern wird geholfen", "S.3 Z.1–3"],
     [OK, "Pro: Bürgerkrise beruhigt", "S.3 Z.4"],
     [HALF, "Contra: Frauen, Sklaven und Fremde ohne Wahlrecht (im Kontext genannt, nicht als Argument gewertet)", "S.2 Z.3–7"],
     [HALF, "Vergleich mit heute (Demokratie, gleiche Rechte), Urteil „würde heute nicht mehr funktionieren“", "S.2 Z.15–23; S.3 Z.5–8"],
     [NO, "Contra: Mitbestimmung nach Vermögen, Adel behält Einfluss", ""],
-  ], 12, 6),
+  ], 6, "4"),
 ]);
 
 // ---------- Dokument ----------
@@ -266,9 +266,9 @@ const children = [
   kicker("Erwartungshorizont"),
   h1("Ausgefüllter EWH (Punkte zum Eintragen)"),
   p(t("Name: S7", { color: MUTED }), { after: 40 }),
-  p([mk(OK), t(" erfüllt   ", { size: 18 }), mk(HALF), t(" teilweise   ", { size: 18 }), mk(NO), t(" fehlt   ", { size: 18 }), t("Fundstellen in grau: S. = Seite des Originals, Z. = Heftzeile. Das Punktefeld bleibt für deine Eintragung frei, der Vorschlag steht klein darunter.", { size: 16, color: MUTED })], { after: 80 }),
+  p([mk(OK), t(" erfüllt   ", { size: 18 }), mk(HALF), t(" teilweise   ", { size: 18 }), mk(NO), t(" fehlt   ", { size: 18 }), t("Fundstellen in grau: S. = Seite des Originals, Z. = Heftzeile. Das Punktefeld bleibt für deine Eintragung frei, der Vorschlag steht klein darunter. Vorschläge nach Regel der Kollegin: nur Erklärtes zählt.", { size: 16, color: MUTED })], { after: 80 }),
   ewh,
-  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 12/18 · AFB II 10/20 · AFB III 10/20 = ", { size: 20 }), t("32/58 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
+  p([t("Summe der Vorschläge:  ", { bold: true, color: NAVY, size: 22 }), t("AFB I 9/18 · AFB II 2/10 · AFB III 6/10 = ", { size: 20 }), t("17/38 P", { bold: true, size: 22 }), t("   (ohne Abzug für die Sprache)", { size: 16, color: MUTED })], { before: 100, after: 40 }),
 ];
 
 const ONLY = process.env.EWH_ONLY === "1";
