@@ -141,6 +141,11 @@
 - **Entscheidungen der Lehrkraft (8.12.):** Prüfraster für die Glaubwürdigkeit ist **TATTEA** statt W-Fragen (Autor → Haltung, Entstehungszeit/-ort → Abstand, Textsorte/Adressat → Absicht, + Tatsache oder Wertung?); Merksatz „TATTEA ist das Werkzeug für das Sachurteil“. Modell: Lehrkraft denkt nur Schritt 4a an Pseudo-Xenophon laut (ca. 4 Min.), danach Musterurteil auf Folie. Markieren mit zwei Zeichen: unterstreichen = Aussage über Sparta/Athen, Wellenlinie = Wertung des Verfassers.
 - **Rückmeldung der Lehrkraft (14.12.):** Die Gruppen haben die Quellen besprochen; eine **finale Auswertung gab es noch nicht** (Phase 5 nicht erreicht). Idee der Lehrkraft für die Fortsetzung: Aufgabe erweitern – die Schüler **bepunkten die Glaubwürdigkeit** der Quellen; so müssen sie Stellung nehmen und überlegen, was fehlt.
 
+### Jeopardy vor den Ferien (Entspannung, 16.12.)
+- Wunsch der Lehrkraft: entspanntes Jeopardy, 2 Teams, PowerPoint mit klickbarem Brett. Kategorien: Geschichte (allgemein), Unterricht (Rückblick auf die Reihe), Allgemeinwissen, Sport, Antike heute.
+- Material: `Jeopardy_Weihnachten/` – 53 Folien (Regeln, Brett, je Frage + Antwort, Schluss), zwei Doppel-Joker (Geschichte 400, Antike heute 300); Weiterblättern nur über die Knöpfe.
+- Rückmeldung der Lehrkraft: *(steht noch aus)*
+
 ## Hospitationsfeedback (gesammelt)
 
 *(noch keine Einträge)*
