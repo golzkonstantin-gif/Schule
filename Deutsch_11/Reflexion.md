@@ -262,6 +262,7 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 - **Aufgaben (Entscheidung der Lehrkraft):** A1 Merkmale herausarbeiten **ohne Zeilenangaben**; A2 **ohne vorgegebene These**, Operator angepasst (einordnen in den Kontext des Bürgertums); **kein Zusatz**.
 - **Kein Operator-Klären** (Operatoren bekannt); **keine Sicherung an der Tafel** (dauert zu lange) – stattdessen Stichproben und Lösungsfolie.
 - A2-Operator: **„Ordne die Merkmale in den historischen Zusammenhang des Bildungsbürgertums um 1800 ein.“** Lesen: **gemeinsam („wir lesen“)**.
+- **AB (16.12.):** eine Seite, Quelle + Aufgaben, thematisch gestaltet. **Rückmeldung:** „allein, im Heft“ und alle solchen Äußerungen (Fertig?, Stifte weg …) raus – gilt für jeden Unterricht (→ `CLAUDE.md`, Planungsgrundsätze).
 
 ## Hospitationsfeedback (gesammelt)
 

@@ -2,7 +2,7 @@
 // Aus der Fraktur der Erstausgabe (Digitalisat Bayerische Staatsbibliothek) in Antiqua übertragen; Rechtschreibung und Zeichensetzung
 // des Originals (ſ → s). Oberstufenregel: nur Quelle, höchstens gekürzt, keine Worterklärungen. Blocksatz, feste Zeilen.
 // Gestaltung thematisch (Wunsch 16.12.: nicht immer dasselbe Layout): Weihnachtsfarben Tannengrün/Weinrot/Gold, Fraktur-Ausschnitt
-// der Erstausgabe im Kopf, Doppellinien statt Farbband, Zeilennummern außen, Aufgabenkasten unten (Schreiben im Heft).
+// der Erstausgabe im Kopf, Doppellinien statt Farbband, Zeilennummern außen, Aufgabenkasten unten (nur Aufgaben, keine organisatorischen Hinweise).
 const fs = require("fs");
 const { umbrechen } = require("./umbruch");
 const { Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, BorderStyle, ShadingType, AlignmentType, VerticalAlign, Footer, LineRuleType, ImageRun } = require("docx");
@@ -57,7 +57,7 @@ const AW = [160, W - 160];
 const aufgaben = new Table({ width: { size: W, type: WidthType.DXA }, columnWidths: AW, rows: [new TableRow({ children: [
   cell([p(t(""), { after: 0 })], AW[0], { fill: GREEN }),
   cell([
-    p([t("Aufgaben", { font: "Cambria", size: 26, bold: true, color: GREEN }), t("   allein, im Heft", { size: 18, italics: true, color: MUTED })], { after: 60 }),
+    p(t("Aufgaben", { font: "Cambria", size: 26, bold: true, color: GREEN }), { after: 60 }),
     ...AUFGABEN.map(([k, op, txt], i) => p([t(k + "  ", { bold: true, color: RED, size: 22 }), t(op + "  ", { size: 18, bold: true, color: GOLD, sc: true, cs: 20 }), t(txt, { size: 22, color: "1F1A12" })], { after: i ? 0 : 50 })),
   ], AW[1], { fill: PAPER, mt: 100, mb: 110, ml: 240, mr: 200 }),
 ] })] });
