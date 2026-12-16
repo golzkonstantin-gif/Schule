@@ -257,6 +257,11 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 - **Netz (14.12.):** Auf Wunsch der Lehrkraft uneingeschränkter Internetzugang (Standard-Umgebung), damit Originalquellen und wissenschaftliche Texte direkt geholt werden können. Grenzen bleiben: Browserprüfungen (z. B. Deutsches Textarchiv) werden nicht umgangen; Bezahlschranken und Lizenzen (z. B. KI-Verbot im von-Brand-Band) gelten weiter.
 - **Folge für die Planung:** Vor jeder Oberstufenstunde den Text prüfen: Original? Sprache und Gedankengang anspruchsvoll? Versteht die Lehrkraft ihn auf Anhieb vollständig → zu leicht. Wenn der Text nur online verfügbar ist (z. B. Deutsches Textarchiv, Projekt Gutenberg), die Lehrkraft um den Auszug bitten oder die Seite freischalten lassen, statt auf eine Zusammenfassung auszuweichen.
 
+### Planung Do 17.12.: Schleiermacher-Quelle (1806) + Präsentationsauftrag 21.12. – Entscheidungen (16.12.)
+- **Quelle:** Schleiermacher, „Die Weihnachtsfeier“ (Halle 1806), S. 3–7, gekürzt (Sofie/Anton-Passage) → `Kohlhaas/Weihnachten_1800/Quelle_Schleiermacher_1806`.
+- **Aufgaben (Entscheidung der Lehrkraft):** A1 Merkmale herausarbeiten **ohne Zeilenangaben**; A2 **ohne vorgegebene These**, Operator angepasst (einordnen in den Kontext des Bürgertums); **kein Zusatz**.
+- **Kein Operator-Klären** (Operatoren bekannt); **keine Sicherung an der Tafel** (dauert zu lange) – stattdessen Stichproben und Lösungsfolie.
+
 ## Hospitationsfeedback (gesammelt)
 
 ### Schriftliches Feedback der Ausbilderin zur Planung „Was ist das für ein Mensch?“ (Kleist-Einstieg, Stand 6.12.; Hospitation am 3.12. entfallen)
