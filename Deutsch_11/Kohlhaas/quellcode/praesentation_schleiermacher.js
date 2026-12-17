@@ -10,8 +10,8 @@ const img = (n) => path.join(__dirname, "icons", n);
 const ZIEL = "Ich kann aus Schleiermachers Bescherungsszene Merkmale der Weihnachtsfeier um 1800 herausarbeiten und in den Zusammenhang des Bildungsbürgertums einordnen.";
 const VERLAUF = [
   ["Die Quelle: Halle 1806 – gemeinsam lesen", "7 Min."],
-  ["A1 herausarbeiten · A2 einordnen", "13 Min."],
-  ["Besprechung mit Lösung", "5 Min."],
+  ["A1 herausarbeiten – mit Lösung", "10 Min."],
+  ["A2 einordnen – mit Lösung", "8 Min."],
   ["Präsentationen am 21.12.", "20 Min."],
 ];
 const A1 = "Arbeite aus dem Text Merkmale der Weihnachtsfeier um 1800 heraus.";
@@ -109,21 +109,17 @@ function verlauf(aktiv, gelenk) {
   txt(s, "Worum geht es in der Szene – in einem Satz?", { x: 0.5, y: 4.7, w: 12.3, h: 0.9, bold: true, color: RED });
   s.addNotes("Gemeinsam lesen (z. B. absatzweise reihum, Lehrkraft beginnt). Danach Thema erfragen, Erwartung: Ein Freundeskreis des gebildeten Bürgertums wartet auf die Bescherung, die die Gastgeberin Ernestine im festlich geschmückten Saal vorbereitet hat; als sie die Tür öffnet, richtet sich alle Aufmerksamkeit zuerst auf sie.");
 }
-// Aufgaben
-verlauf(1, "Wir wissen, worum es in der Szene geht. Jetzt erschließt ihr, wie man um 1800 gefeiert hat – und was das über das Bürgertum aussagt.");
-{
-  const s = base("Aufgaben", { time: "13 Min." });
-  [["A1", "herausarbeiten", A1], ["A2", "einordnen", A2]].forEach(([k, op, a], i) => {
-    const y = 1.55 + i * 2.55;
-    rect(s, 0.5, y, 1.5, 2.2, GREEN);
-    txt(s, k, { x: 0.5, y, w: 1.5, h: 2.2, fontFace: HEAD, fontSize: 40, bold: true, color: PAPER, align: "center", valign: "middle" });
-    rect(s, 2.0, y, 10.83, 2.2, WHITE, { line: PAPER2 });
-    txt(s, [{ text: op.toUpperCase(), options: { bold: true, color: GOLD, fontSize: 18, charSpacing: 3, breakLine: true } }, { text: a }], { x: 2.35, y: y + 0.15, w: 10.2, h: 1.9, valign: "middle" });
-  });
-  s.addNotes("AUFGABENVERSTÄNDNIS vor dem Start: Eine Schülerin/einen Schüler fragen: „Was macht ihr als Erstes? Was steht am Ende im Heft?“ – Rückfragen klären, dann starten. Richtwert: A1 ca. 8 Min., A2 ca. 5 Min. A2 braucht das Wissen aus der Stunde vom 7.12. (Bürgertum).");
+// Aufgabe 1 + Lösung
+verlauf(1, "Wir wissen, worum es in der Szene geht. Jetzt erschließt ihr, wie man um 1800 Weihnachten gefeiert hat.");
+function aufgabe(k, op, a, zeit, notes) {
+  const s = base("Aufgabe " + k.slice(1), { time: zeit });
+  rect(s, 0.5, 1.8, 1.8, 3.2, GREEN);
+  txt(s, k, { x: 0.5, y: 1.8, w: 1.8, h: 3.2, fontFace: HEAD, fontSize: 48, bold: true, color: PAPER, align: "center", valign: "middle" });
+  rect(s, 2.3, 1.8, 10.53, 3.2, WHITE, { line: PAPER2 });
+  txt(s, [{ text: op.toUpperCase(), options: { bold: true, color: GOLD, fontSize: 20, charSpacing: 3, breakLine: true } }, { text: a, options: { fontSize: 30 } }], { x: 2.7, y: 2.0, w: 9.9, h: 2.8, valign: "middle" });
+  s.addNotes(notes);
 }
-// Besprechung
-verlauf(2, "Ihr habt die Merkmale herausgearbeitet und eingeordnet. Jetzt prüfen wir beides an der Lösung.");
+aufgabe("A1", "herausarbeiten", A1, "8 Min.", "AUFGABENVERSTÄNDNIS vor dem Start: „Was macht ihr als Erstes? Was steht am Ende im Heft?“ – Rückfragen klären, dann starten.");
 {
   const s = base("A1 – Merkmale der Feier");
   const half = Math.ceil(L1.length / 2);
@@ -132,6 +128,9 @@ verlauf(2, "Ihr habt die Merkmale herausgearbeitet und eingeordnet. Jetzt prüfe
   });
   s.addNotes("Erst zwei Stichproben vorlesen lassen, dann aufdecken; alle verbessern mit Grün. Andere Merkmale sind richtig, wenn sie sich aus dem Text begründen lassen.");
 }
+// Aufgabe 2 + Lösung
+verlauf(2, "Ihr kennt jetzt die Merkmale der Feier. Jetzt ordnet ihr sie ein: Was sagen sie über das Bildungsbürgertum um 1800?");
+aufgabe("A2", "einordnen", A2, "5 Min.", "AUFGABENVERSTÄNDNIS: „Womit verbindet ihr die Merkmale? Was steht am Ende im Heft?“ A2 braucht das Wissen aus der Stunde vom 7.12. (Bürgertum: Privatheit, Familie, Gefühl, Bildung, Ordnung).");
 {
   const s = base("A2 – Einordnung: Bildungsbürgertum um 1800");
   L2.forEach(([m, w], i) => {
