@@ -146,4 +146,41 @@ verlauf(2, "Ihr habt die Merkmale herausgearbeitet und eingeordnet. Jetzt prüfe
 }
 verlauf(3, "Ihr wisst jetzt, wie das Bürgertum 1806 Weihnachten gefeiert hat. Genau so genau und anschaulich führt ihr uns am 21.12. in eure Zeit.");
 
+// Teil 4: Präsentationsauftrag 21.12. und neues Raster
+{
+  const s = base("Am 21.12.: Führt uns in eure Zeit", { time: "8 Min." });
+  [["Quelle", "Zeigt mindestens eine Originalquelle von um 1800 – Text, Rezept, Spielbeschreibung, Liedfassung oder Bild – und erklärt sie."],
+   ["Erklären", "Erklärt euren Gegenstand historisch: Wer feierte so? Was bedeutete er? Was ist heute anders?"],
+   ["Erleben", "Lasst uns ihn gemeinsam erleben – nach historischer Vorlage: Originalrezept, überlieferte Schrittfolge, Spielregeln oder Liedfassung der Zeit."]].forEach(([k, v], i) => {
+    const y = 1.5 + i * 1.75;
+    rect(s, 0.5, y, 2.6, 1.55, GREEN);
+    txt(s, k, { x: 0.5, y, w: 2.6, h: 1.55, fontFace: HEAD, bold: true, color: PAPER, align: "center", valign: "middle" });
+    rect(s, 3.1, y, 9.73, 1.55, WHITE, { line: PAPER2 });
+    txt(s, v, { x: 3.4, y, w: 9.2, h: 1.55, valign: "middle", fontSize: 24 });
+  });
+  txt(s, "Nicht irgendwas: nicht einfach tanzen, nicht einfach Kekse hinstellen.", { x: 0.5, y: 6.75, w: 12.33, h: 0.55, bold: true, color: RED, fontSize: 22 });
+  s.addNotes("Maßstab ist die Szene von 1806: So genau, wie Schleiermacher die Bescherung zeigt, sollen die Gruppen ihren Gegenstand zeigen. Zeit je Gruppe: höchstens 8 Min. Vortrag + 6 Min. Mitmachen; jede/r spricht mindestens 2 Min. über einen eigenen Teil (Einzelnote).");
+}
+{
+  const s = base("Bewertung: Einzelnote, 40 Punkte");
+  [["Historische Genauigkeit und Quelle", "Originalquelle vorgestellt und erschlossen; Gegenstand zeitlich korrekt"],
+   ["Erklären und Einordnen", "eigener Teil erklärt; Bezug zum Bürgertum um 1800; Unterschied zu heute"],
+   ["Gemeinsam erleben", "nach historischer Vorlage, gut angeleitet, alle beteiligt, Aufwand erkennbar"],
+   ["Vortrag und Führung", "frei und anschaulich; führt durch die Zeit; Zeit eingehalten; sichere Antwort auf eine Rückfrage"]].forEach(([k, v], i) => {
+    const y = 1.45 + i * 1.12;
+    rect(s, 0.5, y, 12.33, 1.0, i % 2 ? PAPER2 : WHITE, { line: PAPER2 });
+    txt(s, k, { x: 0.7, y, w: 4.2, h: 1.0, bold: true, color: GREEN, valign: "middle", fontSize: 22 });
+    txt(s, v, { x: 5.0, y, w: 6.6, h: 1.0, valign: "middle", fontSize: 20 });
+    txt(s, "10", { x: 11.7, y, w: 0.95, h: 1.0, bold: true, color: RED, align: "right", valign: "middle" });
+  });
+  rect(s, 0.5, 6.0, 12.33, 1.05, WHITE, { line: RED, lw: 2 });
+  txt(s, [{ text: "Ohne historische Vorlage ", options: { bold: true, color: RED } }, { text: "(gekaufte Kekse, beliebiger Tanz, Spiel ohne Quelle): bei „Gemeinsam erleben“ höchstens 3 Punkte." }], { x: 0.8, y: 6.0, w: 11.8, h: 1.05, valign: "middle", fontSize: 22 });
+  s.addNotes("Dieses Raster ersetzt das am 14.12. ausgeteilte. Klar ansagen: schärfer, weil es um historische Genauigkeit geht – nach dem Maßstab der Schleiermacher-Szene.");
+}
+{
+  const s = base("Plant eure Präsentation", { time: "12 Min." });
+  txt(s, ["Bestimmt die Originalquelle, mit der ihr arbeitet.", "Legt fest, was wir gemeinsam erleben – und nach welcher Vorlage.", "Verteilt die Teile: Jede und jeder übernimmt einen eigenen Teil.", "Haltet fest, wer bis Montag was vorbereitet und mitbringt."].map((x, i) => ({ text: (i + 1) + "  " + x, options: { breakLine: i < 3, paraSpaceAfter: 14 } })), { x: 0.6, y: 1.6, w: 12.1, h: 4.4, fontSize: 26 });
+  s.addNotes("AUFGABENVERSTÄNDNIS: „Was legt ihr als Erstes fest? Was steht am Ende auf eurer Karte?“ Herumgehen: Hat jede Gruppe eine echte Quelle um 1800? Ist jede Person einem eigenen Teil zugeordnet? Hat die Essensgruppe ein historisches Rezept (Zutatenliste wegen Allergien)?");
+}
+
 pres.writeFile({ fileName: path.join(__dirname, "..", "Weihnachten_1800", "Praesentation_Schleiermacher_1806.pptx") });
