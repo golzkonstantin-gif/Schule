@@ -136,7 +136,7 @@ const GRUPPEN = [
     "Welche Bräuche waren neu (Gabentisch, Lichter, Weihnachtsbaum) – und wer konnte sie sich leisten?",
     "Welche Rolle spielten Kirchgang, Christkind, Knecht Ruprecht und die Weihnachtsknechte?",
     "Wie feierten einfache Leute auf dem Land oder in der Stadt – im Unterschied zum Bürgertum?",
-  ], konkret: "einen Gabentisch oder einen Ablauf um 1800 anschaulich nachstellen (Gegenstände, Bilder, kleine Szene)",
+  ], konkret: "einen Gabentisch oder Ablauf um 1800 nach einer Quelle nachstellen (z. B. Schleiermachers Szene, zeitgenössische Bilder)",
     such: "Bescherung · Weihnachtsbaum (Geschichte) · Christkind · Knecht Ruprecht · Weihnachten im Biedermeier · Zusatzquelle: Schleiermacher-Zusammenfassung (Blatt)" },
   { nr: 2, icon: "essen", titel: "Essen, Gebäck und Süßigkeiten", fragen: [
     "Was kam um 1800 zu Weihnachten auf den Tisch – in reichen und in armen Familien?",
@@ -150,42 +150,44 @@ const GRUPPEN = [
     "Welche Spiele waren für Kinder, welche für Erwachsene gedacht – und welche Regeln hatten sie?",
     "Was haben die Spiele mit bürgerlicher Geselligkeit und Bildung zu tun (z. B. Rätsel, Scharaden)?",
     "Welche Spiele kennt man heute noch – vielleicht unter anderem Namen?",
-  ], konkret: "zwei Spiele vorstellen und eines mit der Klasse spielen (höchstens 6 Minuten, Regeln klar ansagen)",
+  ], konkret: "zwei Spiele nach Originalbeschreibung vorstellen und eines mit der Klasse spielen (Regeln aus der Quelle, klar angeleitet)",
     such: "Pfänderspiel · Blindekuh · Scharade · Gänsespiel · Gesellschaftsspiel (Geschichte)" },
   { nr: 4, icon: "tanz", titel: "Tänze", fragen: [
     "Welche Tänze tanzte man um 1800 in Bürgerhäusern und auf Bällen?",
     "Was war am Walzer neu – und warum galt er manchen als anstößig?",
     "Wie unterschieden sich Gesellschaftstänze (z. B. Contredanse, Ecossaise, Polonaise) vom höfischen Menuett?",
     "Was sagt die Art zu tanzen über die Gesellschaft (Adel – Bürgertum, Paare – Gruppe)?",
-  ], konkret: "einen Tanz vorführen und eine einfache Schrittfolge mit der Klasse tanzen (Musik mitbringen)",
+  ], konkret: "einen Tanz nach überlieferter Beschreibung vorführen und eine Schrittfolge mit der Klasse tanzen (passende Musik mitbringen)",
     such: "Walzer (Geschichte) · Contredanse · Ecossaise · Polonaise · Menuett · Ländler" },
   { nr: 5, icon: "musik", titel: "Lieder und Hausmusik", fragen: [
     "Welche Weihnachtslieder sang man um 1800 schon – und welche bekannten Lieder sind jünger (z. B. „Stille Nacht“, 1818; „O Tannenbaum“, 1824)?",
     "Warum gehörten Hausmusik und Klavier zum Bürgertum (vgl. Sofies Klaviernoten und Friederike am Klavier)?",
     "Was ist das Besondere an einem der Lieder (Entstehung, Text, Melodie)?",
     "Warum gibt es so viele Lieder zu Weihnachten, aber kaum zu Ostern?",
-  ], konkret: "ein Lied vorstellen und mit der Klasse singen (Text austeilen oder zeigen; vorspielen, wer ein Instrument spielt)",
+  ], konkret: "ein Lied in der Fassung um 1800 vorstellen und mit der Klasse singen (Text austeilen oder zeigen; vorspielen, wer ein Instrument spielt)",
     such: "Vom Himmel hoch, da komm ich her · Es ist ein Ros entsprungen · Stille Nacht · Hausmusik · Weihnachtslied · Zusatzquelle: Schleiermacher-Zusammenfassung (Blatt)" },
 ];
 
 const RAHMEN = [
-  ["Termin", "Mo 21.12., Doppelstunde. Recherche: heute und am Do 17.12. im Unterricht."],
-  ["Zeit", "je Gruppe höchstens 8 Minuten Vortrag + höchstens 6 Minuten Mitmachen (probieren, spielen, tanzen, singen)."],
+  ["Termin", "Mo 21.12., Doppelstunde."],
+  ["Auftrag", "Führt uns in eure Zeit: so genau und anschaulich, wie Schleiermacher 1806 die Bescherung zeigt."],
+  ["Originalquelle", "mindestens eine Quelle von um 1800 (Text, Rezept, Spielbeschreibung, Liedfassung, Bild) zeigen und erklären."],
+  ["Erleben", "gemeinsam nachmachen – nach historischer Vorlage (Originalrezept, überlieferte Schrittfolge, Spielregeln, Liedfassung der Zeit). Nicht einfach tanzen, nicht einfach Kekse hinstellen."],
+  ["Zeit", "je Gruppe höchstens 8 Minuten Vortrag + höchstens 6 Minuten gemeinsames Erleben."],
   ["Jede und jeder", "spricht mindestens 2 Minuten über einen eigenen Teil – es gibt eine Einzelnote."],
-  ["Konkret", "mindestens ein Beispiel zum Anfassen, Probieren oder Mitmachen (siehe Gruppenkarte)."],
-  ["Bezug zu 1800", "Was war anders als heute? Wer konnte es sich leisten (Bürgertum – einfaches Volk)? Wo passt es zu Schleiermachers „Weihnachtsfeier“?"],
-  ["Quellen", "mindestens zwei seriöse Quellen, am Ende genannt (Folie oder Zettel). KI nur zum Suchen – jede Information in einer Quelle prüfen."],
+  ["Quellen", "alle Quellen am Ende nennen. KI nur zum Suchen – jede Information in einer Quelle prüfen."],
   ["Mitbringen", "Gebäck nur mit Zutatenliste (Allergien!). Musik, Bilder oder Folien vorher testen."],
 ];
 
-// Bewertung (Einzelnote) – je 10 Punkte
+// Bewertung (Einzelnote) – je 10 Punkte; neues Raster ab 17.12. (ersetzt das vom 14.12.)
 const KRIT = [
-  ["Inhalt", "sachlich richtig, konkret und anschaulich; klarer Bezug zu 1800 (anders als heute, Bürgertum – einfaches Volk); eigener Teil vollständig"],
-  ["Anschaulichkeit", "konkretes Beispiel; Mitmach-Element gut angeleitet (klare Ansage, Zeit eingehalten)"],
-  ["Vortrag", "frei mit Stichpunkten; Tempo, Lautstärke, Blickkontakt; eigene Worte, Fachbegriffe erklärt"],
-  ["Quellen und Rückfragen", "mindestens zwei seriöse Quellen genannt; sichere Antwort auf eine Rückfrage zum eigenen Teil"],
+  ["Historische Genauigkeit und Quelle", "Originalquelle von um 1800 vorgestellt und erschlossen; Gegenstand zeitlich korrekt"],
+  ["Erklären und Einordnen", "eigener Teil erklärt (wer, wann, warum); Bezug zum Bürgertum um 1800; Unterschied zu heute"],
+  ["Gemeinsam erleben", "nach historischer Vorlage nachgebildet; gut angeleitet, alle beteiligt; Aufwand erkennbar"],
+  ["Vortrag und Führung", "frei und anschaulich; führt durch die Zeit; Zeit eingehalten; sichere Antwort auf eine Rückfrage zum eigenen Teil"],
 ];
+const DECKEL = "Ohne historische Vorlage (gekaufte Kekse, beliebiger Tanz, Spiel ohne Quelle): beim Kriterium „Gemeinsam erleben“ höchstens 3 Punkte.";
 const BANDS = ["10–9 sehr gut erfüllt", "8–6 überwiegend erfüllt", "5–3 teilweise erfüllt", "2–0 kaum erfüllt"];
 
 module.exports = { TITEL, AUTOR, JAHR, TATTE, QUELLE, TEXT, ABSAETZE, ALLE, zeile, Z, absZ, PT, KERN, THESE, THESE_E, ZIEL3, ZIEL4, VERLAUF, OPERATOREN, A1, A2, ZUSATZ, EH_A1, EH_A2, EH_E,
-  ZUM_ABSCHNITTE, ZUM_BLOECKE, ANMERKUNG, ZUM_QUELLE, KZ_INHALT, KZ_SPRACHE, GRUPPEN, RAHMEN, KRIT, BANDS };
+  ZUM_ABSCHNITTE, ZUM_BLOECKE, ANMERKUNG, ZUM_QUELLE, KZ_INHALT, KZ_SPRACHE, GRUPPEN, RAHMEN, KRIT, DECKEL, BANDS };
