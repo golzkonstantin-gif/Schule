@@ -17,19 +17,19 @@ const VERLAUF = [
 const A1 = "Arbeite aus dem Text Merkmale der Weihnachtsfeier um 1800 heraus.";
 const A2 = "Ordne die Merkmale in den historischen Zusammenhang des Bildungsbürgertums um 1800 ein.";
 const L1 = [
-  "Feier im eigenen Haus, im festlich geschmückten Saal",
-  "Schmuck aus Blumen und Grün (Efeu, Myrten) – kein Baum",
-  "Bilder zum „heiligen Fest“ an den Wänden",
-  "inszeniertes Licht, das die Spannung steigert",
-  "die Hausfrau gestaltet und ordnet die Feier",
-  "ein enger Kreis aus Familie und Freunden, Jung und Alt",
-  "jeder hat seinen eigenen, geschmückten Gabenplatz",
-  "Geschenke verhüllt oder versteckt",
-  "Namen aus Süßem auf den Decken",
-  "Geber erraten, Scherzgeschenke über Fehler und Gewohnheiten",
-  "Warten nebenan – dann öffnet sich die Tür",
-  "Blicke und Gefühl gelten zuerst den Menschen, nicht den Gaben",
-];
+  "Feier zu Hause",
+  "Schmuck aus Blumen und Grün",
+  "Bilder zum Fest",
+  "inszeniertes Licht",
+  "Hausfrau gestaltet",
+  "enger Kreis, Jung und Alt",
+  "eigener Gabenplatz",
+  "verhüllte Geschenke",
+  "Süßes als Namen",
+  "Geber erraten, Scherzgeschenke",
+  "Warten, dann Tür auf",
+  "Menschen vor Gaben",
+]
 const L2 = [
   ["Haus statt Kirche oder Straße", "Privatheit: Rückzug des Bürgertums ins Häusliche"],
   ["enger Kreis, „geliebte Gestalten“", "Familie und Freundschaft als Ort des Glücks"],
@@ -124,7 +124,7 @@ aufgabe("A1", "herausarbeiten", A1, "8 Min.", "AUFGABENVERSTÄNDNIS vor dem Star
   const s = base("A1 – Merkmale der Feier");
   const half = Math.ceil(L1.length / 2);
   [L1.slice(0, half), L1.slice(half)].forEach((col, c) => {
-    txt(s, col.map((m, i) => ({ text: m, options: { bullet: { code: "2022" }, breakLine: i < col.length - 1, paraSpaceAfter: 8 } })), { x: 0.6 + c * 6.25, y: 1.45, w: 6.0, h: 5.8, fontSize: 22 });
+    txt(s, col.map((m, i) => ({ text: m, options: { bullet: { code: "2022" }, breakLine: i < col.length - 1, paraSpaceAfter: 10 } })), { x: 0.8 + c * 6.25, y: 1.6, w: 5.9, h: 5.5, fontSize: 27 });
   });
   s.addNotes("Erst zwei Stichproben vorlesen lassen, dann aufdecken; alle verbessern mit Grün. Andere Merkmale sind richtig, wenn sie sich aus dem Text begründen lassen.");
 }
