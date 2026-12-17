@@ -18,8 +18,62 @@ const AUFGABEN = [
   ["A1", "herausarbeiten", "Arbeite aus dem Text Merkmale der Weihnachtsfeier um 1800 heraus."],
   ["A2", "einordnen", "Ordne die Merkmale in den historischen Zusammenhang des Bildungsbürgertums um 1800 ein."],
 ];
+// Lösungsfassung (nur Lehrkraft): Merkmal (A1) unterstrichen, Farbe = bürgerlicher Wert (A2)
+const WERTE = {
+  P: ["2F6FB3", "Privatheit: Feier im eigenen Haus"],
+  F: ["2E9E6B", "Familie und Freundschaft: der enge Kreis"],
+  G: ["C0392B", "Gefühl und Innerlichkeit"],
+  B: ["7B4FA0", "Bildung und Kunst"],
+  O: ["D9822B", "Ordnung und Maß"],
+  H: ["C2185B", "Rolle der Hausfrau"],
+  W: ["8A6A3B", "Wohlstand: Zucker als Luxus"],
+};
+const MARKEN = [
+  ["Der freundliche Saal war festlich aufgeschmükkt", "P"],
+  ["alle Fenster des Hauses hatten ihre Blumen an ihn abgetreten", "P"],
+  ["Was von Kupferstichen und Gemälden sich auf das heilige Fest bezog, zierte die Wände", "B"],
+  ["ein Paar schöne Blätter dieser Art waren das Geschenk der Hausfrau an ihren Gatten", "B"],
+  ["ein feierliches Licht, welches doch zugleich schalkhaft mit der Neugierde spielte", "G"],
+  ["So hatte es die heitere und verständige Ernestine angeordnet", "H"],
+  ["die bunten kleinen Gaben", "O"],
+  ["den eng verbundenen Kreis bildeten, Männer und Frauen, Jünglinge und Mädchen", "F"],
+  ["hatten es diesmal ihr übertragen", "H"],
+  ["womit sie einander erfreuen wollten", "F"],
+  ["zu einem stattlichen Ganzen zu ordnen", "O"],
+  ["so war Jedem sein Gebiet durch Epheu, Myrthen und Amaranthen eingehegt", "O"],
+  ["das zierlichste lag unter weißen Dekken oder bunten Tüchern verhüllt", "G"],
+  ["Die Namenszeichen fanden sich mit eßbaren Kleinigkeiten geschrieben", "W"],
+  ["zu den einzelnen Gaben den Geber aufzufinden", "F"],
+  ["Die Gesellschaft wartete in den anstoßenden Zimmern", "G"],
+  ["Gaben ersonnen, deren Beziehung auf kleine Fehler und Gewohnheiten", "F"],
+  ["Nicht lange so öffnete Ernestine die Thüre", "H"],
+  ["alle Blikke auf sie", "G"],
+  ["Gefühl und Auge zu ihr hingezogen", "G"],
+  ["an den geliebten Gestalten", "F"],
+  ["Als hätte man das übrige schon genossen", "G"],
+];
 let nr = 0;
 const BLOECKE = ABSAETZE.map((a) => umbrechen(a, PT, 478).map((z) => ({ nr: ++nr, z })));
+// Markierungsbereiche je Absatz (Zeichenpositionen im Absatz; Zeilen = Absatz an Leerzeichen getrennt)
+const BEREICHE = ABSAETZE.map((a) => MARKEN.filter(([ph]) => a.includes(ph)).map(([ph, k]) => { const i = a.indexOf(ph); return [i, i + ph.length, k]; }));
+{ const gefunden = BEREICHE.flat().length; if (gefunden !== MARKEN.length) throw new Error("Markierung nicht gefunden: " + (MARKEN.length - gefunden)); }
+function zeilenRuns(b, bi, loesung) {
+  const runs = []; let off = 0;
+  b.forEach((x, k) => {
+    const start = ABSAETZE[bi].indexOf(x.z, off); off = start + x.z.length;
+    if (!loesung) { runs.push(t(x.z, { br: k ? 1 : 0 })); return; }
+    // Zeile in Stücke zerlegen
+    const cuts = new Set([0, x.z.length]);
+    BEREICHE[bi].forEach(([a, e]) => { if (e > start && a < start + x.z.length) { cuts.add(Math.max(0, a - start)); cuts.add(Math.min(x.z.length, e - start)); } });
+    const c = [...cuts].sort((m, n) => m - n);
+    c.slice(0, -1).forEach((v, j) => {
+      const teil = x.z.slice(v, c[j + 1]); const g = start + v;
+      const m = BEREICHE[bi].find(([a, e]) => g >= a && g < e);
+      runs.push(new TextRun({ text: teil, font: "Calibri", size: SZ, break: j === 0 && k ? 1 : undefined, color: m ? WERTE[m[2]][0] : "000000", underline: m ? { type: "thick", color: WERTE[m[2]][0] } : undefined }));
+    });
+  });
+  return runs;
+}
 
 const none = { style: BorderStyle.NONE, size: 0, color: "FFFFFF" };
 const noB = { top: none, bottom: none, left: none, right: none };
@@ -28,6 +82,7 @@ const t = (text, o = {}) => new TextRun({ text, font: o.font || "Calibri", size:
 const p = (runs, o = {}) => new Paragraph({ children: Array.isArray(runs) ? runs : [runs], alignment: o.align, spacing: { before: o.before ?? 0, after: o.after ?? 60, line: o.line ?? 260, lineRule: LineRuleType.AUTO } });
 const cell = (children, w, o = {}) => new TableCell({ children, width: { size: w, type: WidthType.DXA }, shading: o.fill ? { fill: o.fill, type: ShadingType.CLEAR, color: "auto" } : undefined, verticalAlign: o.valign || VerticalAlign.TOP, margins: { top: o.mt ?? 0, bottom: o.mb ?? 0, left: o.ml ?? 100, right: o.mr ?? 100 }, borders: o.borders || noB });
 
+function bauen(loesung) {
 // Kopf: Fraktur-Ausschnitt der Erstausgabe + Titel, gerahmt von goldenen Doppellinien
 const IMG_W = 230, IMG_H = Math.round(230 * 611 / 1600);
 const KW = [3700, W - 3700];
@@ -35,7 +90,7 @@ const kopf = new Table({ width: { size: W, type: WidthType.DXA }, columnWidths: 
   cell([new Paragraph({ children: [new ImageRun({ type: "jpg", data: fs.readFileSync("icons/fraktur_1806.jpg"), transformation: { width: IMG_W, height: IMG_H } })], spacing: { before: 0, after: 0 } }),
     p(t("Erstausgabe 1806, S. 3", { size: 15, italics: true, color: MUTED }), { before: 20, after: 0 })], KW[0], { mt: 110, mb: 90, ml: 0, valign: VerticalAlign.CENTER }),
   cell([
-    p(t("QUELLE · WEIHNACHTEN UM 1800", { size: 17, bold: true, color: RED, cs: 40 }), { after: 40 }),
+    p(t(loesung ? "LÖSUNG · NUR FÜR DIE LEHRKRAFT" : "QUELLE · WEIHNACHTEN UM 1800", { size: 17, bold: true, color: RED, cs: 40 }), { after: 40 }),
     p(t("Die Weihnachtsfeier", { font: "Cambria", size: 46, bold: true, color: GREEN }), { after: 0, line: 420 }),
     p(t("Friedrich Schleiermacher · Ein Gespräch · Halle 1806", { font: "Cambria", size: 22, color: MUTED }), { before: 20, after: 0 }),
     p(t("Anfang des Buches (S. 3–7), gekürzt", { size: 18, italics: true, color: MUTED }), { before: 10, after: 0 }),
@@ -44,8 +99,8 @@ const kopf = new Table({ width: { size: W, type: WidthType.DXA }, columnWidths: 
 
 // Text: Blocksatz, Zeilennummern rechts außen (jede fünfte) hinter goldener Linie
 const sp = { before: 0, after: 70, line: LINE, lineRule: LineRuleType.EXACT };
-const rows = BLOECKE.map((b) => new TableRow({ children: [
-  cell([new Paragraph({ children: b.map((x, k) => t(x.z, { br: k ? 1 : 0 })), alignment: AlignmentType.BOTH, spacing: sp })], W - NW, { ml: 0, mr: 120 }),
+const rows = BLOECKE.map((b, bi) => new TableRow({ children: [
+  cell([new Paragraph({ children: zeilenRuns(b, bi, loesung), alignment: AlignmentType.BOTH, spacing: sp })], W - NW, { ml: 0, mr: 120 }),
   cell([new Paragraph({ children: b.map((x, k) => new TextRun({ text: x.nr % 5 === 0 ? String(x.nr) : " ", font: "Calibri", size: 16, color: GOLD, bold: true, break: k ? 1 : 0 })), spacing: sp })], NW, { ml: 130, mr: 0, borders: { left: rule(GOLD, 6), top: none, bottom: none, right: none } }),
 ] }));
 const textTab = new Table({ width: { size: W, type: WidthType.DXA }, columnWidths: [W - NW, NW], rows });
@@ -62,6 +117,14 @@ const aufgaben = new Table({ width: { size: W, type: WidthType.DXA }, columnWidt
   ], AW[1], { fill: PAPER, mt: 100, mb: 110, ml: 240, mr: 200 }),
 ] })] });
 
+const LW = [160, W - 160];
+const legende = new Table({ width: { size: W, type: WidthType.DXA }, columnWidths: LW, rows: [new TableRow({ children: [
+  cell([p(t(""), { after: 0 })], LW[0], { fill: RED }),
+  cell([
+    p([t("Lösung", { font: "Cambria", size: 26, bold: true, color: RED }), t("   unterstrichen = Merkmal (A1) · Farbe = bürgerlicher Wert (A2)", { size: 18, italics: true, color: MUTED })], { after: 50 }),
+    new Table({ width: { size: W - 600, type: WidthType.DXA }, columnWidths: [(W - 600) / 2, (W - 600) / 2], rows: [0, 1, 2, 3].map((r) => new TableRow({ children: [0, 1].map((c) => { const key = Object.keys(WERTE)[r * 2 + c]; return cell(key ? [p([t("▬ ", { color: WERTE[key][0], bold: true, size: 20 }), t(WERTE[key][1], { size: 19, color: WERTE[key][0], bold: true })], { after: 10 })] : [p(t(""), { after: 0 })], (W - 600) / 2, { ml: 0 }); }) })) }),
+  ], LW[1], { fill: PAPER, mt: 90, mb: 90, ml: 240, mr: 200 }),
+] })] });
 const footer = new Footer({ children: [p(t("Deutsch 11 · Weihnachten um 1800 · Quelle: Schleiermacher 1806", { size: 15, color: MUTED }), { align: AlignmentType.RIGHT, after: 0 })] });
 const doc = new Document({
   styles: { default: { document: { run: { font: "Calibri", size: SZ } } } },
@@ -71,9 +134,12 @@ const doc = new Document({
     new Paragraph({ children: [], border: { top: rule(GOLD, 12, BorderStyle.DOUBLE) }, spacing: { before: 0, after: 140, line: 60, lineRule: LineRuleType.EXACT } }),
     textTab,
     p(t(QUELLE, { size: 15, italics: true, color: MUTED }), { before: 40, after: 120, align: AlignmentType.BOTH }),
-    aufgaben,
+    loesung ? legende : aufgaben,
   ] }],
 });
 fs.mkdirSync("../Weihnachten_1800", { recursive: true });
-Packer.toBuffer(doc).then((b) => fs.writeFileSync("../Weihnachten_1800/Quelle_Schleiermacher_1806.docx", b));
+Packer.toBuffer(doc).then((b) => fs.writeFileSync("../Weihnachten_1800/Quelle_Schleiermacher_1806" + (loesung ? "_Loesung" : "") + ".docx", b));
+}
+bauen(false);
+bauen(true);
 console.log("Zeilen:", nr);
