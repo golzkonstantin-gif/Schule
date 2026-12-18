@@ -161,3 +161,4 @@
 - **Folge für die Planung (alle Klassen):** Zusammenhänge darstellen (Grund und Folge mit weil, deshalb, dadurch) wird regelmäßig geübt und in Tests als eigene Aufgabe geprüft; in der 8D bei der Planung von Stunde 8 und 9 berücksichtigen.
 - **Rückmeldung der Lehrkraft zur Stunde:** *(steht noch aus)*
 - **Handreichung Vortrag (18.12., auf Wunsch der Lehrkraft):** `Geschichte_8/Stunde8_Testbesprechung/Handreichung_Vortrag_Themen_Kriterien_8C` (2 Seiten: Ablauf, Kriterien in drei „Ich kann …“-Stufen mit Satzanfängen, acht Themen mit Leitfrage und Teilfragen). Dauer, Termin und Medien sind als Felder offen; Stufe 2 greift die Diagnose „Zusammenhänge darstellen“ auf.
+- **Handreichung Präsentation (18.12.):** `Geschichte_8/Stunde8_Testbesprechung/Handreichung_Praesentation_Umfang_Kriterien_8C` (1 Seite: 6 bis 7 Folien, Regeln für lesbare Folien mit mindestens 28 Punkt, drei Stufen für die Folien, Checkliste). Umfang und Abgabetermin sind Vorschläge.
