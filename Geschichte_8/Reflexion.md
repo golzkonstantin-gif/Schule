@@ -160,3 +160,4 @@
 - **Offen:** Gewichtung der Noten und Verbindlichkeit des Briefs, Termin Test 2 (die Reserve der 8C ist verbraucht, Test 2 rutscht voraussichtlich auf 22.01.), Wahl der Vortragsthemen, Zuordnung der Rückschau zum tatsächlich gehaltenen Unterricht prüfen.
 - **Folge für die Planung (alle Klassen):** Zusammenhänge darstellen (Grund und Folge mit weil, deshalb, dadurch) wird regelmäßig geübt und in Tests als eigene Aufgabe geprüft; in der 8D bei der Planung von Stunde 8 und 9 berücksichtigen.
 - **Rückmeldung der Lehrkraft zur Stunde:** *(steht noch aus)*
+- **Handreichung Vortrag (18.12., auf Wunsch der Lehrkraft):** `Geschichte_8/Stunde8_Testbesprechung/Handreichung_Vortrag_Themen_Kriterien_8C` (2 Seiten: Ablauf, Kriterien in drei „Ich kann …“-Stufen mit Satzanfängen, acht Themen mit Leitfrage und Teilfragen). Dauer, Termin und Medien sind als Felder offen; Stufe 2 greift die Diagnose „Zusammenhänge darstellen“ auf.
