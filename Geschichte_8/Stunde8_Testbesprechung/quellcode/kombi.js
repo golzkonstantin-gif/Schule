@@ -33,7 +33,7 @@ const right = [
   st("Stufe 1", C.PET, "Ich kann Folien übersichtlich und lesbar gestalten, mit richtigen Fakten."),
   st("Stufe 2", C.NAVY, "Zusätzlich: Ich kann einen Zusammenhang sichtbar machen, Quellen angeben und Bilder erklären."),
   st("Stufe 3", C.RED, "Zusätzlich: Ich kann die Leitfrage auf einer eigenen Folie beantworten und die Bedeutung begründen."),
-  p(t("☐ Probe gesprochen: Zeit stimmt, Redeanteil ausgeglichen      Abgabe: ________", { size: S }), { before: 40, after: 0 }),
+  p(t("☐ Probe gesprochen: Zeit stimmt, Redeanteil ausgeglichen      Präsentation am: ________", { size: S }), { before: 40, after: 0 }),
 ];
 const children = [
   p([new ImageRun({ type: "png", data: fs.readFileSync("../material/icon_kette.png"), transformation: { width: 30, height: 30 } }), t("  Vortrag und Präsentation zur Französischen Revolution · Geschichte 8C", { font: "Cambria", bold: true, size: 26, color: G })], { after: 20 }),
