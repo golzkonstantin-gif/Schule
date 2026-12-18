@@ -4,14 +4,14 @@ const V = require("./themen.js");
 const COL = ["#0F6E6E", "#1E2761", "#B7791F", "#8C1D18", "#2E7D5B", "#5B3F8C", "#0F6E6E", "#8C1D18", "#1E2761"];
 const IC = [
   '<path d="M8 10h32v20H24l-8 8v-8H8z" fill="none"/><path d="M15 17h18M15 23h12"/>',
-  '<path d="M6 36L10 14l10 12 4-16 4 16 10-12 4 22z" fill="none"/><path d="M6 40h36"/>',
+  '<rect x="4" y="16" width="20" height="14" rx="7" fill="none" transform="rotate(-20 14 23)"/><rect x="24" y="22" width="20" height="14" rx="7" fill="none" transform="rotate(-20 34 29)"/><path d="M22 14l-2-6M28 12l4-5M17 20l-7-1"/>',
   '<circle cx="15" cy="36" r="5" fill="#fff"/><path d="M20 36V10l16 6"/><circle cx="33" cy="32" r="5" fill="#fff"/><path d="M38 32V16"/>',
   '<path d="M8 38c0-22 12-28 24-26 6 1 8 6 8 10-5-3-9-1-9 5l9 11z" fill="none"/>',
-  '<circle cx="14" cy="16" r="6" fill="none"/><circle cx="34" cy="16" r="6" fill="none"/><path d="M6 34c2-8 14-8 16 0M26 34c2-8 14-8 16 0"/><path d="M20 40l4-6 4 6" />',
-  '<rect x="4" y="16" width="20" height="14" rx="7" fill="none" transform="rotate(-20 14 23)"/><rect x="24" y="22" width="20" height="14" rx="7" fill="none" transform="rotate(-20 34 29)"/><path d="M22 14l-2-6M28 12l4-5M17 20l-7-1"/>',
-  '<path d="M4 30C14 6 34 6 44 30c-10-6-30-6-40 0z" fill="none"/><path d="M12 30l-3 8M36 30l3 8"/>',
+  '<path d="M6 36L10 14l10 12 4-16 4 16 10-12 4 22z" fill="none"/><path d="M6 40h36"/>',
   '<path d="M24 6L44 40H4z" fill="none"/><path d="M24 18v12"/><circle cx="24" cy="35" r="1.5" fill="#fff"/>',
   '<path d="M10 42V8h28v34M10 8h28M10 42h28" fill="none"/><path d="M16 14l16 8-16 2z" fill="#fff"/>',
+  '<circle cx="14" cy="16" r="6" fill="none"/><circle cx="34" cy="16" r="6" fill="none"/><path d="M6 34c2-8 14-8 16 0M26 34c2-8 14-8 16 0"/><path d="M20 40l4-6 4 6" />',
+  '<path d="M4 30C14 6 34 6 44 30c-10-6-30-6-40 0z" fill="none"/><path d="M12 30l-3 8M36 30l3 8"/>',
 ];
 const svg = (i) => `<svg viewBox="0 0 48 48" width="100%" height="100%" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${IC[i]}</svg>`;
 const css = `@page{size:A4;margin:0}*{box-sizing:border-box;margin:0;padding:0}body{font-family:Carlito,Calibri,sans-serif;color:#1E2761;width:210mm;height:297mm;position:relative}

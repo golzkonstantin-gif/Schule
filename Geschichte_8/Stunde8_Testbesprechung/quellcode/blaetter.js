@@ -82,14 +82,14 @@ const kette = (inhalt, fragen, nl) => {
   // ---------- Lehrkraft: Vortragsthemen ----------
   const V = [
     ["Olympe de Gouges: Auch Frauen haben Rechte", "Warum schrieb sie 1791 eine eigene Erklärung, und was ist daraus geworden?", "Menschenrechte, Wahlrecht 1791 (Stunde 4, 5)"],
-    ["Marie Antoinette: Königin im Visier", "Warum wurde sie zur Feindin der Revolution, und wie endete ihr Weg?", "Flucht, Krieg, Hinrichtung (Stunde 7)"],
+    ["Haiti: Menschenrechte für alle?", "Was bedeutete die Erklärung von 1789 für Sklaven in den Kolonien?", "Menschenrechte (Stunde 4), Werturteil"],
     ["Die Marseillaise: Vom Marschlied zur Hymne", "Warum singen Soldaten und Bürger dieses Lied, und was sagt der Text?", "Krieg 1792, Symbole der Revolution"],
     ["Sansculotten: Handwerker, die Paris bewegten", "Wer waren sie, was wollten sie, wie wirkten sie auf die Politik?", "Brief (Stunde 7), Terror (Stunde 8)"],
-    ["Danton und Robespierre: Zwei Revolutionäre, ein Streit", "Was trennte sie, und warum musste Danton sterben?", "Terror (Stunde 8)"],
-    ["Haiti: Menschenrechte für alle?", "Was bedeutete die Erklärung von 1789 für Sklaven in den Kolonien?", "Menschenrechte (Stunde 4), Werturteil"],
-    ["Napoleon: Vom Offizier zum Kaiser", "Wie nutzte er die Lage nach der Revolution?", "Ende der Revolution (Stunde 9)"],
+    ["Marie Antoinette: Königin im Visier", "Warum wurde sie zur Feindin der Revolution, und wie endete ihr Weg?", "Flucht, Krieg, Hinrichtung (Stunde 7)"],
     ["Die Schreckensherrschaft: Rettung oder Verrat der Revolution?", "Wie funktionierte der Terror 1793 und 1794, und wie beurteilst du ihn nach einem Maßstab deiner Wahl?", "Terror (Stunde 8), Menschenrechte, Werturteil"],
     ["Die Guillotine: Erfindung und Einsatz", "Warum wurde sie erfunden, und wie wurde sie zum Symbol des Terrors?", "Terror (Stunde 8); beschreiben, nicht gutheißen"],
+    ["Danton und Robespierre: Zwei Revolutionäre, ein Streit", "Was trennte sie, und warum musste Danton sterben?", "Terror (Stunde 8)"],
+    ["Napoleon: Vom Offizier zum Kaiser", "Wie nutzte er die Lage nach der Revolution?", "Ende der Revolution (Stunde 9)"],
   ];
   const v = [p(t("Vorschläge für Vortragsthemen · Geschichte 8C · Lehrkraft", { size: 17, bold: true, color: C.MUTED }), { after: 10 }), p(t("Vortrag zu zweit oder zu dritt", { font: "Cambria", size: 36, bold: true, color: C.PET }), { after: 60 })];
   v.push(table([3700, 4200, 2800], [[cell(p(t("Thema", { bold: true, color: "FFFFFF", size: 19 }), { after: 0 }), 3700, { fill: C.PET }), cell(p(t("Leitfrage", { bold: true, color: "FFFFFF", size: 19 }), { after: 0 }), 4200, { fill: C.PET }), cell(p(t("Bezug zur Reihe", { bold: true, color: "FFFFFF", size: 19 }), { after: 0 }), 2800, { fill: C.PET })],
