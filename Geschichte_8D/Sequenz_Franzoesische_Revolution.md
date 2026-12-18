@@ -31,7 +31,7 @@ Status: geplant · gelaufen · Rückmeldung (R) im Reflexionslog.
 | 6 | 09.12. | 04.12. | **Test 1** (Stunden 1 bis 5) | | offen | offen |
 | 7 | 16.12. | 11.12. | Vom König zur Republik: Flucht, Krieg, Hinrichtung | Zusammenhänge rekonstruieren | offen | offen |
 | – | | | Weihnachtsferien | | | |
-| 8 | 06.01. | 18.12. | Jakobinerherrschaft und Terror | **Sach- und Werturteil** (Modell) | offen | offen |
+| 8 | 06.01. | 18.12. (8C: Reservestunde Testbesprechung, Stunde 8 rückt auf 08.01.) | Jakobinerherrschaft und Terror | **Sach- und Werturteil** (Modell) | offen | offen |
 | 9 | 13.01. | 08.01. | Ende der Revolution (Direktorium) und Napoleon (Aufstieg, Herrschaft, Fall); Urteil angeleitet | Urteil (angeleitet) | offen | offen |
 | 10 | 20.01. | 15.01. | **Test 2** (Stunden 7 bis 9) mit Urteilsaufgabe | Urteil (selbstständig) | offen | offen |
 | 11 | 27.01. | 22.01. | Gesamturteil zur Revolution, Wiener Kongress nur als * | Vergleich mit der Eingangsdiagnose | offen | offen |
@@ -131,3 +131,5 @@ Stand 27.10. Die Wiederholung am Stundenbeginn nutzt abwechselnd Fehlertext, Fal
 **Reihenfolge 8C (Stand 17.11., Lehrkraft):** 13.11. Menschenrechte (Kollegin, Epochenjahr 1789 und Arbeitsblatt), 20.11. Bastille und Ballhausschwur (Stunde-3-Material, hatten sie noch nicht), 27.11. Verfassung 1791 (Stunde 5), 04.12. Test 1. Die 8C tauscht also Stunde 3 und 4 gegenüber der 8D.
 
 **Vormerken für Stunde 5 (21.11.):** Verfassung von 1791. Einstieg möglich: Der König weigerte sich zunächst, die Erklärung der Menschenrechte zu unterschreiben (er wollte Klerus und Adel nicht „berauben“) und tat es erst nach dem Marsch der Frauen nach Versailles (5./6. Oktober 1789). Frage der Stunde 4 als Brücke: Für wen galten die Rechte 1789 wirklich?
+
+**Anpassung 18.12. (8C):** Die Tests der 8C fielen sehr schlecht aus (Zusammenhänge nicht dargestellt). Die Reservestunde am 18.12. wird für Testbesprechung, Rückschau, Zusammenhänge-Training und das Fertigschreiben der Briefe genutzt (`Geschichte_8/Stunde8_Testbesprechung/`). Dadurch rückt die 8C um eine Woche: Stunde 8 am 08.01., Stunde 9 am 15.01., Test 2 voraussichtlich am 22.01.; Gesamturteil offen. Entscheidung der Lehrkraft steht aus. Die 8D bleibt nach Plan; ihre Stunden 8 und 9 sollen Zusammenhänge darstellen ausdrücklich üben.
