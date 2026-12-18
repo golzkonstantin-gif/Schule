@@ -38,7 +38,7 @@ const kette = (inhalt, fragen, nl) => {
   ]]));
   await save("AB_Zusammenhaenge_darstellen_Stunde8_8C.docx", a, "Zusammenhänge darstellen");
 
-  // ---------- Blatt 2: Übersicht Test 1 und Test 2 ----------
+  // ---------- Blatt 2: Übersicht Test 1 und Ausarbeitung ----------
   const rowsT1 = [
     ["1", "Daten zuordnen", "Zeitstrahl immer wieder: 5. Mai, 20. Juni, 14. Juli, 4. August, 26. August", "16.10. bis 27.11."],
     ["2", "Vorgeschichte: wahr oder falsch", "Zeitleiste bis zum 5. Mai, Krieg in Amerika und Schulden, Zahlen und Abstimmung nach Ständen und nach Köpfen, Übersicht Vorgeschichte (Schnipsel legen)", "16.10. und 27.11."],
@@ -46,7 +46,7 @@ const kette = (inhalt, fragen, nl) => {
     ["4", "Verzicht auf die Vorrechte und Menschenrechte", "Arbeitsblatt zu den Artikeln 1, 2, 3, 4, 6, 10 und 11; Ende der Vorrechte am 4. August", "13.11."],
     ["5", "Die Verfassung von 1791", "Merksatz konstitutionelle Monarchie, Schaubild, Aktiv- und Passivbürger", "27.11."],
   ];
-  const b = [...kopf("Test 1 zurück, Test 2 voraus", "Alles im Test war Unterrichtsgegenstand · zum Einkleben")];
+  const b = [...kopf("Test 1 zurück, Ausarbeitung voraus", "Alles im Test war Unterrichtsgegenstand · zum Einkleben")];
   b.push(p(t("Test 1: Wo hatten wir das im Unterricht?", { font: "Cambria", bold: true, size: 26, color: C.NAVY }), { after: 50 }));
   rowsT1.forEach(([n, ti, was, wann], i) => b.push(table([700, 2900, 5200, 1900], [[
     cell(p(t(n, { font: "Cambria", bold: true, size: 30, color: "FFFFFF" }), { align: "center", after: 0 }), 700, { fill: C.PET, va: "center", b: NB }),
@@ -54,13 +54,13 @@ const kette = (inhalt, fragen, nl) => {
     cell(p(t(was, { size: 18 }), { after: 0 }), 5200, { fill: i % 2 ? "FFFFFF" : C.L1, va: "center", b: NB }),
     cell(p(t(wann, { size: 18, bold: true, color: C.MUTED }), { after: 0, align: "right" }), 1900, { fill: i % 2 ? "FFFFFF" : C.L1, va: "center", b: NB }),
   ]])));
-  b.push(p(t("Test 2: Das kommt dran (Termin im Januar, wird angesagt)", { font: "Cambria", bold: true, size: 26, color: C.NAVY }), { before: 150, after: 50 }));
+  b.push(p(t("Statt Test 2: die Ausarbeitung (Ende Januar)", { font: "Cambria", bold: true, size: 26, color: C.NAVY }), { before: 150, after: 50 }));
   const th = [["Von der Verfassung bis Robespierre", "Flucht und Verrat des Königs, Krieg, Republik, Hinrichtung des Königs. Dein Zeitstrahl und dein Brief helfen dir."], ["Jakobinerherrschaft und Terror", "Warum der Terror begann, was er bedeutete und warum er gegen die Menschenrechte von 1789 verstieß."], ["Ende der Revolution und Napoleon", "Wie die Revolution endete und wie Napoleon aufstieg."]];
   th.forEach(([a1, b1], i) => b.push(table([700, 3600, 6400], [[cell(p(t(String(7 + i), { font: "Cambria", bold: true, size: 26, color: "FFFFFF" }), { align: "center", after: 0 }), 700, { fill: C.NAVY, va: "center", b: NB }), cell(p(t(a1, { bold: true, size: 20 }), { after: 0 }), 3600, { fill: i % 2 ? "FFFFFF" : C.L1, va: "center", b: NB }), cell(p(t(b1, { size: 18 }), { after: 0 }), 6400, { fill: i % 2 ? "FFFFFF" : C.L1, va: "center", b: NB })]])));
-  b.push(p(t("Daran erkennst du die Aufgaben:", { bold: true, size: 20, color: C.PET }), { before: 100, after: 30 }));
-  [["Daten sind vorgegeben.", "Du musst sie nur richtig zuordnen."], ["Zusammenhänge darstellen.", "Grund und Folge, verbunden mit weil, deshalb oder dadurch."], ["Sachurteil.", "Was wollten die Menschen, und was ist herausgekommen? Nenne einen Beleg."], ["Werturteil.", "Beurteile nach einem Maßstab, den du nennst und begründest."]].forEach(([x, y]) => b.push(p([t("☐ ", { size: 20 }), t(x + " ", { bold: true, size: 20 }), t(y, { size: 20 })], { after: 25, indent: { left: 200 } })));
+  b.push(p(t("Das übst du dafür:", { bold: true, size: 20, color: C.PET }), { before: 100, after: 30 }));
+  [["Zusammenhänge darstellen.", "Grund und Folge, verbunden mit weil, deshalb oder dadurch."], ["Sachurteil.", "Was wollten die Menschen, und was ist herausgekommen? Nenne einen Beleg."], ["Werturteil.", "Beurteile nach einem Maßstab, den du nennst und begründest."]].forEach(([x, y]) => b.push(p([t("☐ ", { size: 20 }), t(x + " ", { bold: true, size: 20 }), t(y, { size: 20 })], { after: 25, indent: { left: 200 } })));
   b.push(p(t("So bereitest du dich vor: Zeitstrahl durchlesen, zu jedem Ereignis einen Satz mit „weil“ oder „deshalb“ sagen, dem Partner vorlesen.", { italics: true, size: 19, color: C.MUTED }), { before: 70, after: 0 }));
-  await save("Uebersicht_Test1_Test2_Stunde8_8C.docx", b, "Test 1 zurück, Test 2 voraus");
+  await save("Uebersicht_Test1_Ausarbeitung_Stunde8_8C.docx", b, "Test 1 zurück, Ausarbeitung voraus");
 
   // ---------- Blatt 3: Lösungen Test 1 ----------
   const L = [
