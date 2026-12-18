@@ -1,0 +1,16 @@
+const { C, W, t, p, table, save } = require("./lib.js");
+const { TableCell, TableRow, Table, WidthType, BorderStyle, ShadingType } = require("docx");
+const G = "B7791F", GL = "FCF3E0";
+const dash = { style: BorderStyle.DASHED, size: 8, color: "7A7A7A" };
+const B = { top: dash, bottom: dash, left: dash, right: dash };
+const CW = Math.floor(W / 2);
+const b = (x) => p(t("• " + x, { size: 21 }), { after: 40 });
+const K = [
+  ["1  Umfang: 6 bis 7 Folien", G, [p(t("Eine Folie pro Aufgabe:", { size: 21, bold: true }), { after: 40 }), b("Folie 1: Titel mit Leitfrage und Namen"), b("Folien 2 bis 5: je Teilfrage eine Folie"), b("Folie 6: Antwort auf die Leitfrage und Bedeutung: Was änderte sich dadurch?"), b("Folie 7: Quellen (Buchseite, Internetseite)"), p(t("Der Redeanteil ist ausgeglichen: Jede Person spricht etwa gleich lang. Verteilt die Folien so, dass das klappt.", { size: 21, bold: true, color: C.RED }), { before: 60, after: 0 })]],
+  ["2  So werden Folien lesbar", C.PET, [b("Höchstens etwa 30 Wörter pro Folie"), b("Stichwörter statt ganzer Sätze, du sprichst frei"), b("Schrift mindestens 28 Punkt, dunkel auf hell"), b("Mindestens zwei Bilder, Karten oder Quellen, mit Angabe, woher sie stammen"), b("Mindestens eine Folie zeigt einen Zusammenhang: Grund → Auslöser → Handlung → Folge")]],
+  ["3  Daran messen wir die Folien", C.NAVY, [p([t("Stufe 1: ", { bold: true, size: 21 }), t("Ich kann Folien übersichtlich und lesbar gestalten, mit richtigen Fakten.", { size: 21 })], { after: 60 }), p([t("Stufe 2: ", { bold: true, size: 21 }), t("Zusätzlich: Ich kann einen Zusammenhang sichtbar machen (Kette, Pfeile, Zeitstrahl) und alle Quellen angeben.", { size: 21 })], { after: 60 }), p([t("Stufe 3: ", { bold: true, size: 21 }), t("Zusätzlich: Ich kann die Leitfrage auf einer eigenen Folie beantworten und die Bedeutung begründen.", { size: 21 })], { after: 40 }), p(t("Die Rückmeldung gibt die Lehrkraft.", { size: 18, italics: true, color: C.MUTED }), { after: 0 })]],
+  ["4  Checkliste vor der Abgabe", C.RED, ["Titelfolie mit Leitfrage und Namen", "Höchstens etwa 30 Wörter, mindestens 28 Punkt", "Mindestens zwei Bilder oder Quellen mit Angabe", "Eine Folie mit Kette oder Zeitstrahl", "Ergebnisfolie mit Antwort", "Quellenfolie am Ende", "Probe gesprochen: Zeit stimmt, Redeanteil ausgeglichen"].map((x) => p(t("☐ " + x, { size: 20 }), { after: 35 }))],
+];
+const card = ([h, col, kids], i) => new TableCell({ children: [p(t(h, { font: "Cambria", bold: true, size: 26, color: col }), { after: 80 }), ...kids], width: { size: CW, type: WidthType.DXA }, borders: B, shading: { fill: i % 3 ? "FFFFFF" : GL, type: ShadingType.CLEAR, color: "auto" }, margins: { top: 140, bottom: 120, left: 180, right: 180 } });
+const tbl = new Table({ width: { size: CW * 2, type: WidthType.DXA }, columnWidths: [CW, CW], rows: [[0, 1], [2, 3]].map((r) => new TableRow({ children: r.map((i) => card(K[i], i)), height: { value: 7000, rule: "exact" }, cantSplit: true })) });
+(async () => save("Schnipsel_Praesentation_8C.docx", [p(t("Deine Präsentation · Geschichte 8C · ausschneiden und einkleben", { size: 16, color: C.MUTED }), { after: 40 }), tbl], "Präsentation-Schnipsel", { top: 500, bottom: 300, left: 600, right: 600 }))();
