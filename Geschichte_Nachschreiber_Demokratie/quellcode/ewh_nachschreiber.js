@@ -94,14 +94,19 @@ const doc = new Document({
     children: [
       p(t("Nachschreibklausur Geschichte · Erwartungshorizont", { size: 16, color: "5B6B8C" }), { after: 20 }),
       p(t("Die attische Demokratie – gutes Vorbild für heutige Zeiten?", { bold: true, size: 22 }), { after: 40 }),
-      p(t("Bewerten Sie unter der oben genannten Themenfrage die Position des Verfassers, indem Sie das Material analysieren und die Position des Verfassers herausarbeiten (Aufgabe 1), die wesentlichen politischen und gesellschaftlichen Strukturen der attischen Demokratie erläutern (Aufgabe 2) und auf dieser Basis ein begründetes Urteil zur Themenfrage formulieren (Aufgabe 3).", { size: 16, italics: true }), { after: 80 }),
       p(t("Name:", { size: 20 }), { after: 120 }), mk(rows1),
       new Paragraph({ children: [new PageBreak()] }), p(t("Name:", { size: 20 }), { after: 200 }), mk(page2),
-      new Paragraph({ children: [new PageBreak()] }),
-      p(t("Bewertungshinweise zum EWH (Punktestufen)", { bold: true, size: 24 }), { after: 80 }),
-      mk(page3, 10206, [1900, 5200, 3106]),
-      p(t("Hinweise für die Lehrkraft: Zeilenangaben nach der Nummerierung auf M1 (Z.1 = „Grundlage der demokratischen Staatsform …“). Im Einleitungstext von M1 steht „Vom Staat der Athener“, die Quellenangabe nennt die „Politiká“; beide Angaben als Titel akzeptieren. Aufgabe 1 entspricht AFB I und (D), Aufgabe 2 dem historischen Kontext, Aufgabe 3 AFB III. Halbpunkte je Kriterium sind möglich, die Summe je AFB wird abgerundet. Notenschlüssel: siehe Notenschluessel_AFB (38 Punkte).", { size: 16, color: "5B6B8C" }), { before: 100 }),
     ],
   }],
 });
+const doc2 = new Document({
+  styles: { default: { document: { run: { font: "Arial", size: 20 } } } },
+  sections: [{ properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 800, bottom: 700, left: 850, right: 850 } } },
+    children: [
+      p(t("Nachschreibklausur Geschichte · Die attische Demokratie – gutes Vorbild für heutige Zeiten?", { size: 16, color: "5B6B8C" }), { after: 40 }),
+      p(t("Bewertungshinweise zum EWH (Punktestufen)", { bold: true, size: 24 }), { after: 80 }),
+      mk(page3, 10206, [1900, 5200, 3106]),
+    ] }],
+});
 Packer.toBuffer(doc).then(b => { fs.writeFileSync(path.join(__dirname, "..", "EWH_Nachschreiber_Attische_Demokratie.docx"), b); console.log("ok"); });
+Packer.toBuffer(doc2).then(b => { fs.writeFileSync(path.join(__dirname, "..", "Bewertungshinweise_Nachschreiber.docx"), b); console.log("ok2"); });
