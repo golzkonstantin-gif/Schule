@@ -64,6 +64,20 @@ function base(title, opts = {}) {
   txt(s, "So genau wie Schleiermacher sollen uns heute alle Gruppen in ihre Zeit führen.", { x: 0.5, y: 5.9, w: 12.3, h: 0.9, italic: true, color: RED, fontSize: 24 });
   s.addNotes("Erst mündlich sammeln, dann die Kästen zeigen. Bürgerliche Werte dazu: Privatheit, Familie und Freundschaft, Gefühl, Bildung, Ordnung, Rolle der Hausfrau, Wohlstand.");
 }
+// Kriterien für den Vortrag (Einzelnote, 40 Punkte)
+{
+  const s = base("Bewertung: Einzelnote, 40 Punkte");
+  D.KRIT.forEach(([k, v], i) => {
+    const y = 1.45 + i * 1.12;
+    rect(s, 0.5, y, 12.33, 1.0, i % 2 ? PAPER2 : WHITE, { line: PAPER2 });
+    txt(s, k, { x: 0.7, y, w: 4.2, h: 1.0, bold: true, color: GREEN, valign: "middle", fontSize: 22 });
+    txt(s, v, { x: 5.0, y, w: 6.6, h: 1.0, valign: "middle", fontSize: 20 });
+    txt(s, "10", { x: 11.7, y, w: 0.95, h: 1.0, bold: true, color: RED, align: "right", valign: "middle" });
+  });
+  rect(s, 0.5, 6.0, 12.33, 1.05, WHITE, { line: RED, lw: 2 });
+  txt(s, [{ text: "Deckel: ", options: { bold: true, color: RED } }, { text: "Ohne historische Vorlage (gekaufte Kekse, beliebiger Tanz, Spiel ohne Quelle) bei „Gemeinsam erleben“ höchstens 3 Punkte." }], { x: 0.8, y: 6.0, w: 11.8, h: 1.05, valign: "middle", fontSize: 21 });
+  s.addNotes("Bewertet wird der eigene Teil; jede/r spricht mindestens 2 Minuten. Nach jeder Gruppe eine Rückfrage an jede Person zum eigenen Teil. Bewertungsraster je Gruppe liegt bereit.");
+}
 // 4 Beobachtungsauftrag
 {
   const s = base("Beobachtungsauftrag");
