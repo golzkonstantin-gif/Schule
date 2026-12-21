@@ -1,10 +1,11 @@
 // Jeopardy Deutsch 7A: Titel · Spielregeln · Spielfeld (klickbar) · je Feld Aufgabe + Lösung · Finale · Siegerehrung
 // Navigation: Feld anklicken → Aufgabe · „Lösung zeigen“ → Lösung · „Zum Spielfeld“ → zurück. Punkte notiert die Lehrkraft an der Tafel.
 const pptxgen = require("pptxgenjs");
-const D = require("./jeopardy_daten.js");
+const D = require(process.env.DATA || "./jeopardy_daten.js"); // DATA=./jeopardy_schwer_daten.js für die schwere Fassung
+const TITEL = D.TITEL || "Deutsch-Jeopardy", DATEI = D.DATEI || "Jeopardy_Deutsch_7A";
 const pres = new pptxgen();
 pres.layout = "LAYOUT_WIDE";
-pres.title = "Jeopardy Deutsch 7A";
+pres.title = TITEL;
 const NAVY = "1E2761", NAVY2 = "24306E", MUTED = "5B6B8C", ICE = "CADCFC", WHITE = "FFFFFF", GOLD = "F2C14E", LIGHT = "F4F7FD", GREEN = "2E9E6B";
 const HEAD = "Cambria", BODY = "Calibri";
 const VAL = [100, 200, 300, 400, 500];
@@ -24,9 +25,9 @@ function button(s, label, slide, x, y, w = 3.0, h = 0.6, fill = GOLD, color = NA
 {
   const s = pres.addSlide();
   darkBg(s);
-  txt(s, "DEUTSCH 7A · WIEDERHOLUNG", { x: 0.9, y: 2.0, w: 11, h: 0.4, fontSize: 14, color: ICE, charSpacing: 2 });
-  txt(s, "Deutsch-Jeopardy", { x: 0.9, y: 2.5, w: 11.5, h: 1.0, fontFace: HEAD, fontSize: 50, bold: true, color: WHITE });
-  txt(s, "Zeitformen · Balladen · Sachtexte · Rechtschreibung · Sprachtraining", { x: 0.9, y: 3.65, w: 11.5, h: 0.5, fontSize: 22, italic: true, color: ICE });
+  txt(s, D.KICKER || "DEUTSCH 7A · WIEDERHOLUNG", { x: 0.9, y: 2.0, w: 11, h: 0.4, fontSize: 14, color: ICE, charSpacing: 2 });
+  txt(s, TITEL, { x: 0.9, y: 2.5, w: 11.5, h: 1.0, fontFace: HEAD, fontSize: 50, bold: true, color: WHITE });
+  txt(s, D.KAT.map((k) => k.name).join(" · "), { x: 0.9, y: 3.65, w: 11.5, h: 0.5, fontSize: 22, italic: true, color: ICE });
   button(s, "Zu den Spielregeln", 2, 0.9, 4.6, 3.4);
   s.addNotes("Vorbereitung: Klasse in 4 Teams einteilen (gemischt). Jedes Team braucht ein Blatt Papier als Antwortblatt und einen Stift. An der Tafel eine Punktetabelle mit den Teamnamen.");
 }
@@ -36,7 +37,7 @@ function button(s, label, slide, x, y, w = 3.0, h = 0.6, fill = GOLD, color = NA
   s.background = { color: WHITE };
   txt(s, "SPIELREGELN", { x: 0.6, y: 0.4, w: 9, h: 0.3, fontSize: 12, color: MUTED, charSpacing: 2 });
   txt(s, "So wird gespielt", { x: 0.6, y: 0.72, w: 12, h: 0.7, fontFace: HEAD, fontSize: 32, bold: true });
-  ["Ihr spielt in 4 Teams. Jedes Team hat ein Antwortblatt.", "Ein Team wählt eine Kategorie und eine Punktzahl. Reihum ist jedes Team einmal dran.", "Alle Teams lösen jede Aufgabe: Ihr beratet leise und schreibt die Antwort auf. Zeit: 30 Sekunden.", "„Stifte hoch!“ – Dann zeigt jedes Team sein Blatt.", "Jedes Team mit richtiger Antwort bekommt die Punkte. Steht „Begründe“ in der Aufgabe, zählt die Antwort nur mit Begründung.", "Zum Schluss gibt es ein Finale: Dort setzt ihr eure Punkte ein."].forEach((r, i) => {
+  ["Ihr spielt in 4 Teams. Jedes Team hat ein Antwortblatt.", "Ein Team wählt eine Kategorie und eine Punktzahl. Reihum ist jedes Team einmal dran.", "Alle Teams lösen jede Aufgabe: Ihr beratet leise und schreibt die Antwort auf. Zeit: " + (D.ZEIT || 30) + " Sekunden.", "„Stifte hoch!“ – Dann zeigt jedes Team sein Blatt.", "Jedes Team mit richtiger Antwort bekommt die Punkte. Steht „Begründe“ in der Aufgabe, zählt die Antwort nur mit Begründung.", "Zum Schluss gibt es ein Finale: Dort setzt ihr eure Punkte ein."].forEach((r, i) => {
     const y = 1.6 + i * 0.78;
     s.addShape(pres.shapes.OVAL, { x: 0.6, y, w: 0.5, h: 0.5, fill: { color: NAVY }, line: { type: "none" } });
     txt(s, String(i + 1), { x: 0.6, y, w: 0.5, h: 0.5, fontSize: 16, bold: true, color: WHITE, align: "center", valign: "middle" });
@@ -49,7 +50,7 @@ function button(s, label, slide, x, y, w = 3.0, h = 0.6, fill = GOLD, color = NA
 {
   const s = pres.addSlide();
   s.background = { color: NAVY };
-  txt(s, "Deutsch-Jeopardy", { x: 0.5, y: 0.2, w: 8, h: 0.55, fontFace: HEAD, fontSize: 26, bold: true, color: WHITE });
+  txt(s, TITEL, { x: 0.5, y: 0.2, w: 8, h: 0.55, fontFace: HEAD, fontSize: 26, bold: true, color: WHITE });
   const x0 = 0.5, cw = 2.42, gap = 0.08, y0 = 0.95;
   D.KAT.forEach((k, c) => {
     const x = x0 + c * (cw + gap);
@@ -70,7 +71,7 @@ D.KAT.forEach((k, c) => k.q.forEach(([a, l, e], i) => {
   txt(sq, kick, { x: 0.6, y: 0.5, w: 10, h: 0.35, fontSize: 14, bold: true, color: k.col, charSpacing: 2 });
   txt(sq, a, { x: 0.8, y: 1.5, w: 11.7, h: 3.4, fontFace: HEAD, fontSize: a.length > 90 ? 34 : 40, bold: true, valign: "middle", align: "center" });
   sq.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 0.6, y: 5.35, w: 6.4, h: 0.6, fill: { color: LIGHT }, line: { type: "none" }, rectRadius: 0.08 });
-  txt(sq, [{ text: "30 Sekunden · ", options: { bold: true } }, { text: "alle Teams schreiben · dann „Stifte hoch!“" }], { x: 0.85, y: 5.45, w: 6.0, h: 0.4, fontSize: 17 });
+  txt(sq, [{ text: (D.ZEIT || 30) + " Sekunden · ", options: { bold: true } }, { text: "alle Teams schreiben · dann „Stifte hoch!“" }], { x: 0.85, y: 5.45, w: 6.0, h: 0.4, fontSize: 17 });
   button(sq, "Lösung zeigen", iQ(c, i) + 1, 9.7, 5.35);
   sq.addNotes(`Lösung: ${l}\n${e}`);
   const sl = pres.addSlide();
@@ -114,9 +115,9 @@ D.KAT.forEach((k, c) => k.q.forEach(([a, l, e], i) => {
     txt(s, "✓", { x: 0.8, y, w: 0.5, h: 0.5, fontSize: 26, bold: true, color: GREEN });
     txt(s, k, { x: 1.4, y: y + 0.05, w: 11, h: 0.5, fontSize: 24, bold: true });
   });
-  txt(s, [{ text: "Beispiel: ", options: { bold: true, color: GREEN } }, { text: D.FINALE.beispiel }], { x: 0.8, y: 4.4, w: 11.7, h: 0.7, fontSize: 24, align: "center", valign: "middle" });
+  txt(s, [{ text: (D.FINALE.label || "Beispiel") + ": ", options: { bold: true, color: GREEN } }, { text: D.FINALE.beispiel }], { x: 0.8, y: 4.4, w: 11.7, h: 0.7, fontSize: 24, align: "center", valign: "middle" });
   button(s, "Siegerehrung", FINAL + 3, 9.7, 5.6);
-  s.addNotes(`Beispiel: ${D.FINALE.beispiel} – Alle vier Kriterien erfüllt → richtig.`);
+  s.addNotes(D.FINALE.notiz || `Beispiel: ${D.FINALE.beispiel} – Alle vier Kriterien erfüllt → richtig.`);
 }
 {
   const s = pres.addSlide();
@@ -134,5 +135,5 @@ pres.write({ outputType: "nodebuffer" }).then(async (buf) => {
     const xml = await zip.file(name).async("string");
     zip.file(name, xml.replace(/<a:hlinkClick[^>]*[^\/]>[\s\S]*?<\/a:hlinkClick>/g, "").replace(/ u="sng"/g, ""));
   }
-  require("fs").writeFileSync(__dirname + "/../Jeopardy_Deutsch_7A.pptx", await zip.generateAsync({ type: "nodebuffer", compression: "DEFLATE" }));
+  require("fs").writeFileSync(__dirname + "/../" + DATEI + ".pptx", await zip.generateAsync({ type: "nodebuffer", compression: "DEFLATE" }));
 });
