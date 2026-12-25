@@ -22,6 +22,7 @@ Gilt für alle Oberstufenklassen.
 - **Keine „Fertig?“-Hinweise** auf Folien und Karten.
 
 ## Stundenaufbau und Moderation
+- **Schreibphasen nutzen (D11, 25.12., Planungsreflexion):** Im Verlaufsplan steht auch, was die Lehrkraft tut, während die Klasse schreibt: gezielt in drei Hefte schauen (stark, mittel, schwach) und danach auswählen, wer beginnt.
 - **80/20 (D11, 25.12., Wunsch der Mentorin):** Etwa 80 % der Zeit handelt die Klasse, 20 % die Lehrkraft (90 Min.: höchstens 18; 45 Min.: höchstens 9). Im Verlaufsplan den Lehrkraftanteil je Phase in Minuten angeben und summieren. Vorlesen, Sammeln, Moderieren und Prüfen übernehmen möglichst die SuS; die Lösungsfolie kommt erst danach und nur kurz.
 
 - **Vorwissen in jeder Stunde abprüfen:** Fragen auf der Folie, Antworten an die Tafel – aktiviert viele und zeigt, ob alles verstanden ist. *(D11, Okt.)*

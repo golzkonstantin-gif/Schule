@@ -27,7 +27,9 @@ const ZIEL = "Ich kann untersuchen, wie Kleist in zwei Briefen den Verlust von H
 const A1 = "Analysiere die sprachliche Gestaltung der Erschütterung im Brief von 1801.";
 const A2 = "Vergleiche Kleists Selbstkundgabe in den Briefen von 1801 und 1811.";
 const A3 = "Formuliere eine begründete Deutungshypothese zu Michael Kohlhaas.";
-const THESE = "Kleist leidet nicht am Zweifel an der Wahrheit, sondern daran, dass er kein Ziel mehr hat.";
+const KERN = "Fasse Kleists Gedankengang in einem Satz zusammen.";
+const KERN_L = "Weil wir nie prüfen können, ob unser Verstand die Dinge zeigt, wie sie sind, ist für Kleist keine sichere Wahrheit möglich, und damit verliert er das Ziel seines Lebens.";
+const DEUTUNG = "Kleist stellt den Verlust der Wahrheit wie den Verlust eines Glaubens dar: Der Gedanke verwundet ihn und nimmt seinem Leben die Richtung.";
 const VERLAUF = [["Einstieg: grüne Gläser", "8 Min."], ["Der Brief von 1801", "35 Min."], ["Der Brief von 1811", "32 Min."], ["Der erste Satz der Novelle", "15 Min."]];
 // [Kurzform Folie, Beispiel, Wirkung, Beleg]
 const L1 = [
@@ -45,4 +47,4 @@ const L2 = [
   ["Gemeinsam", "hohes Ideal, große Verletzbarkeit", "hohes Ideal, große Verletzbarkeit"],
 ];
 const L3 = "Kohlhaas könnte an einem Ideal festhalten, das die Welt enttäuscht. In den Briefen verliert ein Mensch so seinen Halt. Weil er „rechtschaffen“ ist, trifft ihn Unrecht besonders hart. „Entsetzlich“ würde er dann nicht trotz, sondern wegen seiner Rechtschaffenheit.";
-module.exports = { PT, BL1, BL2, Z1, Z2, QUELLE1, QUELLE2, ERSTER_SATZ, ZIEL, A1, A2, A3, THESE, VERLAUF, L1, L2, L3 };
+module.exports = { PT, BL1, BL2, Z1, Z2, QUELLE1, QUELLE2, ERSTER_SATZ, ZIEL, A1, A2, A3, KERN, KERN_L, DEUTUNG, VERLAUF, L1, L2, L3 };
