@@ -268,6 +268,8 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 - **Lief gut** (Rückmeldung der Lehrkraft, 25.12.). Material: `Kohlhaas/Weihnachten_1800/` (Präsentation 21.12., Bewertungsraster je Gruppe).
 - **Nachtrag Do 10.12.:** Die Stunde wurde **vertreten**; Thema war **Romantik und Klassik** (nicht die Reformen/ALR). Die Reformen-Stunde (AB 3 Kremer) ist damit noch offen; Klassik/Romantik ist als Vorwissen für den Kleist-Einstieg nutzbar (Kleist zwischen beiden Epochen).
 - **Stand für Mo 4.1. (Doppelstunde, 25.12.):** Kleist ist **noch nicht eingeführt** → Einführung nötig. Die Novelle wird **gemeinsam von vorne** gelesen (keine Ferienlektüre); **alle haben das Buch**. Über AB 1 „Maßstäbe meines Handelns“ denkt die Lehrkraft noch nach.
+- **Mo 4.1.: ganze Doppelstunde Kleist** (Entscheidung 25.12.); die Lektüre beginnt danach.
+- **Wunsch der Mentorin (25.12.): 80/20** – 80 % handelt die Klasse, 20 % die Lehrkraft (→ Planungsgrundsätze, `CLAUDE.md`).
 
 ## Hospitationsfeedback (gesammelt)
 

@@ -22,6 +22,7 @@ Gilt für alle Oberstufenklassen.
 - **Keine „Fertig?“-Hinweise** auf Folien und Karten.
 
 ## Stundenaufbau und Moderation
+- **80/20 (D11, 25.12., Wunsch der Mentorin):** Etwa 80 % der Zeit handelt die Klasse, 20 % die Lehrkraft (90 Min.: höchstens 18; 45 Min.: höchstens 9). Im Verlaufsplan den Lehrkraftanteil je Phase in Minuten angeben und summieren. Vorlesen, Sammeln, Moderieren und Prüfen übernehmen möglichst die SuS; die Lösungsfolie kommt erst danach und nur kurz.
 
 - **Vorwissen in jeder Stunde abprüfen:** Fragen auf der Folie, Antworten an die Tafel – aktiviert viele und zeigt, ob alles verstanden ist. *(D11, Okt.)*
 - **Neue Techniken Schritt für Schritt:** gemeinsam ansehen → allein anwenden → kurz prüfen → erst dann das Nächste. Aufgaben einzeln auf Folien zeigen, nicht alle auf einmal. *(D11, Okt.)* – **In der Oberstufe nur bei wirklich neuen Techniken; sonst dichter und schneller (7.12.).**
