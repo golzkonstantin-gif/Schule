@@ -264,6 +264,10 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 - A2-Operator: **„Ordne die Merkmale in den historischen Zusammenhang des Bildungsbürgertums um 1800 ein.“** Lesen: **gemeinsam („wir lesen“)**.
 - **AB (16.12.):** eine Seite, Quelle + Aufgaben, thematisch gestaltet. **Rückmeldung:** „allein, im Heft“ und alle solchen Äußerungen (Fertig?, Stifte weg …) raus – gilt für jeden Unterricht (→ `CLAUDE.md`, Planungsgrundsätze).
 
+### Präsentationen „Weihnachten um 1800“ (Mo 21.12., Doppelstunde) – Rückmeldung
+- **Lief gut** (Rückmeldung der Lehrkraft, 25.12.). Material: `Kohlhaas/Weihnachten_1800/` (Präsentation 21.12., Bewertungsraster je Gruppe).
+- **Nachtrag Do 10.12.:** Die Stunde wurde **vertreten**; Thema war **Romantik und Klassik** (nicht die Reformen/ALR). Die Reformen-Stunde (AB 3 Kremer) ist damit noch offen; Klassik/Romantik ist als Vorwissen für den Kleist-Einstieg nutzbar (Kleist zwischen beiden Epochen).
+
 ## Hospitationsfeedback (gesammelt)
 
 ### Schriftliches Feedback der Ausbilderin zur Planung „Was ist das für ein Mensch?“ (Kleist-Einstieg, Stand 6.12.; Hospitation am 3.12. entfallen)
