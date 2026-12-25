@@ -64,7 +64,7 @@ Unterrichtsmaterial (Deutsch). Die Lehrkraft plant mit Claude, meldet zurück, w
 - Leistungssportler: Judo, Handball, Gewichtheben.
 - **S-PL (Polnisch als Herkunftssprache), jede Stunde:** Handreichung `Handreichung_Polnisch_<Datum>` (½–1 A4). Fachbegriffe (Artikel, Plural), Aufträge und Beispiele deutsch; Ziel, Ablauf und Erklärungen polnisch; keine Lösungen. Vokabelliste fortführen, je Einheit ein Lernblatt. Gegenlesen empfehlen.
 - Gegenüber der Klasse **„Sprachtraining“**, nie „Grammatik“.
-- **Sprachtraining in jeder Doppelstunde** **[?]**, aus dem Text heraus: entdecken → Merksatz → üben → zurück zum Text → reflektieren.
+- **Sprachtraining nur, wenn es passt** (nicht automatisch in jeder Doppelstunde), dann aus dem Text heraus: entdecken → Merksatz → üben → zurück zum Text → reflektieren.
 - **Rechtschreibung:** Problem ist vor allem die Haltung. Relevanz zeigen, Fehlersuche kleinschrittig anleiten, als Spiel oder Expertenrolle, Gelungenes zuerst. Nicht predigen. Geplant: „Satz des Tages“ (noch nicht ausgestaltet).
 - **Aktuelle Einheit:** **[?]**
 - Gattungen: Epik = ein Erzähler vermittelt; Dramatik = kein Erzähler; Lyrik = Verse, Strophen, Reim.
