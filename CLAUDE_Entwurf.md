@@ -1,6 +1,6 @@
 # Unterrichtsplanung – Hinweise für Claude
 
-> **ENTWURF (25.12.), noch nicht gültig.** Bis zur Freigabe gilt `CLAUDE.md`. Stellen mit **[?]** sind offen.
+> **ENTWURF (25.12.), noch nicht gültig.** Bis zur Freigabe gilt `CLAUDE.md`.
 
 Unterrichtsmaterial (Deutsch). Die Lehrkraft plant mit Claude, meldet zurück, wie Stunden liefen, und die Planung wird dadurch besser.
 
@@ -66,7 +66,7 @@ Unterrichtsmaterial (Deutsch). Die Lehrkraft plant mit Claude, meldet zurück, w
 - Gegenüber der Klasse **„Sprachtraining“**, nie „Grammatik“.
 - **Sprachtraining nur, wenn es passt** (nicht automatisch in jeder Doppelstunde), dann aus dem Text heraus: entdecken → Merksatz → üben → zurück zum Text → reflektieren.
 - **Rechtschreibung:** Problem ist vor allem die Haltung. Relevanz zeigen, Fehlersuche kleinschrittig anleiten, als Spiel oder Expertenrolle, Gelungenes zuerst. Nicht predigen. Geplant: „Satz des Tages“ (noch nicht ausgestaltet).
-- **Aktuelle Einheit:** **[?]**
+- **Aktuelle Einheit:** nach den Weihnachtsferien noch offen – vor der ersten Planung nachfragen.
 - Gattungen: Epik = ein Erzähler vermittelt; Dramatik = kein Erzähler; Lyrik = Verse, Strophen, Reim.
 - Offen aus der Verb-Einheit: Futur II, Hilfs-/Vollverb, Modalverben, Satzklammer. Bis alle Tempora behandelt sind: markieren, keine Klammerbögen.
 
