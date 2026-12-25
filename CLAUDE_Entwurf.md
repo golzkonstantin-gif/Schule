@@ -49,7 +49,7 @@ Unterrichtsmaterial (Deutsch). Die Lehrkraft plant mit Claude, meldet zurück, w
 - **Keine Zeitangaben** auf Arbeitsblättern, Schnipseln und Tests.
 - **Merksätze** nicht abschreiben lassen, sondern einkleben; immer mit „Wofür?“ und Test. Auf Folien: Kernsatz im roten Rahmen, Beispiel farbig, direkt vor der Übung.
 - **PowerPoint** ist Standard, ein Beamer ist da. Lösungen aufdeckbar bzw. in den Notizen.
-- **Tafelskript** **[?]**: je Schritt Tätigkeit, wörtliche Ansage, Anschrieb, Lösung; Heftübersicht; am Ende „Umsetzung der Erkenntnisse“ (AVIVA, Direkte Instruktion, Differenzierung, Beobachtungsschwerpunkte).
+- **Kein Tafelskript als Standard:** Die Folien-Notizen reichen. Dort stehen je Folie die wörtliche Ansage, was die Klasse tut, ggf. der Tafelanschrieb und die Lösung. Ein Tafelskript nur auf Wunsch oder wenn ohne Präsentation gearbeitet wird.
 - **Feste Ansagen** bei jedem Wechsel („Stifte liegen. Ihr hört nur zu.“). Übungen immer gleich: Nummer, Titel, Schritte mit Verb am Anfang, Arbeitsform.
 - **Kreuzworträtsel:** vom Oberbegriff zum Unterbegriff.
 
