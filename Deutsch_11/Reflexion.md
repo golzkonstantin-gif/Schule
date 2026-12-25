@@ -273,6 +273,7 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 - **Befund bei der Prüfung:** Der Brief vom 10.11.1811 beginnt im Original mit dem „Entschluß zu sterben“. Der Auszug vom Dezember (`Kleist_Einstieg/`) setzt erst danach ein; das ist dort nur an […] zu erkennen. Vor dem Einsatz entscheiden, wie die Selbsttötung angesprochen wird.
 - **Material 4.1. erstellt:** `Kohlhaas/Kleist_Briefe/` (AB, Präsentation, Tafelskript). Entscheidung der Lehrkraft: Brief von 1811 **gekürzt**; die Lehrkraft spricht Kleists Selbsttötung und die Kürzung vor dem Lesen selbst an. Ersetzt `Kleist_Einstieg/` (Dezember).
 - **Überarbeitung nach Reflexion:** Vor der Sprachanalyse sichert die Klasse die **Kernaussage** (Muster der Mentorin: erst Kernbotschaft, dann Analyse); Streitfrage gestrichen; Lösung A1 beginnt mit einer Deutung; Gelenksatz vor A3 als Frage; keine Lösungsfolie zur Hypothese; Austausch vor A2; Lehrkraft liest während der Schreibphasen in je drei Heften.
+- **Selbstreflexion der Lehrkraft (25.12.):** Gelungen ist die Stunde, wenn die Klasse aktiv ist, gute Produkte vorstellt und das Ziel erreicht. Erkenntnis dazu: Bisher stützt sich das Urteil auf zu wenige Stichproben (→ Planungsgrundsätze).
 - **Wunsch der Mentorin (25.12.): 80/20** – 80 % handelt die Klasse, 20 % die Lehrkraft (→ Planungsgrundsätze, `CLAUDE.md`).
 
 ## Hospitationsfeedback (gesammelt)
