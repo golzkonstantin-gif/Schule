@@ -269,6 +269,8 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 - **Nachtrag Do 10.12.:** Die Stunde wurde **vertreten**; Thema war **Romantik und Klassik** (nicht die Reformen/ALR). Die Reformen-Stunde (AB 3 Kremer) ist damit noch offen; Klassik/Romantik ist als Vorwissen für den Kleist-Einstieg nutzbar (Kleist zwischen beiden Epochen).
 - **Stand für Mo 4.1. (Doppelstunde, 25.12.):** Kleist ist **noch nicht eingeführt** → Einführung nötig. Die Novelle wird **gemeinsam von vorne** gelesen (keine Ferienlektüre); **alle haben das Buch**. Über AB 1 „Maßstäbe meines Handelns“ denkt die Lehrkraft noch nach.
 - **Mo 4.1.: ganze Doppelstunde Kleist** (Entscheidung 25.12.); die Lektüre beginnt danach.
+- **Entscheidung zum 4.1.: zwei Briefe statt vier.** Leitproblem „Was geschieht mit einem Menschen, dem seine Gewissheiten zerbrechen?“, Schwerpunkt Kompetenz (Briefe untersuchen). Quellen: Kleist an Wilhelmine von Zenge (1801, „grüne Gläser“) und an Marie von Kleist (10.11.1811), geprüft an der Ausgabe Hanser 1961 (Projekt Gutenberg, Briefe).
+- **Befund bei der Prüfung:** Der Brief vom 10.11.1811 beginnt im Original mit dem „Entschluß zu sterben“. Der Auszug vom Dezember (`Kleist_Einstieg/`) setzt erst danach ein; das ist dort nur an […] zu erkennen. Vor dem Einsatz entscheiden, wie die Selbsttötung angesprochen wird.
 - **Wunsch der Mentorin (25.12.): 80/20** – 80 % handelt die Klasse, 20 % die Lehrkraft (→ Planungsgrundsätze, `CLAUDE.md`).
 
 ## Hospitationsfeedback (gesammelt)
