@@ -4,6 +4,8 @@
 
 Unterrichtsmaterial (Deutsch). Die Lehrkraft plant mit Claude, meldet zurück, wie Stunden liefen, und die Planung wird dadurch besser.
 
+**Abschnitte 1–6 gelten für alle Klassen und Fächer**, Abschnitt 7 nur für Deutsch 7A.
+
 ## 1. Arbeitsweise
 
 1. **Vor jeder Planung** das Reflexionslog der Klasse lesen und die Planung darauf beziehen.
@@ -33,13 +35,13 @@ Unterrichtsmaterial (Deutsch). Die Lehrkraft plant mit Claude, meldet zurück, w
 
 ## 4. Aufgaben und Schreiben
 
-- **Ton 7. Klasse:** Fachbegriffe, Begründungen, Fehleranalyse; keine Grundschulanmutung, keine Fingerspiele, keine Modus- oder Symbolkarten. Vergleiche aus der Lebenswelt sind erwünscht.
+- **Ton passend zur Altersstufe** (in der 7A: 7. Klasse): Fachbegriffe, Begründungen, Fehleranalyse; keine Grundschulanmutung, keine Fingerspiele, keine Modus- oder Symbolkarten. Vergleiche aus der Lebenswelt sind erwünscht.
 - **Eindeutig:** Textstelle, Zahl der Antworten und Antwortformat nennen.
 - **Fehleraufgaben:** nur die Gesamtzahl nennen, korrigiert aufschreiben, nichts ankreuzen.
 - **Schreiben:** wenig Input, schnell loslegen. Inhalt über Fragen steuern, Sprache frei lassen: 2–3 Wendungen je Abschnitt als Angebot, kurze Checkliste, „eigene Worte ✓ / abgeschrieben ✗“. Keine fertigen Sätze.
 - **Ideenhilfen** (Leitfragen) nur bei Bedarf als kleiner Schnipsel.
 - **Nacherzählen:** Stichwörter je Abschnitt, Einstiegssatz, Verknüpfungswörter.
-- **Sport** nur, wo es passt. Ein Text für alle reicht meist; Fassungen je Sportart nur, wenn die Sportart zählt. Muster ohne Abschreibgefahr: Tischtennis.
+- **Alle Klassen bestehen aus Leistungssportlern** (Sportarten im Reflexionslog der Klasse). Sportbezug nur, wo er passt. Ein Text für alle reicht meist; Fassungen je Sportart nur, wenn die Sportart zählt. Muster ohne Abschreibgefahr: Tischtennis.
 - **Wiederholungsspiele:** anspruchsvoll (anwenden, begründen, umformen), alle Teams antworten schriftlich.
 
 ## 5. Material
