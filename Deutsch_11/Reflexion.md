@@ -274,6 +274,7 @@ Grundlage ist `Methoden/Literatur_Unterrichtsqualitaet.md` (AVIVA, Direkte Instr
 - **Material 4.1. erstellt:** `Kohlhaas/Kleist_Briefe/` (AB, Präsentation, Tafelskript). Entscheidung der Lehrkraft: Brief von 1811 **gekürzt**; die Lehrkraft spricht Kleists Selbsttötung und die Kürzung vor dem Lesen selbst an. Ersetzt `Kleist_Einstieg/` (Dezember).
 - **Überarbeitung nach Reflexion:** Vor der Sprachanalyse sichert die Klasse die **Kernaussage** (Muster der Mentorin: erst Kernbotschaft, dann Analyse); Streitfrage gestrichen; Lösung A1 beginnt mit einer Deutung; Gelenksatz vor A3 als Frage; keine Lösungsfolie zur Hypothese; Austausch vor A2; Lehrkraft liest während der Schreibphasen in je drei Heften.
 - **Selbstreflexion der Lehrkraft (25.12.):** Gelungen ist die Stunde, wenn die Klasse aktiv ist, gute Produkte vorstellt und das Ziel erreicht. Erkenntnis dazu: Bisher stützt sich das Urteil auf zu wenige Stichproben (→ Planungsgrundsätze).
+- **Ergänzt (26.12.):** Reisebitte „laß mich reisen“ im Auszug von 1801 (Selbstkundgabe oder Appell?), zwei Zeitmarken (Min. 33 und 50), Prüfmomente für die ganze Klasse (Abstimmung nach der Kernaussage, alle A3-Hypothesen einsammeln). Nach der Stunde eintragen: Verteilung der drei Stapel.
 - **Wunsch der Mentorin (25.12.): 80/20** – 80 % handelt die Klasse, 20 % die Lehrkraft (→ Planungsgrundsätze, `CLAUDE.md`).
 
 ## Hospitationsfeedback (gesammelt)

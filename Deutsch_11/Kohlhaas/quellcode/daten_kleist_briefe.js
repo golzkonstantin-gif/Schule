@@ -9,7 +9,8 @@ const BRIEF1 = [
   "Vor kurzem ward ich mit der neueren sogenannten Kantischen Philosophie bekannt – und Dir muß ich jetzt daraus einen Gedanken mitteilen, indem ich nicht fürchten darf, daß er Dich so tief, so schmerzhaft erschüttern wird, als mich. […]",
   "Wenn alle Menschen statt der Augen grüne Gläser hätten, so würden sie urteilen müssen, die Gegenstände, welche sie dadurch erblicken, sind grün – und nie würden sie entscheiden können, ob ihr Auge ihnen die Dinge zeigt, wie sie sind, oder ob es nicht etwas zu ihnen hinzutut, was nicht ihnen, sondern dem Auge gehört. So ist es mit dem Verstande. Wir können nicht entscheiden, ob das, was wir Wahrheit nennen, wahrhaft Wahrheit ist, oder ob es uns nur so scheint. Ist das letzte, so ist die Wahrheit, die wir hier sammeln, nach dem Tode nicht mehr – und alles Bestreben, ein Eigentum sich zu erwerben, das uns auch in das Grab folgt, ist vergeblich –",
   "Ach, Wilhelmine, wenn die Spitze dieses Gedankens Dein Herz nicht trifft, so lächle nicht über einen andern, der sich tief in seinem heiligsten Innern davon verwundet fühlt. Mein einziges, mein höchstes Ziel ist gesunken, und ich habe nun keines mehr –",
-  "Seit diese Überzeugung, nämlich, daß hienieden keine Wahrheit zu finden ist, vor meine Seele trat, habe ich nicht wieder ein Buch angerührt. Ich bin untätig in meinem Zimmer umhergegangen, ich habe mich an das offne Fenster gesetzt, ich bin hinausgelaufen ins Freie, eine innerliche Unruhe trieb mich zuletzt in Tabagien und Kaffeehäuser, ich habe Schauspiele und Konzerte besucht, um mich zu zerstreuen, ich habe sogar, um mich zu betäuben, eine Torheit begangen, die Dir Carl lieber erzählen mag, als ich; und dennoch war der einzige Gedanke, den meine Seele in diesem äußeren Tumulte mit glühender Angst bearbeitete, immer nur dieser: dein einziges, dein höchstes Ziel ist gesunken – […]"
+  "Seit diese Überzeugung, nämlich, daß hienieden keine Wahrheit zu finden ist, vor meine Seele trat, habe ich nicht wieder ein Buch angerührt. Ich bin untätig in meinem Zimmer umhergegangen, ich habe mich an das offne Fenster gesetzt, ich bin hinausgelaufen ins Freie, eine innerliche Unruhe trieb mich zuletzt in Tabagien und Kaffeehäuser, ich habe Schauspiele und Konzerte besucht, um mich zu zerstreuen, ich habe sogar, um mich zu betäuben, eine Torheit begangen, die Dir Carl lieber erzählen mag, als ich; und dennoch war der einzige Gedanke, den meine Seele in diesem äußeren Tumulte mit glühender Angst bearbeitete, immer nur dieser: dein einziges, dein höchstes Ziel ist gesunken – […]",
+  "Liebe Wilhelmine, laß mich reisen. Arbeiten kann ich nicht, das ist nicht möglich, ich weiß nicht zu welchem Zwecke. […]"
 ];
 const BRIEF2 = [
   "[…] Dadurch daß ich mit Schönheit und Sitte, seit meiner frühsten Jugend an, in meinen Gedanken und Schreibereien, unaufhörlichen Umgang gepflogen, bin ich so empfindlich geworden, daß mich die kleinsten Angriffe, denen das Gefühl jedes Menschen nach dem Lauf der Dinge hienieden ausgesetzt ist, doppelt und dreifach schmerzen. […]",
@@ -29,6 +30,9 @@ const A2 = "Vergleiche Kleists Selbstkundgabe in den Briefen von 1801 und 1811."
 const A3 = "Formuliere eine begründete Deutungshypothese zu Michael Kohlhaas.";
 const KERN = "Fasse Kleists Gedankengang in einem Satz zusammen.";
 const KERN_L = "Weil wir nie prüfen können, ob unser Verstand die Dinge zeigt, wie sie sind, ist für Kleist keine sichere Wahrheit möglich, und damit verliert er das Ziel seines Lebens.";
+const SATZ_A = "Kleist erkennt, dass alle Menschen die Welt grün sehen.";
+const SATZ_B = "Kleist erkennt, dass wir nie wissen können, ob etwas wirklich wahr ist.";
+const NACHFRAGE = "Kurz darauf bittet Kleist: „laß mich reisen“. Ist die Erschütterung nur Selbstkundgabe oder auch ein Appell?";
 const DEUTUNG = "Kleist stellt den Verlust der Wahrheit wie den Verlust eines Glaubens dar: Der Gedanke verwundet ihn und nimmt seinem Leben die Richtung.";
 const VERLAUF = [["Einstieg: grüne Gläser", "8 Min."], ["Der Brief von 1801", "35 Min."], ["Der Brief von 1811", "32 Min."], ["Der erste Satz der Novelle", "15 Min."]];
 // [Kurzform Folie, Beispiel, Wirkung, Beleg]
@@ -47,4 +51,4 @@ const L2 = [
   ["Gemeinsam", "hohes Ideal, große Verletzbarkeit", "hohes Ideal, große Verletzbarkeit"],
 ];
 const L3 = "Kohlhaas könnte an einem Ideal festhalten, das die Welt enttäuscht. In den Briefen verliert ein Mensch so seinen Halt. Weil er „rechtschaffen“ ist, trifft ihn Unrecht besonders hart. „Entsetzlich“ würde er dann nicht trotz, sondern wegen seiner Rechtschaffenheit.";
-module.exports = { PT, BL1, BL2, Z1, Z2, QUELLE1, QUELLE2, ERSTER_SATZ, ZIEL, A1, A2, A3, KERN, KERN_L, DEUTUNG, VERLAUF, L1, L2, L3 };
+module.exports = { PT, BL1, BL2, Z1, Z2, QUELLE1, QUELLE2, ERSTER_SATZ, ZIEL, A1, A2, A3, KERN, KERN_L, SATZ_A, SATZ_B, NACHFRAGE, DEUTUNG, VERLAUF, L1, L2, L3 };
